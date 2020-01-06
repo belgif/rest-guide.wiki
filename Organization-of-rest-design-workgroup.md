@@ -18,8 +18,9 @@ Scope of the workgroup:
 * Versioning
 * Caching
 * Hypermedia controls
+* error handling, http status codes
+* representation of most common business data (based on and validated by functional work group)
 
 Out of scope:
-* error handling, http status codes
-* security
-* representation of specific business data (functional)
+* security (security work group)
+* semantics and naming of specific business vocabularies (functional work group)
