@@ -2,8 +2,6 @@ Older meeting reports: [Meeting 2017 and 2018](Meetings-2017-2018).
 
 Meetings of 2019:
 
-[[_TOC_]]
-
 ## Meeting 2019-06-17
 
 Tasks:
