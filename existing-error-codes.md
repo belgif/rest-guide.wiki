@@ -1,4 +1,4 @@
-* [CBSS status codes in SOAP webservices](/uploads/92293043d0ba37a19e6f33fc44bd63fe/CBSS_WS_codes.xlsx)
+* [CBSS status codes in SOAP webservices](/belgif/rest-guide/wiki/files/CBSS_WS_codes.xlsx)
 
 * Smals SocSec status codes
 
