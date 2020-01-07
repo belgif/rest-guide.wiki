@@ -3,10 +3,6 @@
 * [Organization](Organization-of-rest-design-workgroup)
 * [Meeting Reports](rest-design-meetings)
 
-## Code examples
-
-[Code examples of contract first API development with Java and Maven](/uploads/982e48558e7f6aeb75eff8e8bb3a2995/contract-first-java-export-ehealth.zip), provided by eHealth
-
 ## Industry REST style guides
 
 Some other REST style guides from the industry:
