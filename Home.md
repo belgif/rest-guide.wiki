@@ -41,3 +41,7 @@ https://github.com/digipolisantwerpdocumentation/api-requirements
 ## Error handling
 
 * [error code lists in use by organizations](existing-error-codes)
+
+## Code examples
+
+[Code examples of contract first API development with Java and Maven](/belgif/rest-guide/wiki/files/contract-first-java-export-ehealth.zip), provided by eHealth (note: Swagger not conform rest guide)
