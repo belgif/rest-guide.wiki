@@ -2,7 +2,7 @@ Older meeting reports: [Meeting 2017 and 2018](Meetings-2017-2018).
 
 Meetings of 2019-2020 (most recent first):
 
-## Meeting 2020-01-22
+## Meeting 2020-01-22 (proposed agenda)
 
 * Current WG status (# open issues, styleguide update, github)
 * Validation of agenda
