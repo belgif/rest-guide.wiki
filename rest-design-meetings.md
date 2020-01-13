@@ -4,7 +4,30 @@ Meetings of 2019 (most recent first):
 
 ## Meeting 2019-12-11
 
-TODO - add meeting report
+* Welcome and WG organization
+  * New participants: Wallonia, Flanders, Brussels, SFPD
+  * WG organization: see ppt and wiki page
+* Overview of feedback on rest-styleguide@gcloud.belgium.be 
+* Unpublished changes to guide were reviewed 
+  * updated rules: naming of JSON properties and naming of JSON data types: no digits as first letter and no dots in names
+  * added 413 Payload Too Large to list of HTTP status codes
+  * updated Resource URI notation rule: no trailing slashes in URIs
+  * added rule: default values in OpenAPI specification
+  * added Controller resource archetype and move all archetypes to Resources chapter
+* Overview of new issues: #36 -> #45
+* Issues discussed (see GitHub issues for more info):
+  * #35 styleguide, schemas and vocabularies platforms - Move to GitHub belgif approved. GitLab only for automated builds.
+  * #19 – REST companies example API – a Smals developer will work on this. Estimated in about 2 months
+  * #33 – DigiPolis REST guide. Comparison was made which led to some updates in gCloud guide or new work items. But incompatibilities remain. Informatie Vlaanderen will contact DigiPolis to raise awareness of gCloud REST guide + comparison. A new issue was created to attempt reconciliation of gCloud and Informatie Vlaanderen guides (#54)
+  * Issue #47 has been created to resolve conflicts between gcloud REST and ICEG URI standards
+  * #26 gCloud schemas for common business data (Peter)
+    * Many types graduated from beta to stable status
+    * We should find a way to link from Swagger data types to full descriptions of concepts (output of functional or ICEG workgroups, or other existing standards)  => issue #46 created
+  * Postponed to next meeting:
+    * #25 swagger tooling
+    * #34 styleguide validation rules
+    * #13 health check – Willem
+    * #45 brief overview of FHIR standards – Virginie
 
 ## Meeting 2019-06-17
 
