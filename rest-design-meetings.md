@@ -1,6 +1,26 @@
 Older meeting reports: [Meeting 2017 and 2018](Meetings-2017-2018).
 
-Meetings of 2019 (most recent first):
+Meetings of 2019-2020 (most recent first):
+
+## Meeting 2020-01-22
+
+* Current WG status (# open issues, styleguide update, github)
+* Validation of agenda
+* Overview of new issues:
+  * #47 resolve conflicts between gcloud REST and ICEG URI standards
+  * #54 reconciliation of gCloud and Informatie Vlaanderen guides
+  * #46 link from data types to vocabularies 
+* Issues to discuss:
+  * #45 brief overview of FHIR standards – Virginie
+  * #19 – REST companies example API (status update) – Willem
+  * #33 – DigiPolis REST guide (status update) – Bert?
+  * #35 styleguide, schemas and vocabularies platforms 
+& #27 publish gCloud common JSON schemas - Peter
+  * #13 health check – Willem
+  * #25 swagger tooling
+  * #34 styleguide validation rules
+  * #39 problem code
+* next meeting: agenda + date
 
 ## Meeting 2019-12-11
 
