@@ -1,0 +1,22 @@
+Sources of reusable OpenAPI 2.0 data types are managed on https://github.com/belgif/rest-guide/tree/master/src/main/asciidoc/schemas. They will be later published on a website as well [#27](https://github.com/belgif/rest-guide/issues/27).
+
+The OpenAPI files are organized in following directory structure (as discussed in [#29](https://github.com/belgif/rest-guide/issues/29)):
+
+- `<domain>/<version>/<domain-version>.yaml`
+- `<domain>/<subdomain>/<version>/<domain-subdomain-version>.yaml`
+
+Example:
+* common/v1/common-v1.yaml
+* location/v1beta/location-v1beta.yaml
+* person/identifier/v1/person-identifier-v1.yaml
+
+Data types for technical concepts are defined by the REST design WG (common and problem domains).
+
+For functional concepts, the REST design WG defines data types in collaboration with the functional WG:
+
+1. The functional WG agrees on naming and semantics of a concept and publishes it in the [vocabularies](https://github.com/belgif/fedvoc)
+2. REST design WG evaluates which representation fits most use cases for REST APIs.
+If no single common representation is found, no OpenAPI data type is defined. If one is found, a draft data type is added in a beta version of an OpenAPI file. Names and description are based on those in the vocabularies.
+3. A data type validated by both REST design and functional working groups.
+4. The data type is declared stable (moved to a non-beta version) once the latest version has been accepted by both WGs.
+
