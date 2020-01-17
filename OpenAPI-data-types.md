@@ -5,10 +5,10 @@ The OpenAPI files are organized in following directory structure (as discussed i
 - `<domain>/<version>/<domain-version>.yaml`
 - `<domain>/<subdomain>/<version>/<domain-subdomain-version>.yaml`
 
-Example:
-* common/v1/common-v1.yaml
-* location/v1beta/location-v1beta.yaml
-* person/identifier/v1/person-identifier-v1.yaml
+Examples:
+* `common/v1/common-v1.yaml`
+* `location/v1beta/location-v1beta.yaml`
+* `person/identifier/v1/person-identifier-v1.yaml`
 
 Data types for technical concepts are defined by the REST design WG (common and problem domains).
 
