@@ -18,5 +18,5 @@ For functional concepts, the REST design WG defines data types in collaboration 
 2. REST design WG evaluates which representation fits most use cases for REST APIs.
 If no single common representation is found, no OpenAPI data type is defined. If one is found, a draft data type is added in a beta version of an OpenAPI file. Names and description are based on those in the vocabularies.
 3. A data type validated by both REST design and functional working groups.
-4. The data type is declared stable (moved to a non-beta version) once the latest version has been accepted by both WGs.
+4. The data type is declared stable (moved to a non-beta version) once the latest version has been accepted by both WGs. This may only be done after the corresponding entry in the vocabularies is stable (i.e. present in the tab "Standard" in the spreadsheet).
 
