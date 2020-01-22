@@ -1,9 +1,14 @@
 ## Workgroup REST Design
 
 * [Organization](Organization-of-rest-design-workgroup)
+* [OpenAPI data types](OpenAPI-data-types)
 * [Meeting Reports](rest-design-meetings)
 
-## Industry REST style guides
+## Reference material
+
+This section lists sources which served as an inspiration for the REST guide.
+
+### Industry REST style guides
 
 Some other REST style guides from the industry:
 
@@ -38,7 +43,7 @@ https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md
 DigiPolis Antwerpen API requirements  
 https://github.com/digipolisantwerpdocumentation/api-requirements
 
-## Error handling
+### Error handling
 
 * [error code lists in use by organizations](existing-error-codes)
 
