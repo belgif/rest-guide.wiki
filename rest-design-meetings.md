@@ -9,7 +9,7 @@ Meetings of 2019-2020 (most recent first):
   * styleguide updates
 * Validation of agenda
 * Overview of new issues:
-  * <none yet>
+  * none yet
 * Issues to discuss:
   * #19 REST companies example API (status update) – Willem
   * #33 DigiPolis REST guide (status update) – Bert
