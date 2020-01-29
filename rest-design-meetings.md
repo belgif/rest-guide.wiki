@@ -11,7 +11,7 @@ Meetings of 2019-2020 (most recent first):
 * Overview of new issues:
   * none yet
 * Issues to discuss:
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update: no progress yet) – Willem
   * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
