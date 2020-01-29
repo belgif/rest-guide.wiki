@@ -11,14 +11,14 @@ Meetings of 2019-2020 (most recent first):
 * Overview of new issues:
   * none yet
 * Issues to discuss:
-  * #19 REST companies example API (status update) – Willem
-  * #33 DigiPolis REST guide (status update) – Bert
-  * #27 publish gCloud common JSON schemas - Peter
-  * #13 health check – Willem
-  * #41 API naming conventions - Chrysa
-  * #25 swagger tooling and #34 styleguide validation rules
-  * #39 problem code
-  * #26 gCloud schemas for common business data - Peter
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
+  * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
+  * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
+  * [#41](https://github.com/belgif/rest-guide/issues/41) API naming conventions - Chrysa
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation rules
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
+  * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data - Peter
 * next meeting: date and issues to discuss
 
 ## Meeting 2020-01-22
@@ -30,20 +30,20 @@ Meetings of 2019-2020 (most recent first):
   * 13 data types were promoted to stable
 * Validation of agenda
 * Overview of new issues:
-  * #47 resolve conflicts between gcloud REST and ICEG URI standards
-  * #54 reconciliation of gCloud and Informatie Vlaanderen guides
-  * #46 link from data types to vocabularies 
+  * [#47](https://github.com/belgif/rest-guide/issues/47) resolve conflicts between gcloud REST and ICEG URI standards
+  * [#54](https://github.com/belgif/rest-guide/issues/54) reconciliation of gCloud and Informatie Vlaanderen guides
+  * [#46](https://github.com/belgif/rest-guide/issues/46) link from data types to vocabularies 
 * Issues discussed:
-  * #45 brief overview of FHIR standards – Virginie
-  * #19 – REST companies example API (status update) – Willem
-  * #33 – DigiPolis REST guide (status update) – Bert
-  * #35 styleguide, schemas and vocabularies platforms 
-& #27 publish gCloud common JSON schemas - Peter
-  * #13 health check – Willem
-  * #25 swagger tooling
-  * #34 styleguide validation rules
+  * [#45](https://github.com/belgif/rest-guide/issues/45) brief overview of FHIR standards – Virginie
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
+  * [#35](https://github.com/belgif/rest-guide/issues/35) styleguide, schemas and vocabularies platforms 
+& [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
+  * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
+  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation rules
 * Postponed to next meeting:
-  * #39 problem code
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
 * next meeting: 25/3 14h-16h
 
 ## Meeting 2019-12-11
