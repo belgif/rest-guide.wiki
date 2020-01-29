@@ -11,7 +11,7 @@ Meetings of 2019-2020 (most recent first):
 * Overview of new issues:
   * none yet
 * Issues to discuss:
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update: no progress yet) – Willem
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
   * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
@@ -35,7 +35,7 @@ Meetings of 2019-2020 (most recent first):
   * [#46](https://github.com/belgif/rest-guide/issues/46) link from data types to vocabularies 
 * Issues discussed:
   * [#45](https://github.com/belgif/rest-guide/issues/45) brief overview of FHIR standards – Virginie
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update: no progress yet) – Willem
   * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
   * [#35](https://github.com/belgif/rest-guide/issues/35) styleguide, schemas and vocabularies platforms 
 & [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
