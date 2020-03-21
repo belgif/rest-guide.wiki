@@ -15,7 +15,6 @@ Meetings of 2019-2020 (most recent first):
   * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
-  * [#41](https://github.com/belgif/rest-guide/issues/41) API naming conventions - Chrysa
   * [#55](https://github.com/belgif/rest-guide/issues/55) allow OpenAPI 3.0 - Peter
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation rules
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
