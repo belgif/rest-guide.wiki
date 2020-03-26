@@ -2,24 +2,46 @@ Older meeting reports: [Meeting 2017 and 2018](Meetings-2017-2018).
 
 Meetings of 2019-2020 (most recent first):
 
-## Meeting 2020-03-25 (proposed agenda) 
+## Meeting 2020-05-27 (proposed agenda) 
 
+* Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide updates
-* Validation of agenda
 * Overview of new issues:
   * none yet
 * Issues to discuss:
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
-  * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide (status update) – Bert
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#54](https://github.com/belgif/rest-guide/issues/54) compare and reconcile belgif and Flanders REST guidelines – Bert
+  * [#41](https://github.com/belgif/rest-guide/issues/41) API naming conventions - Chrysa
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
-  * [#55](https://github.com/belgif/rest-guide/issues/55) allow OpenAPI 3.0 - Peter
-  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation rules
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation tool
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
   * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data - Peter
 * next meeting: date and issues to discuss
+
+## Meeting 2020-03-25
+
+* Validation of agenda
+* Current WG status:
+  * 1 new issue, 2 closed
+  * 22 open issues, from which 9 are in progress
+  * styleguide updates:
+    * add references to GitHub project
+    * data type changes (see [#26](https://github.com/belgif/rest-guide/issues/26))
+* Overview of new issues:
+  * [#55](https://github.com/belgif/rest-guide/issues/55) allow OpenAPI 3.0
+* Issues discussed:
+  * [#55](https://github.com/belgif/rest-guide/issues/55) allow OpenAPI 3.0 - Peter
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem => no news
+  * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
+  * [#33](https://github.com/belgif/rest-guide/issues/33) DigiPolis REST guide and [#54](https://github.com/belgif/rest-guide/issues/54) compare and reconcile belgif and Flanders REST guidelines – Bert
+  * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation rules
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
+  * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data - Peter
+* next meeting: 27/5 14h-16h
 
 ## Meeting 2020-01-22
 
