@@ -9,7 +9,9 @@ Meetings of 2019-2020 (most recent first):
   * number of open issues
   * styleguide updates
 * Overview of new issues:
-  * none yet
+  * [#56](https://github.com/belgif/rest-guide/issues/56) OpenAPI 3 : parameter serialization modes
+  * [#57](https://github.com/belgif/rest-guide/issues/57) Schemas voor BeSt address
+  * [#58](https://github.com/belgif/rest-guide/issues/58) Country ISO codes data types
 * Issues to discuss:
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
