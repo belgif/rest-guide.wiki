@@ -14,7 +14,7 @@ Meetings of 2019-2020 (most recent first):
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
   * [#54](https://github.com/belgif/rest-guide/issues/54) compare and reconcile belgif and Flanders REST guidelines – Bert
-  * [#41](https://github.com/belgif/rest-guide/issues/41) API naming conventions - Chrysa
+  * [#24](https://github.com/belgif/rest-guide/issues/24) Notifications - Virginie
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation tool
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
