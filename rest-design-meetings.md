@@ -21,7 +21,8 @@ Meetings of 2019-2020 (most recent first):
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation tool
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
-  * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data - Peter
+  * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data and
+[#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
   * [#36](https://github.com/belgif/rest-guide/issues/36) standardized problem types for all http status codes
 * next meeting: date and issues to discuss
 
