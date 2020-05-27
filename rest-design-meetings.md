@@ -2,29 +2,57 @@ Older meeting reports: [Meeting 2017 and 2018](Meetings-2017-2018).
 
 Meetings of 2019-2020 (most recent first):
 
-## Meeting 2020-05-27 (proposed agenda) 
+## Meeting 2020-09-09 (proposed agenda) 
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide updates
+* review organization of WG
+* Overview of new issues:
+  * [#61](https://github.com/belgif/rest-guide/issues/61) publish gCloud common schemas directly on https URLs
+* Issues to discuss:
+  * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
+  * [#54](https://github.com/belgif/rest-guide/issues/54) compare and reconcile belgif and Flanders REST guidelines – Bert
+  * [#24](https://github.com/belgif/rest-guide/issues/24) Notifications - Virginie
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
+  * [#36](https://github.com/belgif/rest-guide/issues/36) standardized problem types for all http status codes
+  * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data and
+[#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
+* next meeting: date and issues to discuss
+
+## Meeting 2020-05-27
+
+* Validation of agenda
+* Current WG status:
+  * 4 new issue, 1 closed
+  * 24 open issues, from which 12 are in progress
+  * styleguide updates:
+    * data type changes (see [#26](https://github.com/belgif/rest-guide/issues/26)): YearMonth promoted to stable
+    * change status codes to string types in OpenAPI examples
+    * Add Apache License 2.0 to source code
 * Overview of new issues:
   * [#56](https://github.com/belgif/rest-guide/issues/56) OpenAPI 3 : parameter serialization modes
   * [#57](https://github.com/belgif/rest-guide/issues/57) Schemas voor BeSt address
   * [#58](https://github.com/belgif/rest-guide/issues/58) Country ISO codes data types
   * [#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string for numerical codes and identifiers
-* Issues to discuss:
+* Issues discussed:
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
   * [#54](https://github.com/belgif/rest-guide/issues/54) compare and reconcile belgif and Flanders REST guidelines – Bert
-  * [#24](https://github.com/belgif/rest-guide/issues/24) Notifications - Virginie
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling and [#34](https://github.com/belgif/rest-guide/issues/34) styleguide validation tool
-  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
+    * #34 was moved from "in progress" to backlog
   * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data and
 [#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
+* Postponed to next meeting due to lack of time:
+  * [#24](https://github.com/belgif/rest-guide/issues/24) Notifications - Virginie
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
   * [#36](https://github.com/belgif/rest-guide/issues/36) standardized problem types for all http status codes
-* next meeting: date and issues to discuss
+* next meeting: 9/9 14h-16h
 
 ## Meeting 2020-03-25
 
