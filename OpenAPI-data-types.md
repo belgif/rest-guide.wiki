@@ -1,4 +1,4 @@
-Sources of reusable OpenAPI 2.0 data types are managed on https://github.com/belgif/rest-guide/tree/master/src/main/asciidoc/schemas. They will be later published on a website as well [#27](https://github.com/belgif/rest-guide/issues/27).
+Sources of reusable OpenAPI 2.0 and 3.0 data types are managed in the [openapi-* GitHub repositories](https://github.com/belgif?q=openapi&type=&language=), organized per domain. They will be later published on a website as well [#27](https://github.com/belgif/rest-guide/issues/27).
 
 The OpenAPI files are organized in following directory structure (as discussed in [#29](https://github.com/belgif/rest-guide/issues/29)):
 
