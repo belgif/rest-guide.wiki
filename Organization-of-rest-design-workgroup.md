@@ -1,8 +1,9 @@
 * all issues under discussion are managed as GitHub issues
   * elaboration and discussion can take place in issue mgmt system
-  * attributed High/medium/low priority with a label, and 'REST design' label
+  * after triaging, issues are assigned to "in progress" or "backlog" milestone
   * assigned to person which leads the issue (preferably with experience on the issue)
 * meeting +/- each two months
+  * new issues are presented, issues in progress are reviewed
   * issues with highest priority are selected to be prepared before next meeting
   * decision on these issues takes place on the next meeting
 
