@@ -14,6 +14,7 @@ Meetings of 2019-2020 (most recent first):
 * Issues to discuss:
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#65](https://github.com/belgif/rest-guide/issues/65) removing selection of items from a collection - Chrysa
   * [#40](https://github.com/belgif/rest-guide/issues/40) update tables with http status codes and verbs - Chrysa
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
   * [#24](https://github.com/belgif/rest-guide/issues/24) Notifications - Virginie
