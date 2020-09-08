@@ -16,7 +16,6 @@ Meetings of 2019-2020 (most recent first):
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
   * [#40](https://github.com/belgif/rest-guide/issues/40) update tables with http status codes and verbs - Chrysa
   * [#13](https://github.com/belgif/rest-guide/issues/13) health check – Willem
-  * [#54](https://github.com/belgif/rest-guide/issues/54) compare and reconcile belgif and Flanders REST guidelines – Bert
   * [#24](https://github.com/belgif/rest-guide/issues/24) Notifications - Virginie
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem code
   * [#36](https://github.com/belgif/rest-guide/issues/36) standardized problem types for all http status codes
