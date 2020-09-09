@@ -2,12 +2,36 @@ Older meeting reports: [Meeting 2017 and 2018](Meetings-2017-2018).
 
 Meetings of 2019-2020 (most recent first):
 
-## Meeting 2020-09-09 (proposed agenda) 
+## Meeting 2020-11-04
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide updates
+* review organization of WG
+* Overview of new issues:
+  * #TBD combining query parameters with AND/OR 
+* Issues to discuss:
+  * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
+  * [#40](https://github.com/belgif/rest-guide/issues/40) update tables with http status codes and verbs - Chrysa
+  * #TBD combining query parameters with AND/OR - Willem
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem code - Peter
+  * [#36](https://github.com/belgif/rest-guide/issues/36) standardized problem types for all http status codes - Peter
+  * [gCloud schemas for common business data](https://github.com/orgs/belgif/projects/1) and
+[#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
+* next meeting: date and issues to discuss
+
+## Meeting 2020-09-09
+
+* Validation of agenda
+* Current WG status:
+  * issue numbers
+    * 2 new issues
+    * 24 open issues rest-guide ; 11 in progress
+    * 11 open issues [openapi schemas](https://github.com/orgs/belgif/projects/1)
+  * styleguide: new version was published on 3/8
 * review organization of WG
 * Overview of new issues:
   * [#61](https://github.com/belgif/rest-guide/issues/61) publish gCloud common schemas directly on https URLs
@@ -24,7 +48,7 @@ Meetings of 2019-2020 (most recent first):
   * [#26](https://github.com/belgif/rest-guide/issues/26) gCloud schemas for common business data and
 [#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
-* next meeting: date and issues to discuss
+* next meeting: 4/11 14h-16h
 
 ## Meeting 2020-05-27
 
