@@ -11,6 +11,7 @@ Meetings of 2019-2020 (most recent first):
 * review organization of WG
 * Overview of new issues:
   * [#61](https://github.com/belgif/rest-guide/issues/61) publish gCloud common schemas directly on https URLs
+  * [#65](https://github.com/belgif/rest-guide/issues/65) removing selection of items from a collection - Chrysa
 * Issues to discuss:
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
