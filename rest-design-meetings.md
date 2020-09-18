@@ -11,6 +11,7 @@ Meetings of 2019-2020 (most recent first):
 * review organization of WG
 * Overview of new issues:
   * #TBD combining query parameters with AND/OR 
+  * [#67](https://github.com/belgif/rest-guide/issues/67) representing unexpected failures and trace IDs in OpenAPI - Peter
 * Issues to discuss:
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
@@ -21,6 +22,7 @@ Meetings of 2019-2020 (most recent first):
   * [gCloud schemas for common business data](https://github.com/orgs/belgif/projects/1) and
 [#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
+  * [#67](https://github.com/belgif/rest-guide/issues/67) representing unexpected failures and trace IDs in OpenAPI - Peter
 * next meeting: date and issues to discuss
 
 ## Meeting 2020-09-09
