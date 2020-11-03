@@ -11,6 +11,7 @@ Meetings of 2019-2020 (most recent first):
 * review organization of WG
 * Overview of new issues:
   * [#69](https://github.com/belgif/rest-guide/issues/69) combining query parameters with AND/OR 
+  * [#68](https://github.com/belgif/rest-guide/issues/68) consistent URI notation in examples - Willem
   * [#67](https://github.com/belgif/rest-guide/issues/67) representing unexpected failures and trace IDs in OpenAPI - Peter
 * Issues to discuss:
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
