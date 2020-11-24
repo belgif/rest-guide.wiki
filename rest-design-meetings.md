@@ -17,7 +17,7 @@ Meetings of 2019-2020 (most recent first):
   * [#27](https://github.com/belgif/rest-guide/issues/27) publish gCloud common JSON schemas - Peter
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Willem
   * [#40](https://github.com/belgif/rest-guide/issues/40) update tables with http status codes and verbs - Chrysa
-  * [#67](https://github.com/belgif/rest-guide/issues/67) combining query parameters with AND/OR - Willem
+  * [#69](https://github.com/belgif/rest-guide/issues/67) combining query parameters with AND/OR - Willem
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem code - Peter
   * [#36](https://github.com/belgif/rest-guide/issues/36) standardized problem types for all http status codes - Peter
   * [gCloud schemas for common business data](https://github.com/orgs/belgif/projects/1) and
