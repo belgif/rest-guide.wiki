@@ -1,4 +1,7 @@
-Sources of reusable OpenAPI 2.0 and 3.0 data types are managed in the [openapi-* GitHub repositories](https://github.com/belgif?q=openapi&type=&language=), organized per domain. They will be later published on a website as well [#27](https://github.com/belgif/rest-guide/issues/27).
+Reusable OpenAPI 2.0 and 3.0 data types are maintained in the [openapi-* GitHub repositories](https://github.com/belgif?q=openapi&type=&language=), organized per domain. Releases can be downloaded from GitHub, in OpenAPI 2.0 (Swagger) or 3.0 variants.
+Apache Maven users can also [download](https://search.maven.org/search?q=g:io.github.belgif.openapi) them from Maven Central.
+
+In the future, they will be published on a website as well [(#61)](https://github.com/belgif/rest-guide/issues/61).
 
 The OpenAPI files are organized in following directory structure (as discussed in [#29](https://github.com/belgif/rest-guide/issues/29)):
 
