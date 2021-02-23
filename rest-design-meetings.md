@@ -12,6 +12,11 @@ Older meeting reports:
 * review organization of WG
 * Overview of new issues:
   * [#70](https://github.com/belgif/rest-guide/issues/70) interpretation of query parameters (split from #69)
+  * [#72](https://github.com/belgif/rest-guide/issues/72) extend missing scope problem
+  * [#73](https://github.com/belgif/rest-guide/issues/73) document usage of select for collections
+  * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation
+  * [#75](https://github.com/belgif/rest-guide/issues/75) consistent use of charset in all JSON media types 
+  * [#76](https://github.com/belgif/rest-guide/issues/76) use select also to add fields in the response, not normally returned
 * Issues to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Chrysa
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem type identifier - Peter
