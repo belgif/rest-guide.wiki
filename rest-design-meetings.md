@@ -20,11 +20,10 @@ Older meeting reports:
 * Issues to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) – Chrysa
   * [#39](https://github.com/belgif/rest-guide/issues/39) problem type identifier - Peter
-  * [gCloud schemas for common business data](https://github.com/orgs/belgif/projects/1) and
-[#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string - Peter
   * [#70](https://github.com/belgif/rest-guide/issues/70) interpretation of query parameters (split from #69) - Willem
   * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
   * [#67](https://github.com/belgif/rest-guide/issues/67) representing unexpected failures and trace IDs in OpenAPI - Peter
   * [#75](https://github.com/belgif/rest-guide/issues/75) consistent use of charset in all JSON media types - Peter
   * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation - Peter
+  * [#60](https://github.com/belgif/rest-guide/issues/60) integer vs. string and [gCloud schemas for common business data](https://github.com/orgs/belgif/projects/1) - Peter
 * next meeting: date and issues to discuss
