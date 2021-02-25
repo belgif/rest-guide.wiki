@@ -2,10 +2,6 @@
 Develop recommendations for problem type identifiers: absolute URLs, relative URLs, URNs or other solution.
 
 == Requirements
-Why?
-* error handling in client code
-  ** e.g. decide how to handle error depending on problem type
-* statistics based on problem type
 
 |===
 | requirement | explanation
@@ -13,7 +9,7 @@ Why?
 | 1. stable identifier
   * unchanging over time
   * identical across all environments (test, acpt, prod)  
-| 
+a| 
 * error handling in client code
   * e.g. decide how to handle error depending on problem type
 * statistics based on problem type
