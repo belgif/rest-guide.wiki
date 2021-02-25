@@ -1,0 +1,53 @@
+== Scope
+Develop recommendations for problem type identifiers: absolute URLs, relative URLs, URNs or other solution.
+
+== Requirements
+Why?
+* error handling in client code
+  ** e.g. decide how to handle error depending on problem type
+* statistics based on problem type
+
+|===
+| requirement | explanation
+
+| 1. stable identifier
+  * unchanging over time
+  * identical across all environments (test, acpt, prod)  
+| 
+* error handling in client code
+  * e.g. decide how to handle error depending on problem type
+* statistics based on problem type
+
+| 2. find documentation page on problem type (if provided)
+|
+| 2a. safe for reverse proxy
+| e.g. routing https://myinternaldomain.org/rest/myApi/v1/refData/problems/myProblemType   =>  https://externaldomain.com/myApi/v1/refData/problems/myProblemType
+
+| 3. standard compliant
+|
+| 3a. Problem RFC standard
+|
+| 3b. Relative URI standard
+|
+| 4. complexity (development, message format)
+|
+|===
+
+== Prior art
+
+1. Zalando REST guide: relative URLs wrt API base path. Absolute URLs if they are stable.
+2. Blog : urn:problem-type:<id> or absolute URLs if they are stable.
+3. DigiPolis Antwerpen: code property as identifier, type as link to doc
+4. Problem RFC 3rd party libraries expect the problem type to be stable and support any type of absolute or relative URI but don't resolve relative URIs (TODO validate this and provide examples)
+
+== Current REST guide
+
+* standardized REST problems defined on absolute URIs https://www.gcloud.belgium.be/rest/problems/<id>
+* examples with relative URIs for API-specific problem types of format /problems/{problemId}; should be resolvable. Unclear if this is relative URI to API base path.
+* rule that links should always be absolute
+
+Current Problem JSON Schema only allows absolute URIs (format: uri); though some OpenAPI tooling doesn't validate this strictly.
+format: uri-reference would both allow relative and absolute URIs
+
+== Options
+
