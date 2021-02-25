@@ -6,7 +6,7 @@ Develop recommendations for problem type identifiers: absolute URLs, relative UR
 |===
 | requirement | explanation
 
-| 1. stable identifier
+a| 1. stable identifier
   * unchanging over time
   * identical across all environments (test, acpt, prod)  
 a| 
