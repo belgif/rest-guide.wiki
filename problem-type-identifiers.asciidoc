@@ -11,7 +11,7 @@ a| 1. stable identifier
   * identical across all environments (test, acpt, prod)  
 a| 
 * error handling in client code
-  * e.g. decide how to handle error depending on problem type
+** e.g. decide how to handle error depending on problem type
 * statistics based on problem type
 
 | 2. find documentation page on problem type (if provided)
@@ -30,6 +30,7 @@ a|
 | Relative URIs have to be resolved from:
 1. Base URI embedded in content (not defined in Problem JSON)
 2. URI used to retrieve the entity  
+
 | 4. complexity (development, message format)
 |
 |===
@@ -53,3 +54,56 @@ format: uri-reference would both allow relative and absolute URIs
 
 == Options
 
+|===
+| Option | Example | description
+
+| 1)  code field 
+a|
+
+```
+{
+"type": "https://b2b-acpt.ksz-bcss.fgov.be/socialStatus/v1/refData/problems/ssinReplaced",
+"code": "ssinReplaced"
+}
+```
+a| use "type" only for documentation and new "code" property as identifier (~ DigiPolis Antwerpen)
+
+| 2) absolute URNs 
+
+a|
+```
+{
+"type": "urn:problem-type:ssinReplaced",
+"typeHref": "https://b2b-acpt.ksz-bcss.fgov.be/socialStatus/v1/refData/problems/ssinReplaced"
+}
+```
+a|   (~ Codecentric blog)
+
+* use absolute URNs instead of HTTP URLs as "type" URI, forbid use of relative URIs
+* optionally add another "typeHref" field with a link to the human-readable description; or let client compose doc URL themself
+
+| 3) type as string
+
+a|
+```
+{
+"type": "/refData/problems/ssinReplaced",
+}
+```
+
+a|
+* when using "type" as identifier, use them as string as-is and don't resolve relative URIs
+* when using "type" to resolve problem documentation, resolve them as relative URIs
+
+3a) relative link wrt API base path ~ Zalando REST guide.
+
+3b) relative link includes API base path (without domain name)
+
+| 4) absolute URLs only (env-dependent)
+a| 
+```
+"type": "https://b2b-acpt.ksz-bcss.fgov.be/socialStatus/v1/refData/problems/ssinReplaced"
+```
+|
+Clients should parse the type value and use the last part to use as identifier
+|===
