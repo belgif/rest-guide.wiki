@@ -54,7 +54,6 @@ format: uri-reference would both allow relative and absolute URIs
 
 == Options
 
-[cols="15%,45%,40%"]
 |===
 | Option | Example | description
 
