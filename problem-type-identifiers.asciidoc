@@ -62,7 +62,8 @@ a|
 
 ```
 {
-"type": "https://b2b-acpt.ksz-bcss.fgov.be/socialStatus/v1/refData/problems/ssinReplaced",
+"type": "https://b2b-acpt.ksz-bcss.fgov.be
+        /socialStatus/v1/refData/problems/ssinReplaced",
 "code": "ssinReplaced"
 }
 ```
@@ -74,7 +75,8 @@ a|
 ```
 {
 "type": "urn:problem-type:ssinReplaced",
-"typeHref": "https://b2b-acpt.ksz-bcss.fgov.be/socialStatus/v1/refData/problems/ssinReplaced"
+"typeHref": "https://b2b-acpt.ksz-bcss.fgov.be
+            /socialStatus/v1/refData/problems/ssinReplaced"
 }
 ```
 a|   (~ Codecentric blog)
@@ -102,7 +104,8 @@ a|
 | 4) absolute URLs only (env-dependent)
 a| 
 ```
-"type": "https://b2b-acpt.ksz-bcss.fgov.be/socialStatus/v1/refData/problems/ssinReplaced"
+"type": "https://b2b-acpt.ksz-bcss.fgov.be
+        /socialStatus/v1/refData/problems/ssinReplaced"
 ```
 |
 Clients should parse the type value and use the last part to use as identifier
