@@ -31,8 +31,8 @@ a|
 1. Base URI embedded in content (not defined in Problem JSON)
 2. URI used to retrieve the entity  
 
-| 4. complexity (development, message format)
-|
+| 4. message complexity
+| Complexity increases when more fields required in Problem JSON response
 |===
 
 == Prior art
@@ -109,4 +109,19 @@ a|
 ```
 |
 Clients should parse the type value and use the last part to use as identifier
+|===
+
+== Evaluation
+
+|===
+| Option      | stable identifier| retrieve doc | Problem RFC standard | relative URI standard | message complexity
+
+|1 code field    | +                | +            | -                    | +                     | -
+|2 URN           | +                | + (typeHref) | +                    | +                     | -
+|3a string ID
+ w/o base URI    | +                | +            | -                    | -                     | +
+|3b string ID 
+with base URI    | +                | -            | -                    | +                     | +
+|4 absolute URL  | --               | +            | +                    | +                     | +
+
 |===
