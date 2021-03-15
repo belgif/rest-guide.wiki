@@ -122,6 +122,6 @@ Clients should parse the type value and use the last part to use as identifier
  w/o base URI    | +                | +            | -                    | -                     | +
 |3b string ID 
 with base URI    | +                | -            | -                    | +                     | +
-|4 absolute URL  | --               | +            | +                    | +                     | +
+|4 absolute URL  | - -              | +            | +                    | +                     | +
 
 |===
