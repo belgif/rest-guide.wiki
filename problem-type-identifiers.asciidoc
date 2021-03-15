@@ -15,19 +15,19 @@ a|
 * statistics based on problem type
 
 | 2. find documentation page on problem type (if provided)
-|
-| 2a. safe for reverse proxy
-| e.g. routing https://myinternaldomain.org/rest/myApi/v1/refData/problems/myProblemType   =>  https://externaldomain.com/myApi/v1/refData/problems/myProblemType
+|  URL present, can be rewritten for reverse proxy e.g. routing 
 
-| 3. standard compliant
-|
-| 3a. Problem RFC standard
+`\https://myinternaldomain.org/rest/myApi/v1/refData/problems/myProblemType` 
+=>  `\https://externaldomain.com/myApi/v1/refData/problems/myProblemType`
+
+| 3a. Problem RFC standard compliance
 |  A URI reference [RFC3986] that identifies the problem type. Consumers MUST use the "type" string as the primary identifier for
    the problem type.
    Relative URIs must be resolved relative to the document's base URI (= the URI to which the call is made that returned the problem)
    A problem's type URI SHOULD resolve to HTML documentation that explains how to resolve the problem.
-| 3b. Relative URI standard https://tools.ietf.org/html/rfc3986#section-5.1[(rfc3986)]
-| Relative URIs have to be resolved from:
+| 3b. Relative URI standard compliance https://tools.ietf.org/html/rfc3986#section-5.1[(rfc3986)]
+a| Relative URIs have to be resolved from:
+
 1. Base URI embedded in content (not defined in Problem JSON)
 2. URI used to retrieve the entity  
 
