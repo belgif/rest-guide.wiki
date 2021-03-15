@@ -22,9 +22,14 @@ a|
 | 3. standard compliant
 |
 | 3a. Problem RFC standard
-|
-| 3b. Relative URI standard
-|
+|  A URI reference [RFC3986] that identifies the problem type. Consumers MUST use the "type" string as the primary identifier for
+   the problem type.
+   Relative URIs must be resolved relative to the document's base URI (= the URI to which the call is made that returned the problem)
+   A problem's type URI SHOULD resolve to HTML documentation that explains how to resolve the problem.
+| 3b. Relative URI standard https://tools.ietf.org/html/rfc3986#section-5.1[(rfc3986)]
+| Relative URIs have to be resolved from:
+1. Base URI embedded in content (not defined in Problem JSON)
+2. URI used to retrieve the entity  
 | 4. complexity (development, message format)
 |
 |===
@@ -32,9 +37,10 @@ a|
 == Prior art
 
 1. Zalando REST guide: relative URLs wrt API base path. Absolute URLs if they are stable.
-2. Blog : urn:problem-type:<id> or absolute URLs if they are stable.
+2. https://blog.codecentric.de/en/2020/01/rfc-7807-problem-details-with-spring-boot-and-jax-rs/[Codecentric Blog] : urn:problem-type:<id> or absolute URLs if they are stable.
 3. DigiPolis Antwerpen: code property as identifier, type as link to doc
-4. Problem RFC 3rd party libraries expect the problem type to be stable and support any type of absolute or relative URI but don't resolve relative URIs (TODO validate this and provide examples)
+4. Problem RFC 3rd party libraries expect the problem type to be stable and support any type of absolute or relative URI but don't resolve relative URIs * https://github.com/t1/problem-details/tree/2.x
+* https://github.com/zalando/problem
 
 == Current REST guide
 
