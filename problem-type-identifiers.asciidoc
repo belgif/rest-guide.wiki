@@ -28,7 +28,7 @@ a|
 | 3b. Relative URI standard compliance https://tools.ietf.org/html/rfc3986#section-5.1[(rfc3986)]
 a| Relative URIs have to be resolved from:
 
-1. Base URI embedded in content (not defined in Problem JSON)
+1. Base URI embedded in content (e.g. html <base> header or xml:base in XML docs, but undefined in JSON)
 2. URI used to retrieve the entity  
 
 | 4. message complexity
@@ -121,7 +121,16 @@ Clients should parse the type value and use the last part to use as identifier
 |3a string ID
  w/o base URI    | +                | +            | -                    | -                     | +
 |3b string ID 
-with base URI    | +                | -            | -                    | +                     | +
+with base URI    | - (*)            | - (*)        | -                    | +                     | +
 |4 absolute URL  | - -              | +            | +                    | +                     | +
 
 |===
+
+(*) dependency on technical part in URL, that may change by reverse proxies or tech changes
+
+Impact (to be validated):
+* stable identifier: high
+* retrieve doc: high
+* Problem RFC standard: low - everything continues to work when not resolving relative URIs when using them as identifier
+* relative URI standard: low - API clients and servers often construct the paths based on API's base URI
+* message complexity: medium
