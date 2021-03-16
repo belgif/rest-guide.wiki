@@ -129,6 +129,7 @@ with base URI    | - (*)            | - (*)        | -                    | +   
 (*) dependency on technical part in URL, that may change by reverse proxies or tech changes
 
 Impact (to be validated):
+
 * stable identifier: high
 * retrieve doc: high
 * Problem RFC standard: low - everything continues to work when not resolving relative URIs when using them as identifier
