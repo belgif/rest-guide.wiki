@@ -18,10 +18,6 @@ http://shop.oreilly.com/product/0636920021575.do
 Awesome REST list  
 https://github.com/marmelab/awesome-rest
 
-Inventory of enterprise en government style guides, organized by topic.  
-http://apistylebook.com/design/guidelines/  
-http://apistylebook.com/design/topics/
-
 Google JSON Style Guide  
 https://google.github.io/styleguide/jsoncstyleguide.xml
 
@@ -42,6 +38,12 @@ https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md
 
 DigiPolis Antwerpen API requirements  
 https://github.com/digipolisantwerpdocumentation/api-requirements
+
+**Other compilations**
+
+http://apistylebook.com/design/guidelines/ (or [sorted by topic](http://apistylebook.com/design/topics/))
+
+https://dret.github.io/guidelines/
 
 ### Error handling
 
