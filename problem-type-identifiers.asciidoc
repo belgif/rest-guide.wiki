@@ -160,7 +160,7 @@ Examples:
 
 ```YAML
 {
-   "type: "urn:problem-type:belgif:payloadTooLarge",
+   "type": "urn:problem-type:belgif:payloadTooLarge",
    "instance": "urn:uuid:abcdefghij-1234-1234-adfkjddd",
    "href": "https://www.gcloud.belgium.be/rest/refData/problemTypes/urn:problem-type:belgif:payloadTooLarge", #location might change in the future
    "status": 413,
@@ -171,6 +171,7 @@ Examples:
 ```
 
 Recommended structure: 
+
 * urn:problem-type:<org>:<api>:<type> OR urn:problem-type:<org>:<type> 
 ** prefix urn:problem-type because already used by others in practice
 ** <org> short identifier for organization (no reverse FQDN because often too long)
