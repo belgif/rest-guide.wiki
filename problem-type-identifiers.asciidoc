@@ -132,7 +132,7 @@ with base URI    | - (*)            | - (*)        | -                    | +   
 Impact (to be validated):
 
 * stable identifier: high
-* retrieve doc: high
+* retrieve doc: medium (low?)
 * Problem RFC standard: low - everything continues to work when not resolving relative URIs when using them as identifier
 * relative URI standard: low - API clients and servers often construct the paths based on API's base URI
 * message complexity: medium
