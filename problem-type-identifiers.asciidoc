@@ -1,5 +1,6 @@
 == Scope
-Develop recommendations for problem type identifiers: absolute URLs, relative URLs, URNs or other solution.
+
+Decide on recommendations for problem type identifiers: absolute URLs, relative URLs, URNs or other solution.
 
 == Requirements
 
@@ -117,7 +118,7 @@ Clients should parse the type value and use the last part to use as identifier
 |===
 | Option      | stable identifier| retrieve doc | Problem RFC standard | relative URI standard | message complexity
 
-|1 code field    | +                | +            | -                    | +                     | -
+|1 code field    | +                | +            | --                   | +                     | -
 |2 URN           | +                | + (typeHref) | +                    | +                     | -
 |3a string ID
  w/o base URI    | +                | +            | -                    | -                     | +
@@ -129,10 +130,54 @@ with base URI    | - (*)            | - (*)        | -                    | +   
 
 (*) dependency on technical part in URL, that may change by reverse proxies or tech changes
 
-Impact (to be validated):
+Impact when requirement not satisfied:
 
 * stable identifier: high
 * retrieve doc: medium (low?)
-* Problem RFC standard: low - everything continues to work when not resolving relative URIs when using them as identifier
+* Problem RFC standard:
+** resolve relative URIs before using them as identifiers: low - everything continues to work when not resolving relative URIs when using them as identifier
+** using another field then type as identifier: high
 * relative URI standard: low - API clients and servers often construct the paths based on API's base URI
 * message complexity: medium
+
+== Chosen solution
+
+Option 2 was chosen during meeting 29/3.
+
+An additional requirement was raised: low risk on faulty implementation. This exists both when resolving relative URIs (existing both in 3a and 3b). This is the reason why relative URIs are discouraged in the REST guide in the first place.
+
+The option 2 will be applied to all problem types, even the ones standardized in G-Cloud, to avoid any confusion.
+
+Examples:
+
+```YAML
+  "type": "urn:problem-type:cbss:socialStatus:searchCriteriaTooWide",
+  "href": "https://api.ksz-bcss.fgov.be/socialStatus/v2/refData/problems/urn:problem-type:cbss:socialStatus:searchCriteriaTooWide",
+  "status": "400",
+  "title": "Search criteria should be more specific"
+}
+```
+
+```YAML
+{
+   "type: "urn:problem-type:belgif:payloadTooLarge",
+   "instance": "urn:uuid:abcdefghij-1234-1234-adfkjddd",
+   "href": "https://www.gcloud.belgium.be/rest/refData/problemTypes/urn:problem-type:belgif:payloadTooLarge", #location might change in the future
+   "status": 413,
+   "title": "Payload Too Large",
+   "detail": "Request message must not be larger than 10 MB",
+   "limit": 10485760
+}
+```
+
+Recommended structure: 
+* urn:problem-type:<org>:<api>:<type> OR urn:problem-type:<org>:<type> 
+** prefix urn:problem-type because already used by others in practice
+** <org> short identifier for organization (no reverse FQDN because often too long)
+** <api> MAY be used for API-local problem types
+** <type> lowerCamelCase string identifying the type
+*** reason lowerCamelCase instead of hyphen-case: URIs more commonly hyphen, but API and other REST guidelines use lowerCamelCase
+* optional href linking to problem description HTML
+** href instead of typeHref because shorter, and low risk on confusion with HTML for specific problem instance
+** in link, use full problem URN as the resource id
+* instance should be URI (conform to spec; most of the time urn:uuid:<uuid>)
