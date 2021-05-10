@@ -144,7 +144,7 @@ Impact when requirement not satisfied:
 
 Option 2 was chosen during meeting 29/3.
 
-An additional requirement was raised: low risk on faulty implementation. This exists both when resolving relative URIs (existing both in 3a and 3b). This is the reason why relative URIs are discouraged in the REST guide in the first place.
+An additional requirement was raised: low risk on faulty implementation. This exists when resolving relative URIs (both in 3a and 3b). This is the reason why relative URIs are discouraged in the REST guide in the first place.
 
 Note that we explicitly have chosen not follow this recommendation in Problem RFC: "A problem’s type URI SHOULD resolve to HTML documentation that explains how to resolve the problem." This in order to be able to represent API-specific problem types.
 
@@ -153,9 +153,10 @@ The option 2 will be applied to all problem types, even the ones standardized in
 Examples:
 
 ```YAML
+{
   "type": "urn:problem-type:cbss:socialStatus:searchCriteriaTooWide",
   "href": "https://api.ksz-bcss.fgov.be/socialStatus/v2/refData/problems/urn:problem-type:cbss:socialStatus:searchCriteriaTooWide",
-  "status": "400",
+  "status": 400,
   "title": "Search criteria should be more specific"
 }
 ```
