@@ -85,19 +85,19 @@ When using a string data type, each code SHOULD have a unique representation, e.
 
 # Considerations
 
-1. Avoid non-intentional usage of identifiers
+**1. Avoid non-intentional usage of identifiers**
 
 Operations like +, -, *, /, mod are not defined for identifiers. So we should not treat them as numericals.
 If identifiers have some internal structure like containing a checksum, then this can be expressed somehow. That is then an operator for that kind of identifiers.
 
 By treating it as an identifier we also ensure data interoperability because applications are not using it in an non-intentional usage. Like e.g. deriving from the identifier the age of person. From a data-perspective that is dangerous.
 
-2. Conversion of non-significant leading zeros
+**2. Conversion of non-significant leading zeros**
 
 If string with leading zeros mandatory and regexp:
 * user input may need to be pre-processed with zero-left-padding before sending to API
 
-3. Conversion errors
+**3. Conversion errors**
 
 Errors may occur when converting integer from/to string (e.g. with or without leading zero):
 * "880813349" != "0880813349" (string comparison) => NOK
@@ -111,14 +111,16 @@ Otherwise:
 * for params in URLs or headers the type isn't implicit: 
   * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
 
-4. Easy visual verification of length
+**4. Easy visual verification of length**
 
 Christophe (SFPD): mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
 
-5. Uniqueness of resource URI
+**5. Uniqueness of resource URI**
 
 If integer in URLs; multiple representations possible: /employers/0123456789 => should it redirect to /employers/123456789 to keep resource URI unique?
 
 Note: In practice, APIs often seem to support both without redirection.
 
-6. String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode)
+**6. Compatibility**
+
+String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode).
