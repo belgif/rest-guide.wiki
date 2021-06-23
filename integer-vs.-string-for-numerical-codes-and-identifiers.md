@@ -83,7 +83,7 @@ if the values are of fixed length or not sequentially generated, type: string SH
 
 When using a string data type, each code SHOULD have a unique representation, e.g. don’t allow representations both with and without a leading zeros or spaces for a single code. If possible, specify a pattern with a regular expression restricting the allowed representations.
 
-# Considerations
+# Requirements
 
 **1. Avoid non-intentional usage of identifiers**
 
@@ -111,9 +111,9 @@ Otherwise:
 * for params in URLs or headers the type isn't implicit: 
   * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
 
-**4. Easy visual verification of length**
+**4. Visual verification of length**
 
-Christophe (SFPD): mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
+Example: mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
 
 **5. Uniqueness of resource URI**
 
@@ -124,3 +124,17 @@ Note: In practice, APIs often seem to support both without redirection.
 **6. Compatibility**
 
 String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode).
+
+# Prior art
+
+*todo*
+
+# Evaluation
+
+Impact when requirement not satisfied:
+
+*todo*
+
+Evalution of options:
+
+*todo*
