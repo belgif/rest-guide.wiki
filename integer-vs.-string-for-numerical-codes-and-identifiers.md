@@ -1,6 +1,10 @@
 # Scope
 
-Establish guidelines whether/when to use integer- or string-based types for numerical codes and identifiers.
+Establish guidelines how to represent numerical codes and identifiers:
+* either integer-based with restrictions on minimal/maximal value
+* as string-based types with regexp
+  * either fixed-width mandating any leading zeros
+  * either regexp forbidding leading zeros
 
 Related issue: https://github.com/belgif/rest-guide/issues/60
 
@@ -69,28 +73,52 @@ Current definitions:
 * CountryNisCode: numerical 3 digits
 * EmployerId (beta): string with pattern '^5?\d{9}$'  - optional first digit 5 indicates a provisional NSSO number
 
+# Current guideline
+
+When defining the type for a property representing a numerical code or identifier:
+
+if the values constitute a list of sequentially generated codes (e.g. gender ISO code), type: integer SHOULD be used. It is RECOMMENDED to further restrict the format of the type (e.g. format: int32).
+
+if the values are of fixed length or not sequentially generated, type: string SHOULD be used (e.g. Ssin, EnterpriseNumber). This avoids leading zeros to be hidden.
+
+When using a string data type, each code SHOULD have a unique representation, e.g. don’t allow representations both with and without a leading zeros or spaces for a single code. If possible, specify a pattern with a regular expression restricting the allowed representations.
+
 # Considerations
 
-1. on identifiers (@bertvannuffelen):
-
-When it comes to identifiers I think we cannot treat them as numericals by default. I think we should always treat them as a character sequence.
+1. Avoid non-intentional usage of identifiers
 
 Operations like +, -, *, /, mod are not defined for identifiers. So we should not treat them as numericals.
 If identifiers have some internal structure like containing a checksum, then this can be expressed somehow. That is then an operator for that kind of identifiers.
 
 By treating it as an identifier we also ensure data interoperability because applications are not using it in an non-intentional usage. Like e.g. deriving from the identifier the age of person. From a data-perspective that is dangerous.
 
-2. 
-* either string with leading zeros mandatory and regexp 
-  * user input may need to be pre-processed with zero-left-padding before sending to API
-* or integer (implying optional leading zeros) with min and max
-  * may encourage unintentional usage (e.g. splitting id, derive age of person)
-  * may lead to errors when converted from/to string (e.g. with or without leading zero)
+2. Conversion of non-significant leading zeros
 
-3. Christophe (SFPD): mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
+If string with leading zeros mandatory and regexp:
+* user input may need to be pre-processed with zero-left-padding before sending to API
 
-4. If integer in URLs; multiple representations possible: /employers/0123456789 => should it redirect to /employers/123456789 to keep resource URI unique?
+3. Conversion errors
 
-5. String for all numerical ids is going against the stream and a big departure from existing systems and habits (e.g. GenderCode)
+Errors may occur when converting integer from/to string (e.g. with or without leading zero):
+* "880813349" != "0880813349" (string comparison) => NOK
+* 880813349 == 0880813349 (number comparison) => OK
 
+For OpenAPI-aware programs, this shouldn't be a problem (i.e. code generated from the OpenAPI file).
+Otherwise:
+* in JSON payload, the number or string type is explicit (unlike XML), lowering chance on conversion errors:
+  * "employerId": "0123456789" = string
+  * "employerId": 0123456789  = integer
+* for params in URLs or headers the type isn't implicit: 
+  * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
 
+4. Easy visual verification of length
+
+Christophe (SFPD): mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
+
+5. Uniqueness of resource URI
+
+If integer in URLs; multiple representations possible: /employers/0123456789 => should it redirect to /employers/123456789 to keep resource URI unique?
+
+Note: In practice, APIs often seem to support both without reduction.
+
+6. String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode)
