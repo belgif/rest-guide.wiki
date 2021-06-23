@@ -119,6 +119,6 @@ Christophe (SFPD): mandatory length 10 for cbe number is handy to avoid having t
 
 If integer in URLs; multiple representations possible: /employers/0123456789 => should it redirect to /employers/123456789 to keep resource URI unique?
 
-Note: In practice, APIs often seem to support both without reduction.
+Note: In practice, APIs often seem to support both without redirection.
 
 6. String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode)
