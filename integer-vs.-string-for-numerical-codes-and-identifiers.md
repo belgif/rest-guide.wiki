@@ -152,7 +152,27 @@ Guidelines should be easy to understand
 
 # Prior art
 
-*todo*
+Zalando: 
+
+https://opensource.zalando.com/restful-api-guidelines/#228
+ MUST use URL-friendly resource identifiers: [a-zA-Z0-9:._\-/]* [228]
+
+https://opensource.zalando.com/restful-api-guidelines/#144
+SHOULD only use UUIDs if necessary [144]
+
+PayPal 
+https://github.com/paypal/api-standards/blob/master/api-style-guide.md#resource-identifiers
+APIs MUST NOT use the database sequence number as the resource identifier.
+A UUID, Hashed Id (HMAC based) is preferred as a resource identifier.
+Resource IDs SHOULD try to use either Resource Identifier Characters or ASCII characters. There SHOULD NOT be any ID using UTF-8 characters.
+Enumeration values can be used as sub-resource IDs. String representation of the enumeration value SHOULD be used.
+
+Austrialian Government https://api.gov.au/standards/national_api_standards/definitions.html#resource-identifier
+As long as the identifier is unique within your application it can be any string of characters or numbers.
+
+Google https://cloud.google.com/apis/design/resource_names#resource_id
+API services should use URL-friendly resource IDs when feasible. 
+
 
 # Options
 
