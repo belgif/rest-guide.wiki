@@ -125,16 +125,43 @@ Note: In practice, APIs often seem to support both without redirection.
 
 String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode).
 
+**7. Simple guideline**
+
+Guidelines should be easy to understand
+
 # Prior art
 
 *todo*
 
+# Options
+
+A) 
+if the codes and identifiers are always represented as fixed length => string with regexp
+otherwise: integer
+
+TODO: quid identifiers/codes that don't allow 0 is first digit like CountryNisCode (100-999)?
+
+B)
+all codes and identifiers should be encoded as string
+String representation shouldn't be ambiguous (leading zeros, spaces)
+=> regexp to enforce it
+
 # Evaluation
 
 Impact when requirement not satisfied:
+* Avoid non-intentional usage of identifiers
+  * choice of string or integer doesn't do much in avoiding non-intentional usage (e.g. still easy to parse SSIN as string)
+* Compatibility:
+** backwards compatibility shouldn't be of importance when defining new standards
+** may be of importance for compatibility with international standards
 
-*todo*
+Evaluation of options:
+* non-significant leading zeros => integer
+* conversion errors => string (importance of URL/headers)
 
-Evalution of options:
-
-*todo*
+Any guidelines will only apply to existing numerical identifiers or codes. 
+When designing the structure new codes and identifiers, we advise to apply these guidelines:
+* use a string-based format: uuid, uri, string enum or other
+* multiple string representations of a single code/identifier shouldn't be allowed (leading zeros, spaces)
+* No business meaning should be attributed to parts of the identifier. This should be captured in separate data fields. Parts with technical meaning like checksum is allowed.
+** note: some identifiers in the guide have been constructed with parts with some business meaning (e.g problem type identifiers), but no application logic should depend on this
