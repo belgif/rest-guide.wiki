@@ -69,9 +69,21 @@ e) Other
 
 Current definitions:
 
-* MunicipalityCode: numerical 5 digits
-* CountryNisCode: numerical 3 digits
+* MunicipalityCode: numerical 5 digits 10000-99999
+  * https://statbel.fgov.be/nl/over-statbel/methodologie/classificaties/geografie
+  * + special codes for regions, arrondissements, provinces, kingdom
+* part of municipalities (less used): num5 + letter A-Z
+* CountryNisCode: numerical 3 digits 100-999
 * EmployerId (beta): string with pattern '^5?\d{9}$'  - optional first digit 5 indicates a provisional NSSO number
+* NR codes: https://www.ksz-bcss.fgov.be/sites/default/files/assets/diensten_en_support/tss_registries_concepts_nl.docx (chapter 11)
+  * nobility title list: 1-26   xsd: 1-2 position string
+  * civil state xsd: integer, 0-99  
+  * type of birth certificate   xsd: integer, 0-99  
+  * subregister 0-99 int
+  * position in family 0-99 int
+  * cohousing 0-99 int
+  * postCode (text in PersonService - international type string 1-15 length) 
+  * absence code: 0-99 int
 
 # Current guideline
 
