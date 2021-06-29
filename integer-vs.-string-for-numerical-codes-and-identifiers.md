@@ -84,7 +84,7 @@ Current definitions:
   * cohousing 0-99 int
   * postCode (text in PersonService - international type string 1-15 length) 
   * absence code: 0-99 int
-* dmfa
+* dmfa https://www.socialsecurity.be/lambda/portail/glossaires/dmfa.nsf/web/glossary_home_nl
   * employerClass 0-999 int
   * workerCode 0-999
   * attestationId 0-99999999999 (up to 11 digits)
