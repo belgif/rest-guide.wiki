@@ -84,6 +84,15 @@ Current definitions:
   * cohousing 0-99 int
   * postCode (text in PersonService - international type string 1-15 length) 
   * absence code: 0-99 int
+* dmfa
+  * employerClass 0-999 int
+  * workerCode 0-999
+  * attestationId 0-99999999999 (up to 11 digits)
+  * oriolusValidationCode 0/1
+  * trusteeShipType 0/1
+  * serviceCodeType 0-999
+  * sectorDetailType 0-999
+  * ...
 
 # Current guideline
 
