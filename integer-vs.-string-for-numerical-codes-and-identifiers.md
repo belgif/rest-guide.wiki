@@ -104,52 +104,6 @@ if the values are of fixed length or not sequentially generated, type: string SH
 
 When using a string data type, each code SHOULD have a unique representation, e.g. don’t allow representations both with and without a leading zeros or spaces for a single code. If possible, specify a pattern with a regular expression restricting the allowed representations.
 
-# Requirements
-
-**1. Avoid non-intentional usage of identifiers**
-
-Operations like +, -, *, /, mod are not defined for identifiers. So we should not treat them as numericals.
-If identifiers have some internal structure like containing a checksum, then this can be expressed somehow. That is then an operator for that kind of identifiers.
-
-By treating it as an identifier we also ensure data interoperability because applications are not using it in an non-intentional usage. Like e.g. deriving from the identifier the age of person. From a data-perspective that is dangerous.
-
-**2. Conversion of non-significant leading zeros**
-
-If string with leading zeros mandatory and regexp:
-* user input may need to be pre-processed with zero-left-padding before sending to API
-
-**3. Conversion errors**
-
-Errors may occur when converting integer from/to string (e.g. with or without leading zero):
-* "880813349" != "0880813349" (string comparison) => NOK
-* 880813349 == 0880813349 (number comparison) => OK
-
-For OpenAPI-aware programs, this shouldn't be a problem (i.e. code generated from the OpenAPI file).
-Otherwise:
-* in JSON payload, the number or string type is explicit (unlike XML), lowering chance on conversion errors:
-  * "employerId": "0123456789" = string
-  * "employerId": 0123456789  = integer
-* for params in URLs or headers the type isn't implicit: 
-  * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
-
-**4. Visual verification of length**
-
-Example: mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
-
-**5. Uniqueness of resource URI**
-
-If integer in URLs; multiple representations possible: /employers/0123456789 => should it redirect to /employers/123456789 to keep resource URI unique?
-
-Note: In practice, APIs often seem to support both without redirection.
-
-**6. Compatibility**
-
-String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode).
-
-**7. Simple guideline**
-
-Guidelines should be easy to understand
-
 # Prior art
 
 _Zalando_
@@ -200,6 +154,46 @@ B)
 all codes and identifiers should be encoded as string
 String representation shouldn't be ambiguous (leading zeros, spaces)
 => regexp to enforce it
+
+# Requirements
+
+**1. Avoid non-intentional usage of identifiers**
+
+Operations like +, -, *, /, mod are not defined for identifiers. So we should not treat them as numericals.
+If identifiers have some internal structure like containing a checksum, then this can be expressed somehow. That is then an operator for that kind of identifiers.
+
+By treating it as an identifier we also ensure data interoperability because applications are not using it in an non-intentional usage. Like e.g. deriving from the identifier the age of person. From a data-perspective that is dangerous.
+
+**2. Conversion of non-significant leading zeros**
+
+If string with leading zeros mandatory and regexp:
+* user input may need to be pre-processed with zero-left-padding before sending to API
+
+**3. Conversion errors**
+
+Errors may occur when converting integer from/to string (e.g. with or without leading zero):
+* "880813349" != "0880813349" (string comparison) => NOK
+* 880813349 == 0880813349 (number comparison) => OK
+
+For OpenAPI-aware programs, this shouldn't be a problem (i.e. code generated from the OpenAPI file).
+Otherwise:
+* in JSON payload, the number or string type is explicit (unlike XML), lowering chance on conversion errors:
+  * "employerId": "0123456789" = string
+  * "employerId": 0123456789  = integer
+* for params in URLs or headers the type isn't implicit: 
+  * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
+
+**4. Visual verification of length**
+
+Example: mandatory length 10 for cbe number is handy to avoid having to count the number of digits to distinguish between enterprise and establishment unit.
+
+**5. Compatibility**
+
+String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode).
+
+**6. Simple guideline**
+
+Guidelines should be easy to understand
 
 # Evaluation
 
