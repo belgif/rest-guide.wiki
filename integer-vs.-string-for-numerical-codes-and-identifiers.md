@@ -152,7 +152,7 @@ Guidelines should be easy to understand
 
 # Prior art
 
-Zalando: 
+_Zalando_
 
 https://opensource.zalando.com/restful-api-guidelines/#228
  MUST use URL-friendly resource identifiers: [a-zA-Z0-9:._\-/]* [228]
@@ -160,19 +160,33 @@ https://opensource.zalando.com/restful-api-guidelines/#228
 https://opensource.zalando.com/restful-api-guidelines/#144
 SHOULD only use UUIDs if necessary [144]
 
-PayPal 
+_PayPal_
+
 https://github.com/paypal/api-standards/blob/master/api-style-guide.md#resource-identifiers
 APIs MUST NOT use the database sequence number as the resource identifier.
 A UUID, Hashed Id (HMAC based) is preferred as a resource identifier.
 Resource IDs SHOULD try to use either Resource Identifier Characters or ASCII characters. There SHOULD NOT be any ID using UTF-8 characters.
 Enumeration values can be used as sub-resource IDs. String representation of the enumeration value SHOULD be used.
 
-Austrialian Government https://api.gov.au/standards/national_api_standards/definitions.html#resource-identifier
+_Austrialian Government_ https://api.gov.au/standards/national_api_standards/definitions.html#resource-identifier
 As long as the identifier is unique within your application it can be any string of characters or numbers.
 
-Google https://cloud.google.com/apis/design/resource_names#resource_id
+_Google_ https://cloud.google.com/apis/design/resource_names#resource_id
 API services should use URL-friendly resource IDs when feasible. 
 
+_Vlaanderen_
+
+Een resource identifier dient één enkele (desnoods applicatie geconcateneerde) unieke key te zijn waarmee één resource zal terug te vinden zijn.
+
+De unieke key moet voldoen aan semantische coherentie. Dat wil zeggen dat het niet toegelaten is dat dezelfde unieke key zal gebruikt worden om doorheen de tijd naar verschillende objecten te verwijzen. De toestand van dat object waarnaar het verwijst kan wel wijzigen.
+Gebruik geen URI als resource identifier. Bij voorkeur worden GUID's of long integers aangeraden. Bestaande businessdomein identificatoren zoals ISBN-nummers, CAPA key, rijksregisternummers, ... vormen ook een goede keuze.
+
+Motivatie: URI's als resource identifier zijn lang én vereisen het toepassen van URL encoding, wat de leesbaarheid en het gebruik van de API bemoeilijkt.
+
+
+_Heroku_ https://geemus.gitbooks.io/http-api-design/content/en/responses/provide-resource-uuids.html
+
+Give each resource an id attribute by default. Use UUIDs unless you have a very good reason not to. Don’t use IDs that won’t be globally unique across instances of the service or other resources in the service, especially auto-incrementing IDs.
 
 # Options
 
