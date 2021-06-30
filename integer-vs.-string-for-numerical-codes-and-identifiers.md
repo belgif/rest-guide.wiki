@@ -114,6 +114,11 @@ https://opensource.zalando.com/restful-api-guidelines/#228
 https://opensource.zalando.com/restful-api-guidelines/#144
 SHOULD only use UUIDs if necessary [144]
 
+* lists usability disadvantages of UUIDs
+* UUIDs should be avoided when not needed for large scale id generation. Instead, for instance, server side support with id generation can be preferred
+* Please be aware that sequential, strictly monotonically increasing numeric identifiers may reveal critical, confidential business information, like order volume, to non-privileged clients.
+* In any case, we should always use string rather than number type for identifiers. This gives us more flexibility to evolve the identifier naming scheme. Accordingly, if used as identifiers, UUIDs should not be qualified using a format property.
+
 _PayPal_
 
 https://github.com/paypal/api-standards/blob/master/api-style-guide.md#resource-identifiers
@@ -137,6 +142,9 @@ Gebruik geen URI als resource identifier. Bij voorkeur worden GUID's of long int
 
 Motivatie: URI's als resource identifier zijn lang én vereisen het toepassen van URL encoding, wat de leesbaarheid en het gebruik van de API bemoeilijkt.
 
+[ ... ]
+
+Indien men identificatoren wenst te ontsluiten op het web, dan verwijzen we naar de URI standaard voor persistente identificatoren.
 
 _Heroku_ https://geemus.gitbooks.io/http-api-design/content/en/responses/provide-resource-uuids.html
 
@@ -182,6 +190,7 @@ Otherwise:
   * "employerId": 0123456789  = integer
 * for params in URLs or headers the type isn't implicit: 
   * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
+  * when parsing params in URL, only server is affected, for HTTP headers both server and client may be affected
 
 **4. Visual verification of length**
 
