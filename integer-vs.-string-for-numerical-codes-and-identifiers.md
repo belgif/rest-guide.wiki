@@ -122,15 +122,22 @@ SHOULD only use UUIDs if necessary [144]
 _PayPal_
 
 https://github.com/paypal/api-standards/blob/master/api-style-guide.md#resource-identifiers
+
 APIs MUST NOT use the database sequence number as the resource identifier.
 A UUID, Hashed Id (HMAC based) is preferred as a resource identifier.
 Resource IDs SHOULD try to use either Resource Identifier Characters or ASCII characters. There SHOULD NOT be any ID using UTF-8 characters.
 Enumeration values can be used as sub-resource IDs. String representation of the enumeration value SHOULD be used.
 
-_Austrialian Government_ https://api.gov.au/standards/national_api_standards/definitions.html#resource-identifier
+_Austrialian Government_ 
+
+https://api.gov.au/standards/national_api_standards/definitions.html#resource-identifier
+
 As long as the identifier is unique within your application it can be any string of characters or numbers.
 
-_Google_ https://cloud.google.com/apis/design/resource_names#resource_id
+_Google_ 
+
+https://cloud.google.com/apis/design/resource_names#resource_id
+
 API services should use URL-friendly resource IDs when feasible. 
 
 _Vlaanderen_
@@ -146,7 +153,9 @@ Motivatie: URI's als resource identifier zijn lang én vereisen het toepassen va
 
 Indien men identificatoren wenst te ontsluiten op het web, dan verwijzen we naar de URI standaard voor persistente identificatoren.
 
-_Heroku_ https://geemus.gitbooks.io/http-api-design/content/en/responses/provide-resource-uuids.html
+_Heroku_ 
+
+https://geemus.gitbooks.io/http-api-design/content/en/responses/provide-resource-uuids.html
 
 Give each resource an id attribute by default. Use UUIDs unless you have a very good reason not to. Don’t use IDs that won’t be globally unique across instances of the service or other resources in the service, especially auto-incrementing IDs.
 
@@ -210,8 +219,8 @@ Impact when requirement not satisfied:
 * Avoid non-intentional usage of identifiers
   * choice of string or integer doesn't do much in avoiding non-intentional usage (e.g. still easy to parse SSIN as string)
 * Compatibility:
-** backwards compatibility shouldn't be of importance when defining new standards
-** may be of importance for compatibility with international standards
+  * backwards compatibility shouldn't be of importance when defining new standards
+  * may be of importance for compatibility with international standards
 
 Evaluation of options:
 * non-significant leading zeros => integer
@@ -222,4 +231,4 @@ When designing the structure new codes and identifiers, we advise to apply these
 * use a string-based format: uuid, uri, string enum or other
 * multiple string representations of a single code/identifier shouldn't be allowed (leading zeros, spaces)
 * No business meaning should be attributed to parts of the identifier. This should be captured in separate data fields. Parts with technical meaning like checksum is allowed.
-** note: some identifiers in the guide have been constructed with parts with some business meaning (e.g problem type identifiers), but no application logic should depend on this
+  * note: some identifiers in the guide have been constructed with parts with some business meaning (e.g problem type identifiers), but no application logic should depend on this
