@@ -1,6 +1,10 @@
 # Scope
 
-Establish guidelines how to design new resource identifiers (string, integer, URI, UUID, ...)
+Establish guidelines how to design new resource identifiers (string, integer, URI, UUID, ...).
+
+This includes codes, which can be seen as a special type of identifiers:
+* they have an exhaustive list of possible values that doesn't change frequently over time 
+* each code identifies a concept (example: a country, a gender, ...).
 
 # Requirements
 
