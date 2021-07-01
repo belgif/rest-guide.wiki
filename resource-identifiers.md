@@ -112,3 +112,16 @@ Give each resource an id attribute by default. Use UUIDs unless you have a very 
   * unconstrained, regexp pattern, fixed/max length, ...
 * integer
   * unconstrained, min/max value, ...
+
+# New rule (draft)
+
+When designing the structure new codes and identifiers, we advise to apply these guidelines:
+* use a string-based format: uuid, uri, string enum or other, according to requirements of the identifier
+  * (include possible list of requirements of this wiki page in REST guide)
+* multiple string representations of a single code/identifier shouldn't be allowed (leading zeros, spaces)
+* No business meaning should be attributed to parts of the identifier. This should be captured in separate data fields. Parts with technical meaning like checksum is allowed.
+  * note: some identifiers in the guide have been constructed with parts with some business meaning (e.g problem type identifiers), but no application logic should depend on this
+* a regexp may be specified if helpful for input validation or hint of structure, but shouldn't be too restrictive in order to evolve the format
+* for codes:
+  * string values SHOULD be declared in lowerCamelCase, just as property names. (even if not listed in enum)
+  * A fixed list of possible values can be specified using enum. However, this may make it harder to change the list of possible values, as client applications will often depend on the specified list e.g. by using code generation. enum SHOULD only be used when the list of values is unlikely to change or when changing it has a big impact on clients of the API.
