@@ -162,7 +162,9 @@ TODO: quid identifiers/codes that don't allow 0 is first digit like CountryNisCo
 B)
 
 All codes and identifiers should be encoded as string.
-String representation shouldn't be ambiguous (leading zeros, spaces) => regexp to enforce it
+String representation shouldn't be ambiguous (leading zeros, spaces) => regexp to enforce it, either by:
+* B1) disallowing leading zeroes e.g. `^0|([1-9]\d{1-2})$` for 0-999
+* B2) mandate leading zeroes e.g. `^\d{3}$` for 000-999
 
 # Evaluation
 
