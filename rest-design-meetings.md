@@ -3,7 +3,7 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2021-09-08
+## Meeting 2021-09-08 (proposed agenda)
 
 * Validation of agenda
 * Current WG status:
