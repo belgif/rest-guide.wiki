@@ -106,19 +106,6 @@ if the values are of fixed length or not sequentially generated, type: string SH
 
 When using a string data type, each code SHOULD have a unique representation, e.g. don’t allow representations both with and without a leading zeros or spaces for a single code. If possible, specify a pattern with a regular expression restricting the allowed representations.
 
-# Options
-
-A) 
-if the codes and identifiers are always represented as fixed length => string with regexp
-otherwise: integer
-
-TODO: quid identifiers/codes that don't allow 0 is first digit like CountryNisCode (100-999)?
-
-B)
-all codes and identifiers should be encoded as string
-String representation shouldn't be ambiguous (leading zeros, spaces)
-=> regexp to enforce it
-
 # Requirements
 
 **1. Avoid non-intentional usage of identifiers**
@@ -146,7 +133,7 @@ Otherwise:
   * "employerId": 0123456789  = integer
 * for params in URLs or headers the type isn't implicit: 
   * /employers/0123456789 and /employers/123456789 => employer id can be both interpreted as string or integer
-  * when parsing params in URL, only server is affected, for HTTP headers both server and client may be affected
+  * when parsing params in URL, only server is affected, in case of HTTP headers both server and client may be affected
 
 **4. Visual verification of length**
 
@@ -156,9 +143,26 @@ Example: mandatory length 10 for cbe number is handy to avoid having to count th
 
 String for all numerical ids goes against the stream - it is big departure from existing systems and habits (e.g. GenderCode).
 
-**6. Simple guideline**
+**6. Simplicity of guideline**
 
 Guidelines should be easy to understand
+
+# New guidelines (draft)
+
+2 options. 
+
+Note that these guidelines will only apply to existing numerical identifiers or codes. For new ones, see https://github.com/belgif/rest-guide/wiki/resource-identifiers.
+
+A) 
+if the numerical codes and identifiers are always represented as fixed length => string with regexp
+otherwise: integer (representation with and without leading zeroes)
+
+TODO: quid identifiers/codes that don't allow 0 is first digit like CountryNisCode (100-999)?
+
+B)
+
+All codes and identifiers should be encoded as string.
+String representation shouldn't be ambiguous (leading zeros, spaces) => regexp to enforce it
 
 # Evaluation
 
@@ -170,7 +174,7 @@ Impact when requirement not satisfied:
   * may be of importance for compatibility with international standards
 
 Evaluation of options:
-* non-significant leading zeros => integer
-* conversion errors => string (importance of URL/headers)
-
-Any guidelines will only apply to existing numerical identifiers or codes. For new ones, see https://github.com/belgif/rest-guide/wiki/resource-identifiers.
+* Effort of adding non-significant leading zeros => option A doesn't require conversion
+* errors due to bad conversion
+  * errors may occur in both option A or option B if wrong type is used (deviating from the OpenAPI spec)
+  * for existing identifiers that are commonly represented with optional leading zeroes, probability on programming errors is lower in option A because they are ignored
