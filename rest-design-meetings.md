@@ -3,22 +3,51 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2021-04-xx (proposed agenda)
+## Meeting 2021-09-08
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
-  * styleguide updates
+  * styleguide updates: new version published
 * Overview of new issues:
-  * none yet
+  * [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers - split from [#60](https://github.com/belgif/rest-guide/issues/60)
 * Issues to discuss:
+  * [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers
+  * [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update)
-  * [#39](https://github.com/belgif/rest-guide/issues/39) problem type identifier - conclusions - Peter
-  * [#75](https://github.com/belgif/rest-guide/issues/75) consistent use of charset in all JSON media types - PR #77 - Peter
   * [#70](https://github.com/belgif/rest-guide/issues/70) interpretation of query parameters (split from #69) - Willem
-  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
-  * [#67](https://github.com/belgif/rest-guide/issues/67) representing unexpected failures and trace IDs in OpenAPI - Peter
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling (status update)
+  * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation - Peter
 * next meeting: date and issues to discuss
+
+## Meeting 2021-06-23
+
+* Validation of agenda
+* REST standards on ReUse website
+* Current WG status:
+  * number of open issues: 26 (=), 9 in progress, 17 on backlog
+* new issues: none
+* review of (unpublished) styleguide changes: problem type identifiers [#39](https://github.com/belgif/rest-guide/issues/39), charset guidelines [#75](https://github.com/belgif/rest-guide/issues/75)
+* Issues discussed:
+  * [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers
+* next meeting: 2021-09-08
+
+## Meeting 2021-04-28
+
+* Validation of agenda
+* REST standards presentation - feedback
+* Current WG status:
+  * number of open issues: 26 (+1), 9 in progress, 17 on backlog
+  * styleguide updates (not yet published - $ref values fixed and StopLight not open-source)
+  * data types: new issue on Money type
+* Overview of new issues:
+  * [#79](https://github.com/belgif/rest-guide/issues/79) decimal numbers
+  * [#78](https://github.com/belgif/rest-guide/issues/78) fix of $ref example values
+* Issues discussed:
+  * [#75](https://github.com/belgif/rest-guide/issues/75) consistent use of charset in all JSON media types - PR #77 - Peter
+  * [#39](https://github.com/belgif/rest-guide/issues/39) problem type identifier - conclusions - Peter
+  * [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers
+* next meeting: 2021-06-23
 
 ## Meeting Problem Identifier 2021-03-24 (agenda)
 
