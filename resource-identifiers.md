@@ -115,6 +115,7 @@ Give each resource an id attribute by default. Use UUIDs unless you have a very 
 
 # New rule (draft)
 
+Where there's already an existing business domain identifiers for the resource (e.g. ISBN numbers, CAPA key, social security identification number, ...), they should be used.
 When designing the structure new codes and identifiers, we advise to apply these guidelines:
 * use a string-based format: uuid, uri, string enum or other, according to requirements of the identifier
   * probably impossible to have a single format that covers all requirements
