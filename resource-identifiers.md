@@ -117,6 +117,7 @@ Give each resource an id attribute by default. Use UUIDs unless you have a very 
 
 When designing the structure new codes and identifiers, we advise to apply these guidelines:
 * use a string-based format: uuid, uri, string enum or other, according to requirements of the identifier
+  * probably impossible to have a single format that covers all requirements
   * (include possible list of requirements of this wiki page in REST guide)
 * multiple string representations of a single code/identifier shouldn't be allowed (leading zeros, spaces)
 * No business meaning should be attributed to parts of the identifier. This should be captured in separate data fields. Parts with technical meaning like checksum is allowed.
