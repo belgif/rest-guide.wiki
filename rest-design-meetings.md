@@ -11,6 +11,8 @@ Older meeting reports:
   * styleguide updates: new version published
 * Overview of new issues:
   * [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers - split from [#60](https://github.com/belgif/rest-guide/issues/60)
+  * [#82](https://github.com/belgif/rest-guide/issues/82) create belgif-openapi-bom
+  * [#83](https://github.com/belgif/rest-guide/issues/83) problem type for 503 - Service Unavailable
 * Issues to discuss:
   * [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers
   * [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers
