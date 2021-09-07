@@ -1,6 +1,6 @@
 # Scope
 
-Establish guidelines how to represent numerical codes and identifiers:
+Establish guidelines how to represent existing numerical codes and identifiers:
 * either integer-based with restrictions on minimal/maximal value
 * as string-based types with regexp
   * either fixed-width mandating any leading zeros
@@ -157,7 +157,7 @@ A)
 if the numerical codes and identifiers are always represented as fixed length => string with regexp
 otherwise: integer (representation with and without leading zeroes)
 
-TODO: quid identifiers/codes that don't allow 0 is first digit like CountryNisCode (100-999)?
+TODO: what to choose for identifiers/codes that don't allow 0 as first digit like CountryNisCode (100-999)?
 
 B)
 
