@@ -149,22 +149,21 @@ Guidelines should be easy to understand
 
 # New guidelines (draft)
 
-2 options. 
-
 Note that these guidelines will only apply to existing numerical identifiers or codes. For new ones, see https://github.com/belgif/rest-guide/wiki/resource-identifiers.
 
-A) 
-if the numerical codes and identifiers are always represented as fixed length => string with regexp
-otherwise: integer (representation with and without leading zeroes)
+## Proposal A
+
+* If the numerical codes and identifiers are commonly represented as fixed length (leading zeros are present) => string with regexp
+* otherwise (variable length or insignificant leading zeros): integer (representation with and without leading zeroes)
 
 TODO: what to choose for identifiers/codes that don't allow 0 as first digit like CountryNisCode (100-999)?
 
-B)
+## Proposal B
 
 All codes and identifiers should be encoded as string.
 String representation shouldn't be ambiguous (leading zeros, spaces) => regexp to enforce it, either by:
-* B1) disallowing leading zeroes e.g. `^0|([1-9]\d{1-2})$` for 0-999
-* B2) mandate leading zeroes e.g. `^\d{3}$` for 000-999
+* Proposal B1) disallowing leading zeroes e.g. `^0|([1-9]\d{1-2})$` for 0-999
+* Proposal B2) mandate leading zeroes e.g. `^\d{3}$` for 000-999
 
 # Evaluation
 
