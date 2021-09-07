@@ -6,6 +6,8 @@ This includes codes, which can be seen as a special type of identifiers:
 * they have an exhaustive list of possible values that doesn't change frequently over time 
 * each code identifies a concept (example: a country, a gender, ...).
 
+Related issue: https://github.com/belgif/rest-guide/issues/81
+
 # Requirements
 
 A resource identifier should be stable over time, i.e. should not change when properties of the resource change, nor should it point to different resources over time.
