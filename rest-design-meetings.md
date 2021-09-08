@@ -21,7 +21,7 @@ Older meeting reports:
   * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation - Peter
 * next meeting: date and issues to discuss
 
-## Meeting 2021-09-08 (proposed agenda)
+## Meeting 2021-09-08
 
 * Validation of agenda
 * Current WG status:
