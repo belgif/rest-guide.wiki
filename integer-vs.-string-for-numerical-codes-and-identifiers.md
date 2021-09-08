@@ -156,7 +156,7 @@ Note that these guidelines will only apply to existing numerical identifiers or 
 * If the numerical codes and identifiers are commonly represented as fixed length (leading zeros are present) => string with regexp
 * otherwise (variable length or insignificant leading zeros): integer (representation with and without leading zeroes)
 
-TODO: what to choose for identifiers/codes that don't allow 0 as first digit like CountryNisCode (100-999)?
+TODO: what to choose for identifiers/codes that don't allow 0 as first digit like CountryNisCode (100-999) or GenderCode (0,1,2)?
 
 ## Proposal B
 
@@ -175,7 +175,7 @@ Impact when requirement not satisfied:
   * may be of importance for compatibility with international standards
 
 Evaluation of options:
-* Effort of adding non-significant leading zeros => option A doesn't require conversion
+* Effort of adding (for input) or dropping (for displaying) non-significant leading zeros => option A doesn't require conversion
 * errors due to bad conversion
   * errors may occur in both option A or option B if wrong type is used (deviating from the OpenAPI spec)
   * for existing identifiers that are commonly represented with optional leading zeroes, probability on programming errors is lower in option A because they are ignored
