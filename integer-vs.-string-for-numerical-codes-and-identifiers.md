@@ -156,7 +156,9 @@ Note that these guidelines will only apply to existing numerical identifiers or 
 * If the numerical codes and identifiers are commonly represented as fixed length (leading zeros are present) => string with regexp
 * otherwise (variable length or insignificant leading zeros): integer (representation with and without leading zeroes)
 
-TODO: what to choose for identifiers/codes that don't allow 0 as first digit like CountryNisCode (100-999) or GenderCode (0,1,2)?
+For fixed length numbers that don't allow 0 as first digit like CountryNisCode (100-999) or GenderCode (0,1,2):
+* Proposal A1) as integers
+* Proposal A2) as strings
 
 ## Proposal B
 
@@ -179,3 +181,67 @@ Evaluation of options:
 * errors due to bad conversion
   * errors may occur in both option A or option B if wrong type is used (deviating from the OpenAPI spec)
   * for existing identifiers that are commonly represented with optional leading zeroes, probability on programming errors is lower in option A because they are ignored
+* simplicity:
+  * Both A and B guidelines have similar degree of complexity (with "always string", complexity of leading zeroes remains)
+  * regular expressions become
+  * OpenAPI type most readable in proposal A1 (which allows to use "minimum" and "maximum")
+* evolvability: 
+  * OpenAPI types have to be updated in all proposals if code list format change
+  * B2 is difficult to evolve: if code list needs to be extended to allow additional digit, leading zero needs to be added also for existing code values
+
+Considering these points, the work group decided to standardize proposal A1.
+
+Example: 
+
+WorkerCode is a numerical code in range 0-999. Leading zeroes are optional and ignored in its common representation. How to represent workerCode 5 in an API?
+
+A) as integer
+
+```
+URL: /workerCodes/5
+JSON: 
+{
+ "workerCode": 5
+}
+
+WorkerCode:
+  type: integer
+  format: int32
+  minimum: 0
+  maximum: 999
+```
+
+B1) as string forbidding leading zeroes
+
+```
+URL: /workerCodes/5
+JSON: 
+{
+ "workerCode": "5"
+}
+
+WorkerCode:
+  type: string
+  pattern: "^0|([1-9]\d{1-2}"
+
+```
+
+! if user input (e.g. web form) is "005", pre-processing is needed to strip the leading zeroes
+
+B2) mandatory leading zeroes
+
+```
+URL: /workerCodes/005
+JSON: 
+{
+ "workerCode": "005"
+}
+
+WorkerCode:
+  type: string
+  pattern: "^\d{3}"
+```
+
+! if user input (e.g. web form) is "5", pre-processing is needed to add leading zeroes
+
+
