@@ -32,6 +32,8 @@ Some other REST style guides from the industry:
 
 [Vlaamse overheid](https://data.vlaanderen.be/doc/richtlijnen/iv-rest-api-richtlijnen/)
 
+[Burgerprofiel Vlaanderen](https://vlaamseoverheid.atlassian.net/wiki/spaces/IKPubliek/pages/2076934790/Algemene+REST+API-specificaties) (builds upon Vlaamse Overheid's guidelines)
+
 **Other compilations**
 
 http://apistylebook.com/design/guidelines/ (or [sorted by topic](http://apistylebook.com/design/topics/))
