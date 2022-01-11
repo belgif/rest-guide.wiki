@@ -3,7 +3,25 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2021-10-20 (proposed agenda)
+## Meeting 2022-01-12 (proposed agenda)
+
+* Validation of agenda
+* Current WG status:
+  * number of open issues
+  * styleguide and openapi schemas updates
+* Review of pull requests
+  * [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers
+  * [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers
+  * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation
+* Overview of new issues
+* Issues to discuss:
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update)
+  * [#70](https://github.com/belgif/rest-guide/issues/70) interpretation of query parameters (split from #69) - Willem
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling (status update)
+  * [#79](https://github.com/belgif/rest-guide/issues/79) decimal numbers - Peter
+* next meeting: date and issues to discuss
+
+## Meeting 2021-10-20
 
 * Validation of agenda
 * Current WG status:
