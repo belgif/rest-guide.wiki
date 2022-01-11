@@ -9,10 +9,12 @@ Older meeting reports:
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
+    * deprecation of CbeNumber
 * Review of pull requests
-  * [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers
-  * [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers
+  * [#84](https://github.com/belgif/rest-guide/pull/84) identifiers (PR for [#60](https://github.com/belgif/rest-guide/issues/60) numerical identifiers and [#81](https://github.com/belgif/rest-guide/issues/81) designing resource identifiers)
   * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation
+  * [#86](https://github.com/belgif/rest-guide/pull/86) representing deprecation in different OpenAPI versions
+  * updates for OpenAPI 3.0 (WIP)
 * Overview of new issues
 * Issues to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update)
