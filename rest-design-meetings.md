@@ -12,10 +12,14 @@ Older meeting reports:
 * Review of pull requests
   * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation - Peter
   * [#79](https://github.com/belgif/rest-guide/issues/79) decimal numbers - Peter
+    * openapi-problem [#4](https://github.com/belgif/openapi-problem/pull/4): add type for input validation problem
 * Overview of new issues
 * Issues to discuss:
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST companies example API (status update) - Willem
-  * (to be completed)
+  * #91 move REST guide to belgif.be
+  * #92 Create resource: allow returning resource representation
+  * #19 REST companies example API (status update)
+  * #70 interpretation of query parameters
+
 * next meeting: date and issues to discuss
 
 ## Meeting 2022-01-12
