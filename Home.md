@@ -28,7 +28,7 @@ Some other REST style guides from the industry:
 
 [Microsoft REST API guidelines](https://github.com/Microsoft/api-guidelines/blob/vNext/Guidelines.md)
 
-[DigiPolis Antwerpen API requirements](https://github.com/digipolisantwerpdocumentation/api-requirements)
+[DigiPolis Antwerpen API guidelines](https://antwerp-api.digipolis.be/)
 
 [Vlaamse overheid](https://data.vlaanderen.be/doc/richtlijnen/iv-rest-api-richtlijnen/)
 
