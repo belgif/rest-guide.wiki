@@ -3,24 +3,44 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2022-03-16 (proposed agenda)
+## Meeting 2022-06-15 (proposed agenda)
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
-* Review of pull requests
+* review of pull requests:
+  * #92 Create resource: allow returning resource representation (PR under construction)
+  * #70 interpretation of query parameters (PR under construction)
+* Overview of new issues
+* Issues to discuss:
+  * #91 move REST guide to belgif.be (status update)
+  * #94 Naming convention for codes
+  * #67 representing non-API-specific problems and trace IDs
+* next meeting: date and issues to discuss
+
+## Meeting 2022-03-30
+
+* Validation of agenda
+* Current WG status:
+  * number of open issues: 30 (4 new, 3 closed)
+  * styleguide updates: new version published 2022-01-12
+* pull requests were reviewed and approved:
   * [#74](https://github.com/belgif/rest-guide/issues/74) problem response for (non-schema) input validation - Peter
   * [#79](https://github.com/belgif/rest-guide/issues/79) decimal numbers - Peter
     * openapi-problem [#4](https://github.com/belgif/openapi-problem/pull/4): add type for input validation problem
-* Overview of new issues
-* Issues to discuss:
+  * #70 interpretation of query parameters - approved with small changes
+* Overview of new issues:
+  * #89 track OpenAPI 3.1 support in tooling (backlog)
   * #91 move REST guide to belgif.be
   * #92 Create resource: allow returning resource representation
-  * #19 REST companies example API (status update)
-  * #70 interpretation of query parameters
-
-* next meeting: date and issues to discuss
+  * #94 Naming convention for codes
+* Review of openapi types: openapi-money approved (published), others approved, but pending validation of functional WG
+* Issues discussed:
+  * #91 move REST guide to belgif.be
+  * #92 Create resource: allow returning resource representation
+  * #34 styleguide compliance validator
+* next meeting: scheduled June 16th
 
 ## Meeting 2022-01-12
 
