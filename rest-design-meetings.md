@@ -13,6 +13,7 @@ Older meeting reports:
   * #92 Create resource: allow returning resource representation (PR under construction)
   * #70 interpretation of query parameters (PR under construction)
 * Overview of new issues
+  * SocSec defined standards for history, locks, bookmarks. Do we review them and add to G-Cloud standards?
 * Issues to discuss:
   * #91 move REST guide to belgif.be (status update)
   * #94 Naming convention for codes
