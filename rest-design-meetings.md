@@ -3,6 +3,21 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2022-09-14 (proposed agenda)
+
+* Validation of agenda
+* Current WG status:
+  * number of open issues
+  * styleguide and openapi schemas updates
+* review of pull requests:
+  * PR for [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes (WIP)
+* Overview of new issues
+* Issues to discuss:
+  * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be - status update
+  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
+  * [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
+* next meeting: date and issues to discuss
+
 ## Meeting 2022-06-15
 
 * Validation of agenda
@@ -15,7 +30,7 @@ Older meeting reports:
   * SocSec defined standards for history, locks, bookmarks. Do we review them and add to G-Cloud standards?
 * Issues to discuss:
   * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be
-  * [#34](https://github.com/belgif/rest-guide/issues/34)(https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
+  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
   * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
 * next meeting: date and issues to discuss
 
