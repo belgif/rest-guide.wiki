@@ -3,21 +3,20 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2022-06-15 (proposed agenda)
+## Meeting 2022-06-15
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
 * review of pull requests:
-  * #92 Create resource: allow returning resource representation (PR under construction)
-  * #70 interpretation of query parameters (PR under construction)
+  * #92 Create resource: allow returning resource representation (PR #95)
 * Overview of new issues
   * SocSec defined standards for history, locks, bookmarks. Do we review them and add to G-Cloud standards?
 * Issues to discuss:
-  * #91 move REST guide to belgif.be (status update)
-  * #94 Naming convention for codes
-  * #67 representing non-API-specific problems and trace IDs
+  * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be
+  * [#34](https://github.com/belgif/rest-guide/issues/34)(https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
 * next meeting: date and issues to discuss
 
 ## Meeting 2022-03-30
