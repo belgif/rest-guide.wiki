@@ -12,6 +12,7 @@ Older meeting reports:
 * review of pull requests:
   * PR for [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes (WIP)
 * Overview of new issues
+  * [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
 * Issues to discuss:
   * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be - status update
   * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
