@@ -3,20 +3,22 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2022-09-14 (proposed agenda)
+## Meeting 2022-10-26 (proposed agenda)
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
 * review of pull requests:
-  * PR for [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes (WIP)
+  * [openapi-problem PR6](https://github.com/belgif/openapi-problem/pull/6)  Add a problem response type for InputValidationProblem
 * Overview of new issues
   * [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
-* Issues to discuss:
+* Closed issues:
   * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be - status update
+* Issues to discuss:
   * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
   * [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
 * next meeting: date and issues to discuss
 
 ## Meeting 2022-06-15
