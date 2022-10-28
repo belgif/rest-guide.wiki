@@ -13,7 +13,6 @@ Older meeting reports:
 * review of pull requests:
   * PR being created for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
   * PR being created for [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
-  * PR being created for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
 * Overview of new issues
 * Closed issues
   * [#92](https://github.com/belgif/rest-guide/issues/92) Allow response body for resource creation
