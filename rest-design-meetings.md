@@ -3,22 +3,45 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2022-10-26 (proposed agenda)
+## Meeting 2022-12-xx (proposed agenda)
 
 * Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
 * review of pull requests:
-  * [openapi-problem PR6](https://github.com/belgif/openapi-problem/pull/6)  Add a problem response type for InputValidationProblem
+  * PR being created for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
+  * PR being created for [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
+  * PR being created for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
+* Overview of new issues
+* Closed issues (to be completed)
+  * [#92](https://github.com/belgif/rest-guide/issues/92) Allow response body for resource creation
+* Issues to discuss:
+  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator - status update
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+* next meeting: date and issues to discuss
+
+## Meeting 2022-10-26
+* Validation of agenda
+* Current WG status:
+  * number of open issues: 24 (1 closed, 1 opened)
+  * styleguide and openapi schemas updates
+    * openapi-problem/openapi-common with doc href links to belgif.be
+    * openapi-organization-identifier and openapi-employment-identifier
+* WG communication:
+  * PSD2 financial standards: some banks define APIs with money as string (like openapi-money), some as number. The PSD2 standard doesn't define types.
+* review of pull requests:
+  * validated [openapi-problem PR6](https://github.com/belgif/openapi-problem/pull/6)  Add a problem response type for InputValidationProblem
+  * validated [PR95](https://github.com/belgif/rest-guide/pull/95) Allow response body for resource creation
 * Overview of new issues
   * [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
 * Closed issues:
-  * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be - status update
-* Issues to discuss:
+  * [#91](https://github.com/belgif/rest-guide/issues/91) move REST guide to belgif.be - completed
+* Issues discussed:
+  * [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
   * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
   * [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
-  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+* Postponed: [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
 * next meeting: date and issues to discuss
 
 ## Meeting 2022-06-15
