@@ -9,6 +9,7 @@ Older meeting reports:
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
+    * updated guide published with #92
 * review of pull requests:
   * PR being created for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
   * PR being created for [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
