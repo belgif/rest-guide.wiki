@@ -3,23 +3,43 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2022-12-xx (proposed agenda)
+## Meeting 2023-02-15
 
-* Validation of agenda
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
-    * updated guide published with #92
 * review of pull requests:
-  * PR being created for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
-  * PR being created for [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
-* Overview of new issues
+  * PR being created for [#94](https://github.com/belgif/rest-guide/issues/94) naming conventions for codes
+* Overview of new issues:
+  * [#101](https://github.com/belgif/rest-guide/issues/101) Descriptions of codes
 * Closed issues
-  * [#92](https://github.com/belgif/rest-guide/issues/92) Allow response body for resource creation
 * Issues to discuss:
   * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator - status update
   * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+  * [#98](https://github.com/belgif/rest-guide/issues/98) special chars in sorting parameter values
 * next meeting: date and issues to discuss
+
+## Meeting 2022-12-06
+
+* Current WG status:
+  * number of open issues: 24 (1 closed, 1 opened)
+  * styleguide and openapi schemas updates
+    * updated guide published with #92
+    * openapi-problem 1.3.0 released with InputValidationProblemResponse
+* WG Communication:
+  * PR #99 with typo fix
+  * issue #98 on special chars in sorting parameter values
+* experiences with applying REST guide within organization
+* review of pull requests:
+  * PR approved for [#96](https://github.com/belgif/rest-guide/issues/96) don't require authN/authZ for swagger/openapi access
+  * PR approved for [#67](https://github.com/belgif/rest-guide/issues/67) representing non-API-specific problems and trace IDs in OpenAPI
+* Closed issues
+  * [#92](https://github.com/belgif/rest-guide/issues/92) Allow response body for resource creation
+* Issues discussed:
+  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator - status update
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+  * [#98](https://github.com/belgif/rest-guide/issues/98) special chars in sorting parameter values
+* next meeting: 2023-02-15
 
 ## Meeting 2022-10-26
 * Validation of agenda
