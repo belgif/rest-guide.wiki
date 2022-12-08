@@ -8,6 +8,8 @@ Older meeting reports:
 * Current WG status:
   * number of open issues
   * styleguide and openapi schemas updates
+    * new update published on 2022-12-07
+    * openapi-common 1.3.0 published with updated dependency on openapi-problem 1.3.0
 * review of pull requests:
   * PR being created for [#94](https://github.com/belgif/rest-guide/issues/94) naming conventions for codes
 * Overview of new issues:
