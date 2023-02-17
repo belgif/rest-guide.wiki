@@ -3,22 +3,60 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2023-03-15
+* WG status:
+  * evolution of open issues
+  * styleguide updates
+* review of pull requests
+* New issues
+* Issues to discuss:
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+  * [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses
+  * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
+  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
+  * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
+  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2023-02-15
 
 * Current WG status:
   * number of open issues
+    * 30 open issues (+6): 8 new, 2 closed 
+    * 2 new in belgif-openapi-* projects
   * styleguide and openapi schemas updates
     * new update published on 2022-12-07
     * openapi-common 1.3.0 published with updated dependency on openapi-problem 1.3.0
 * review of pull requests:
-  * PR being created for [#94](https://github.com/belgif/rest-guide/issues/94) naming conventions for codes
+  * [EmployerId int64](https://github.com/belgif/openapi-employment-identifier/pull/3)
 * Overview of new issues:
   * [#101](https://github.com/belgif/rest-guide/issues/101) Descriptions of codes
+  * [#7](https://github.com/belgif/openapi-problem/issues/7) replace Problem example with a more generic one
+  * [#104](https://github.com/belgif/rest-guide/issues/104) Add license to Belgif OpenAPI schemas
+  * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
+  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
+  * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
+  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
 * Closed issues
-* Issues to discuss:
-  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator - status update
+  * #96 access to /doc resource
+  * #67 non-API-specific headers and problems
+* Issues discussed:
+  * [#7](https://github.com/belgif/openapi-problem/issues/7) replace Problem example with a more generic one
+  * [#104](https://github.com/belgif/rest-guide/issues/104) Add license to Belgif OpenAPI schemas
+  * [#38](https://github.com/belgif/rest-guide/issues/38) static rule numbers
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+  * [#34](https://github.com/belgif/rest-guide/issues/34) styleguide compliance validator
+  * [#25](https://github.com/belgif/rest-guide/issues/25) swagger tooling
+  * [#98](https://github.com/belgif/rest-guide/issues/98) Usage of - and + for sort direction
   * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
-  * [#98](https://github.com/belgif/rest-guide/issues/98) special chars in sorting parameter values
+  * [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses
 * next meeting: date and issues to discuss
 
 ## Meeting 2022-12-06
