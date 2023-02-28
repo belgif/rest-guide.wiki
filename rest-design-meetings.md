@@ -9,6 +9,7 @@ Older meeting reports:
   * styleguide updates
 * review of pull requests
 * New issues
+  * [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters)
 * Issues to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
   * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
