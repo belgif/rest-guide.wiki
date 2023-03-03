@@ -8,8 +8,9 @@ Older meeting reports:
   * evolution of open issues
   * styleguide updates
 * review of pull requests
+  * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response
 * New issues
-  * [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters)
+  * [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
 * Issues to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
   * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
