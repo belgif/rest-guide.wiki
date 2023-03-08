@@ -9,6 +9,7 @@ Older meeting reports:
   * styleguide updates
 * review of pull requests
   * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response
+  * [#111](https://github.com/belgif/rest-guide/issues/111) Static rule identifiers
 * New issues
   * [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
 * Issues to discuss:
