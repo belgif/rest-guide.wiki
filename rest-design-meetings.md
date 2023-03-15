@@ -3,27 +3,45 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2023-03-15
+## Meeting 2023-05-10
 * WG status:
   * evolution of open issues
   * styleguide updates
+      * [#111](https://github.com/belgif/rest-guide/issues/111) Static rule identifiers
+      * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (if validated)
+      * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes (part w/o OpenAPI types)
 * review of pull requests
-  * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response
-  * [#111](https://github.com/belgif/rest-guide/issues/111) Static rule identifiers
-* New issues
-  * [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
-* Issues to discuss:
-  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
-  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
-  * [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses
+  * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
+  * PR under construction for [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
+  * PR under construction for OpenAPI type naming for [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+  * PR under construction for [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses 
+* Issues ready to discuss:
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
+  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
   * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
   * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
   * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
   * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
 * Plan next meeting: date and issues to discuss
+
+## Meeting 2023-03-15
+* WG status:
+  * number of open issues
+    * 31 open issues (+1): 1 new, 0 closed 
+  * styleguide and openapi schemas updates
+    * openapi-employment-identifier 1.0.1 published (EmployerId format int64)
+* review of pull requests
+  * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response
+  * [#111](https://github.com/belgif/rest-guide/issues/111) Static rule identifiers
+* New issues
+  * [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
+* Issues discussed:
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+  * [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses
+  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
 
 ## Meeting 2023-02-15
 
