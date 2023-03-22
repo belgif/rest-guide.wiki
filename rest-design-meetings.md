@@ -12,6 +12,7 @@ Older meeting reports:
       * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes (part w/o OpenAPI types)
 * new issues:
   * [#112](https://github.com/belgif/rest-guide/issues/112) Make self links optional
+  * [#113](https://github.com/belgif/rest-guide/issues/113) Standardization of input validation issue types
 * review of pull requests
   * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
   * PR under construction for [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
