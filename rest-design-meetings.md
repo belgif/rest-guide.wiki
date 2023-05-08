@@ -17,7 +17,7 @@ Older meeting reports:
 * review of pull requests
   * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
   * [#115](https://github.com/belgif/rest-guide/pull/115) Clarify the meaning of 'total' w.r.t. filtering
-  * PR under construction for [#110](https://github.com/belgif/rest-guide/issues/110) Handling undefined request parameters
+  * [#118](https://github.com/belgif/rest-guide/pull/118) Handling undefined request parameters
   * PR under construction for OpenAPI type naming for [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
   * PR under construction for [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses 
 * Issues ready to discuss:
