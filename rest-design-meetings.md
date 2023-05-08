@@ -14,11 +14,12 @@ Older meeting reports:
   * [#112](https://github.com/belgif/rest-guide/issues/112) Make self links optional
   * [#113](https://github.com/belgif/rest-guide/issues/113) Standardization of input validation issue types
   * [#114](https://github.com/belgif/rest-guide/issues/114) listing unauthorized parameter values in missingPermission
+  * [#120](https://github.com/belgif/rest-guide/issues/120) naming types for a partial resource representation
 * review of pull requests
   * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
   * [#115](https://github.com/belgif/rest-guide/pull/115) Clarify the meaning of 'total' w.r.t. filtering
   * [#118](https://github.com/belgif/rest-guide/pull/118) Handling undefined request parameters
-  * PR under construction for OpenAPI type naming for [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes
+  * [#119](https://github.com/belgif/rest-guide/pull/119) Naming convention for identifier and code types
   * PR under construction for [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses 
 * Issues ready to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
