@@ -6,21 +6,24 @@ Older meeting reports:
 ## Meeting 2023-05-10
 * WG status:
   * evolution of open issues
-  * styleguide updates
+  * styleguide update published 2023-03-17
       * [#111](https://github.com/belgif/rest-guide/issues/111) Static rule identifiers
       * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (if validated)
       * [#94](https://github.com/belgif/rest-guide/issues/94) Naming convention for codes (part w/o OpenAPI types)
+  * communication: [#117](https://github.com/belgif/rest-guide/issues/117)
 * new issues:
   * [#112](https://github.com/belgif/rest-guide/issues/112) Make self links optional
   * [#113](https://github.com/belgif/rest-guide/issues/113) Standardization of input validation issue types
   * [#114](https://github.com/belgif/rest-guide/issues/114) listing unauthorized parameter values in missingPermission
+  * [#160](https://github.com/belgif/rest-guide/issues/116) API resources depending on user context
   * [#120](https://github.com/belgif/rest-guide/issues/120) naming types for a partial resource representation
 * review of pull requests
   * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
   * [#115](https://github.com/belgif/rest-guide/pull/115) Clarify the meaning of 'total' w.r.t. filtering
   * [#118](https://github.com/belgif/rest-guide/pull/118) Handling undefined request parameters
   * [#119](https://github.com/belgif/rest-guide/pull/119) Naming convention for identifier and code types
-  * PR under construction for [#101](https://github.com/belgif/rest-guide/issues/101) including code descriptions in responses 
+  * [#121](https://github.com/belgif/rest-guide/pull/121) Add doc openapi resource to reserved paths
+  * [#122](https://github.com/belgif/rest-guide/issues/122) Avoid cross-API links, optional self-links
 * Issues ready to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
   * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
