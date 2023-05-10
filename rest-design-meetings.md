@@ -24,6 +24,7 @@ Older meeting reports:
   * [#119](https://github.com/belgif/rest-guide/pull/119) Naming convention for identifier and code types
   * [#121](https://github.com/belgif/rest-guide/pull/121) Add doc openapi resource to reserved paths
   * [#122](https://github.com/belgif/rest-guide/issues/122) Avoid cross-API links, optional self-links
+  * [#123](https://github.com/belgif/rest-guide/pull/123) Update OpenAPI tooling
 * Issues ready to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
   * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
