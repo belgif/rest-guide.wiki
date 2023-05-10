@@ -5,7 +5,8 @@ Older meeting reports:
 
 ## Meeting 2023-05-10
 * WG status:
-  * evolution of open issues
+  * evolution of open issues:
+    * 35 open issues (+4): 5 new, 1 closed
   * styleguide update published 2023-03-17
       * [#111](https://github.com/belgif/rest-guide/issues/111) Static rule identifiers
       * [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (if validated)
