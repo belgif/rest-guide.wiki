@@ -4,6 +4,37 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2023-06-20
+* WG status:
+  * evolution of open issues:
+    * 38 open issues (+2): 5 new, 3 closed
+     * closed: 
+       * [#112](https://github.com/belgif/rest-guide/issues/112) Make self links optional
+       * #127 and #128 - by updating REST guide demo API
+  * styleguide update published 2023-06-14
+    * [#121](https://github.com/belgif/rest-guide/pull/121) Add doc openapi resource to reserved paths
+    * [#119](https://github.com/belgif/rest-guide/pull/119) Naming convention for identifier and code types
+    * [#115](https://github.com/belgif/rest-guide/pull/115) Clarify the meaning of 'total' w.r.t. filtering
+    * [#118](https://github.com/belgif/rest-guide/pull/118) Handling unknown request parameters
+    * [#122](https://github.com/belgif/rest-guide/issues/122) Avoid cross-API links, optional self-links
+    * [#123](https://github.com/belgif/rest-guide/pull/123) Update OpenAPI tooling
+  * belgif-openapi-common 1.4.0: [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
+  * communication: [#117](https://github.com/belgif/rest-guide/issues/117)
+* new issues:
+  * [#124](https://github.com/belgif/rest-guide/issues/124) Use additionalProperties instead of separate key-value properties
+  * [#125](https://github.com/belgif/rest-guide/issues/125) URLs providing documentation of input validation issue types - split from #113
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues on belgif types  - split from #113 
+* Issues ready to discuss:
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
+  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
+  * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
+  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
+  * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
+  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2023-05-10
 * WG status:
   * evolution of open issues:
@@ -36,7 +67,6 @@ Older meeting reports:
   * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
   * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: date and issues to discuss
 
 ## Meeting 2023-03-15
 * WG status:
