@@ -26,6 +26,7 @@ Older meeting reports:
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues on belgif types  - split from #113 
 * Issues ready to discuss:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
+  * [#94](https://github.com/belgif/rest-guide/issues/94) Currency -> CurrencyCode
   * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
   * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
