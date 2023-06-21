@@ -19,7 +19,7 @@ Older meeting reports:
     * [#122](https://github.com/belgif/rest-guide/issues/122) Avoid cross-API links, optional self-links
     * [#123](https://github.com/belgif/rest-guide/pull/123) Update OpenAPI tooling
   * belgif-openapi-common 1.4.0: [#5](https://github.com/belgif/openapi-common/pull/5) Language types, default health problem response (health responses)
-  * communication: [#117](https://github.com/belgif/rest-guide/issues/117)
+  * PR: [openapi-money #3](https://github.com/belgif/openapi-money/pull/3) BelgianRemittanceInformation 
 * new issues:
   * [#124](https://github.com/belgif/rest-guide/issues/124) Use additionalProperties instead of separate key-value properties
   * [#125](https://github.com/belgif/rest-guide/issues/125) URLs providing documentation of input validation issue types - split from #113
