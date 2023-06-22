@@ -17,7 +17,6 @@ Older meeting reports:
   * [#113](https://github.com/belgif/openapi-problem/issues/113) issue types for multiple param validations
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
   * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
-  * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
   * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
 * Plan next meeting: date and issues to discuss
