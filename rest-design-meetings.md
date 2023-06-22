@@ -4,6 +4,24 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2023-09-27
+* WG status:
+  * evolution of open issues:
+    * x open issues (+x): x new, x closed
+     * closed: 
+       * xxx
+  * PR: [#129](https://github.com/belgif/rest-guide/pull/129) HTTP headers case-insensitive
+* new issues:
+* Issues ready to discuss:
+  * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
+  * [#113](https://github.com/belgif/openapi-problem/issues/113) issue types for multiple param validations
+  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
+  * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
+  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2023-06-20
 * WG status:
   * evolution of open issues:
@@ -29,12 +47,7 @@ Older meeting reports:
   * [#94](https://github.com/belgif/rest-guide/issues/94) Currency -> CurrencyCode
   * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
   * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
-  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
-  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
-  * [#9](https://github.com/belgif/openapi-problem/issues/9) “in” property in InputValidationIssue
-  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: date and issues to discuss
+ * Plan next meeting: 27 Sept
 
 ## Meeting 2023-05-10
 * WG status:
