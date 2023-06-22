@@ -42,7 +42,7 @@ Older meeting reports:
   * [#124](https://github.com/belgif/rest-guide/issues/124) Use additionalProperties instead of separate key-value properties
   * [#125](https://github.com/belgif/rest-guide/issues/125) URLs providing documentation of input validation issue types - split from #113
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues on belgif types  - split from #113 
-* Issues ready to discuss:
+* Issues discussed:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
   * [#94](https://github.com/belgif/rest-guide/issues/94) Currency -> CurrencyCode
   * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
