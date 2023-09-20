@@ -9,10 +9,23 @@ Older meeting reports:
   * evolution of open issues:
     * x open issues (+x): x new, x closed
      * closed: 
-       * xxx
-  * PR: [#129](https://github.com/belgif/rest-guide/pull/129) HTTP headers case-insensitive
+       * [#101](https://github.com/belgif/rest-guide/issues/101) href linking merged + other discussion ctd. in #130
+       * [#94](https://github.com/belgif/rest-guide/issues/94) Naming of properties and types for codes
+  * Pull requests:
+    * [#129](https://github.com/belgif/rest-guide/pull/129) HTTP headers case-insensitive
+    * [#132](https://github.com/belgif/rest-guide/pull/132) Replace links to belgif swaggers by openapi
+    * [#133](https://github.com/belgif/rest-guide/pull/133) Improve overview of http methods usage + add explicit rule
+    * [#134](https://github.com/belgif/rest-guide/pull/134) Make "items" array in collection response mandatory
+    * [#135](https://github.com/belgif/rest-guide/pull/135) Fix OpenAPI 2.0 example multi-value query param 
+    * [#137](https://github.com/belgif/rest-guide/pull/137) update broken link to SOA article
+    * [#139](https://github.com/belgif/rest-guide/pull/139) Update Problem Details RFC to 9457 
 * new issues:
+  * [openapi-common #7](https://github.com/belgif/openapi-common/issues/7) Add explicit `additionalProperties` to types
+  * [#130](https://github.com/belgif/rest-guide/issues/130) Duplication of resource data across APIs
+  * [#8](https://github.com/belgif/openapi-common/issues/8) UUID type (openapi-common v. format: uuid)
 * Issues ready to discuss:
+  * [#25](https://github.com/belgif/rest-guide/issues/25) update on tooling (IntelliJ, OpenAPI generator 7.0 experiences)
+  * demo of styleguide validator
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
   * [#113](https://github.com/belgif/openapi-problem/issues/113) issue types for multiple param validations
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
