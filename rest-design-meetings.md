@@ -27,7 +27,8 @@ Older meeting reports:
   * [#25](https://github.com/belgif/rest-guide/issues/25) update on tooling (IntelliJ, OpenAPI generator 7.0 experiences)
   * demo of styleguide validator
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
-  * [#113](https://github.com/belgif/openapi-problem/issues/113) issue types for multiple param validations
+  * [#113](https://github.com/belgif/rest-guide/issues/113) issue types for multiple param validations
+  * [#140](https://github.com/belgif/rest-guide/issues/140) rename unknownParameter issue type
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
   * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
   * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
@@ -57,7 +58,7 @@ Older meeting reports:
 * Issues discussed:
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
   * [#94](https://github.com/belgif/rest-guide/issues/94) Currency -> CurrencyCode
-  * [#108](https://github.com/belgif/openapi-problem/issues/8) input validation problems for multiple params (mut. excl or must match)
+  * [#108](https://github.com/belgif/rest-guide/issues/108) input validation problems for multiple params (mut. excl or must match)
   * [#103](https://github.com/belgif/rest-guide/issues/103) HTTP headers case-insensitive
  * Plan next meeting: 27 Sept
 
