@@ -19,6 +19,7 @@ Older meeting reports:
     * [#135](https://github.com/belgif/rest-guide/pull/135) Fix OpenAPI 2.0 example multi-value query param 
     * [#137](https://github.com/belgif/rest-guide/pull/137) update broken link to SOA article
     * [#139](https://github.com/belgif/rest-guide/pull/139) Update Problem Details RFC to 9457 
+    * [#141](https://github.com/belgif/rest-guide/pull/141) Explicit rule for sort query param
 * new issues:
   * [openapi-common #7](https://github.com/belgif/openapi-common/issues/7) Add explicit `additionalProperties` to types
   * [#130](https://github.com/belgif/rest-guide/issues/130) Duplication of resource data across APIs
