@@ -20,6 +20,7 @@ Older meeting reports:
     * [#137](https://github.com/belgif/rest-guide/pull/137) update broken link to SOA article
     * [#139](https://github.com/belgif/rest-guide/pull/139) Update Problem Details RFC to 9457 
     * [#141](https://github.com/belgif/rest-guide/pull/141) Explicit rule for sort query param
+    * [openapi-money #3](https://github.com/belgif/openapi-money/pull/3) BelgianRemittanceInformation
 * new issues:
   * [openapi-common #7](https://github.com/belgif/openapi-common/issues/7) Add explicit `additionalProperties` to types
   * [#130](https://github.com/belgif/rest-guide/issues/130) Duplication of resource data across APIs
