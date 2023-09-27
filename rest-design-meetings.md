@@ -7,10 +7,11 @@ Older meeting reports:
 ## Meeting 2023-09-27
 * WG status:
   * evolution of open issues:
-    * x open issues (+x): x new, x closed
+    * 38 open issues (=): 4 new, 4 closed
      * closed: 
        * [#101](https://github.com/belgif/rest-guide/issues/101) href linking merged + other discussion ctd. in #130
        * [#94](https://github.com/belgif/rest-guide/issues/94) Naming of properties and types for codes
+       * 2 merged or duplicate issues
   * Pull requests:
     * [#129](https://github.com/belgif/rest-guide/pull/129) HTTP headers case-insensitive
     * [#132](https://github.com/belgif/rest-guide/pull/132) Replace links to belgif swaggers by openapi
@@ -25,6 +26,8 @@ Older meeting reports:
   * [openapi-common #7](https://github.com/belgif/openapi-common/issues/7) Add explicit `additionalProperties` to types
   * [#130](https://github.com/belgif/rest-guide/issues/130) Duplication of resource data across APIs
   * [#8](https://github.com/belgif/openapi-common/issues/8) UUID type (openapi-common v. format: uuid)
+  * [#131](https://github.com/belgif/rest-guide/issues/131) Multiple and mixed media type guidelines
+  * [#140](https://github.com/belgif/rest-guide/issues/140) rename unknownParameter issue type
 * Issues ready to discuss:
   * [#25](https://github.com/belgif/rest-guide/issues/25) update on tooling (IntelliJ, OpenAPI generator 7.0 experiences)
   * demo of styleguide validator
