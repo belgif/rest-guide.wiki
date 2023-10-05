@@ -4,6 +4,27 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2023-11-22
+* WG status:
+  * evolution of open issues:
+    * # open issues: # new, # closed
+     * closed: 
+       * <to complete>
+  * Pull requests:
+    * [#144](https://github.com/belgif/rest-guide/pull/144) Rename unknown parameter to unknown issue + clarifications
+* new issues:
+  * <to complete>
+* Issues ready to discuss:
+  * status update of:
+    * [#25](https://github.com/belgif/rest-guide/issues/25) tooling
+    * styleguide validator
+    * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
+  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2023-09-27
 * WG status:
   * evolution of open issues:
@@ -12,7 +33,7 @@ Older meeting reports:
        * [#101](https://github.com/belgif/rest-guide/issues/101) href linking merged + other discussion ctd. in #130
        * [#94](https://github.com/belgif/rest-guide/issues/94) Naming of properties and types for codes
        * 2 merged or duplicate issues
-  * Pull requests:
+  * Pull requests reviewed and approved:
     * [#129](https://github.com/belgif/rest-guide/pull/129) HTTP headers case-insensitive
     * [#132](https://github.com/belgif/rest-guide/pull/132) Replace links to belgif swaggers by openapi
     * [#133](https://github.com/belgif/rest-guide/pull/133) Improve overview of http methods usage + add explicit rule
@@ -28,17 +49,13 @@ Older meeting reports:
   * [#8](https://github.com/belgif/openapi-common/issues/8) UUID type (openapi-common v. format: uuid)
   * [#131](https://github.com/belgif/rest-guide/issues/131) Multiple and mixed media type guidelines
   * [#140](https://github.com/belgif/rest-guide/issues/140) rename unknownParameter issue type
-* Issues ready to discuss:
+* Issues discussed:
   * [#25](https://github.com/belgif/rest-guide/issues/25) update on tooling (IntelliJ, OpenAPI generator 7.0 experiences)
   * demo of styleguide validator
   * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API - status update
   * [#113](https://github.com/belgif/rest-guide/issues/113) issue types for multiple param validations
   * [#140](https://github.com/belgif/rest-guide/issues/140) rename unknownParameter issue type
-  * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
-  * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
-  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: date and issues to discuss
+* Next meeting: November 22th
 
 ## Meeting 2023-06-20
 * WG status:
