@@ -7,11 +7,12 @@ Older meeting reports:
 ## Meeting 2023-11-22
 * WG status:
   * evolution of open issues:
-    * [x] open issues: [y] new, [z] closed
+    * [...] open issues: [y] new, [z] closed
      * closed: 
        * [to complete]
   * Pull requests:
     * [#144](https://github.com/belgif/rest-guide/pull/144) Rename unknown parameter to unknown issue + clarifications
+    * [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) Update problem examples
 * new issues:
   * [to complete]
 * Issues ready to discuss:
