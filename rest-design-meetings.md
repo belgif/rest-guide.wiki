@@ -17,7 +17,7 @@ Older meeting reports:
   * [to complete]
 * Issues ready to discuss:
   * status update of:
-    * [#25](https://github.com/belgif/rest-guide/issues/25) tooling
+    * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
     * styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
