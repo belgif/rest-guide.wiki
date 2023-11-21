@@ -7,14 +7,17 @@ Older meeting reports:
 ## Meeting 2023-11-22
 * WG status:
   * evolution of open issues:
-    * [...] open issues: [y] new, [z] closed
+    * 40 open issues (+2): 3 new (+1 in openapi-common), 1 closed
      * closed: 
-       * [to complete]
+       * #25: evaluate OpenAPI tooling - replaced by GitHub discussion
   * Pull requests:
     * [#144](https://github.com/belgif/rest-guide/pull/144) Rename unknown parameter to unknown issue + clarifications
     * [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) Update problem examples
 * new issues:
-  * [to complete]
+  * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
+  * [#151](https://github.com/belgif/rest-guide/issues/151) Add rule about fedvoc naming
+  * [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
+  * [#143](https://github.com/belgif/rest-guide/issues/143) readOnly + required properties
 * Issues ready to discuss:
   * status update of:
     * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
