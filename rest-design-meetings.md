@@ -7,7 +7,7 @@ Older meeting reports:
 ## Meeting 2023-11-22
 * WG status:
   * evolution of open issues:
-    * 40 open issues (+2): 3 new (+1 in openapi-common), 1 closed
+    * 40 open issues (+3): 4 new (+1 in openapi-common), 1 closed
      * closed: 
        * #25: evaluate OpenAPI tooling - replaced by GitHub discussion
   * Pull requests:
