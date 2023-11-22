@@ -16,6 +16,8 @@ Older meeting reports:
     * upcoming PR for [#143](https://github.com/belgif/rest-guide/issues/143) readOnly + required properties
     * upcoming PR for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
     * upcoming PR for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
+* New issues:
+  * [#153](https://github.com/belgif/rest-guide/issues/153) Extension of schemas and additional properties
 * Issues ready to discuss:
   * status update of:
     * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
