@@ -4,33 +4,53 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2024-01-24
+* WG status:
+  * evolution of open issues:
+    * xx open issues: x new , x closed
+  * styleguide / common openapi schema updates: (to be updated)
+    * updated PR for [#144](https://github.com/belgif/rest-guide/pull/144) Rename unknown parameter to unknown issue + clarifications
+    * updated PR for [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) Update problem examples
+  * Pull requests: (planned, to be created)
+    * upcoming PR for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
+    * upcoming PR for [#143](https://github.com/belgif/rest-guide/issues/143) readOnly + required properties
+    * upcoming PR for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+    * upcoming PR for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
+* Issues ready to discuss:
+  * status update of:
+    * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
+    * styleguide validator
+    * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2023-11-22
 * WG status:
   * evolution of open issues:
-    * 40 open issues (+3): 4 new (+1 in openapi-common), 1 closed
+    * 41 open issues (+3): 4 new (+1 in openapi-common), 1 closed
      * closed: 
-       * #25: evaluate OpenAPI tooling - replaced by GitHub discussion
+       * #25: evaluate OpenAPI tooling - replaced by GitHub Discussions
+  * REST guide was updated on 2023-10-05 (see [Changelog](https://www.belgif.be/specification/rest/api-guide/#changelog))
+  * new version 1.1.0 of belgif-openapi-money adding Belgian Remittance Information
   * Pull requests:
     * [#144](https://github.com/belgif/rest-guide/pull/144) Rename unknown parameter to unknown issue + clarifications
     * [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) Update problem examples
-  * REST guide was updated on 2023-10-05 (see [https://www.belgif.be/specification/rest/api-guide/#changelog](Changelog))
-  * new version 1.1.0 of belgif-openapi-money adding Belgian Remittance Information
 * new issues:
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
   * [#151](https://github.com/belgif/rest-guide/issues/151) Add rule about fedvoc naming
   * [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
   * [#143](https://github.com/belgif/rest-guide/issues/143) readOnly + required properties
   * [#152](https://github.com/belgif/rest-guide/issues/152) description and summary guidelines
-* Issues ready to discuss:
+* Issues ready to discussed:
   * status update of:
     * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
     * styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
   * [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
   * [#107](https://github.com/belgif/rest-guide/issues/107) access to /health
-  * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: date and issues to discuss
+* Plan next meeting: 24/1
 
 ## Meeting 2023-09-27
 * WG status:
