@@ -23,6 +23,7 @@ Older meeting reports:
     * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
     * styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+  * present CBSS rest-problem library - evaluate for possible move to belgif
   * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
