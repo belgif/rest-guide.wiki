@@ -13,7 +13,7 @@ Older meeting reports:
     * updated PR for [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) Update problem examples
   * Pull requests: (planned, to be created)
     * upcoming PR for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
-    * upcoming PR for [#143](https://github.com/belgif/rest-guide/issues/143) readOnly + required properties
+    * [#156](https://github.com/belgif/rest-guide/pull/156) Motivate why readOnly and required properties are not allowed
     * upcoming PR for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
     * upcoming PR for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
     * [#155](https://github.com/belgif/rest-guide/pull/155) Update InputValidationProblem example 
