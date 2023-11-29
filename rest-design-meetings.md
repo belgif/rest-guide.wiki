@@ -15,7 +15,7 @@ Older meeting reports:
     * upcoming PR for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
     * [#156](https://github.com/belgif/rest-guide/pull/156) Motivate why readOnly and required properties are not allowed
     * upcoming PR for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
-    * upcoming PR for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
+    * [#158](https://github.com/belgif/rest-guide/pull/158) for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
     * [#155](https://github.com/belgif/rest-guide/pull/155) Update InputValidationProblem example 
 * New issues:
   * [#153](https://github.com/belgif/rest-guide/issues/153) Extension of schemas and additional properties
