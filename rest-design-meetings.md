@@ -11,7 +11,7 @@ Older meeting reports:
   * styleguide / common openapi schema updates: (to be updated)
     * feedback handled for [#144](https://github.com/belgif/rest-guide/pull/144) handled in [#154](https://github.com/belgif/rest-guide/pull/154) Rename unknown parameter to unknown issue + clarifications
   * Pull requests:
-    * [#159] for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
+    * [#159](https://github.com/belgif/rest-guide/pull/159) for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
     * [#156](https://github.com/belgif/rest-guide/pull/156) Motivate why readOnly and required properties are not allowed
     * [#161](https://github.com/belgif/rest-guide/pull/161) for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
     * [#158](https://github.com/belgif/rest-guide/pull/158) for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
