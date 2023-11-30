@@ -9,14 +9,14 @@ Older meeting reports:
   * evolution of open issues:
     * xx open issues: x new , x closed
   * styleguide / common openapi schema updates: (to be updated)
-    * updated PR for [#144](https://github.com/belgif/rest-guide/pull/144) Rename unknown parameter to unknown issue + clarifications
-    * updated PR for [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) Update problem examples
-  * Pull requests: (planned, to be created)
+    * feedback handled for [#144](https://github.com/belgif/rest-guide/pull/144) handled in [#154](https://github.com/belgif/rest-guide/pull/154) Rename unknown parameter to unknown issue + clarifications
+  * Pull requests:
     * [#159] for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
     * [#156](https://github.com/belgif/rest-guide/pull/156) Motivate why readOnly and required properties are not allowed
-    * upcoming PR for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
+    * [#161](https://github.com/belgif/rest-guide/pull/161) for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
     * [#158](https://github.com/belgif/rest-guide/pull/158) for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
-    * [#155](https://github.com/belgif/rest-guide/pull/155) Update InputValidationProblem example 
+    * [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) and [#155](https://github.com/belgif/rest-guide/pull/155) Update InputValidationProblem example (new version + REST guide alignment)
+    * [#160](https://github.com/belgif/rest-guide/pull/160) Multi-value query parameters should be singular
 * New issues:
   * [#153](https://github.com/belgif/rest-guide/issues/153) Extension of schemas and additional properties
 * Issues ready to discuss:
