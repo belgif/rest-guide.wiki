@@ -10,6 +10,7 @@ Older meeting reports:
     * xx open issues: x new , x closed
   * styleguide / common openapi schema updates: (to be updated)
     * feedback handled for [#144](https://github.com/belgif/rest-guide/pull/144) handled in [#154](https://github.com/belgif/rest-guide/pull/154) Rename unknown parameter to unknown issue + clarifications
+    * new beta type VatNumber [fedvoc #29](https://github.com/belgif/fedvoc/issues/29)
   * Pull requests:
     * [#159](https://github.com/belgif/rest-guide/pull/159) for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
     * [#156](https://github.com/belgif/rest-guide/pull/156) Motivate why readOnly and required properties are not allowed
