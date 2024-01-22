@@ -20,9 +20,12 @@ Older meeting reports:
     * [#160](https://github.com/belgif/rest-guide/pull/160) Multi-value query parameters should be singular
 * New issues:
   * [#153](https://github.com/belgif/rest-guide/issues/153) Extension of schemas and additional properties
+  * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
+  * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
+  * [#164](https://github.com/belgif/rest-guide/issues/164) Naming convention for API-specific input validation issue type
 * Issues ready to discuss:
   * status update of:
-    * [#145](https://github.com/belgif/rest-guide/issues/145), [#146](https://github.com/belgif/rest-guide/issues/146), [#147](https://github.com/belgif/rest-guide/issues/147) tooling
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
   * present CBSS rest-problem library - evaluate for possible move to belgif
