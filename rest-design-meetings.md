@@ -23,6 +23,7 @@ Older meeting reports:
   * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
   * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
   * [#164](https://github.com/belgif/rest-guide/issues/164) Naming convention for API-specific input validation issue type
+  * [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
