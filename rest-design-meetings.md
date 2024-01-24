@@ -7,7 +7,7 @@ Older meeting reports:
 ## Meeting 2024-01-24
 * WG status:
   * evolution of open issues:
-    * xx open issues: x new , x closed
+    * 45 open issues: 5 new , 1 closed
   * styleguide / common openapi schema updates:
     * feedback handled for [#144](https://github.com/belgif/rest-guide/pull/144) handled in [#154](https://github.com/belgif/rest-guide/pull/154) Rename unknown parameter to unknown issue + clarifications
     * new beta type VatNumber [fedvoc #29](https://github.com/belgif/fedvoc/issues/29)
