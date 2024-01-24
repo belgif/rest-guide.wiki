@@ -4,6 +4,32 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2024-03-27
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new , z closed
+  * styleguide / common openapi schema updates:
+    * (to be completed)
+    * beta type VatNumber [fedvoc #29](https://github.com/belgif/fedvoc/issues/29)
+  * Pull requests: (to be completed)
+    * PRs under constructions for:
+      * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
+      * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
+      * [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties
+      * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+* New issues:
+  * (to be completed)
+* Issues ready to discuss:
+  * status update of:
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * styleguide validator
+    * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+    * CBSS rest-problem library - possible move to belgif
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2024-01-24
 * WG status:
   * evolution of open issues:
@@ -11,30 +37,28 @@ Older meeting reports:
   * styleguide / common openapi schema updates:
     * feedback handled for [#144](https://github.com/belgif/rest-guide/pull/144) handled in [#154](https://github.com/belgif/rest-guide/pull/154) Rename unknown parameter to unknown issue + clarifications
     * new beta type VatNumber [fedvoc #29](https://github.com/belgif/fedvoc/issues/29)
-  * Pull requests:
+  * Pull requests reviewed:
     * [#159](https://github.com/belgif/rest-guide/pull/159) for [#148](https://github.com/belgif/rest-guide/issues/148) lowerCamelCase for path and query parameters
     * [#156](https://github.com/belgif/rest-guide/pull/156) Motivate why readOnly and required properties are not allowed
     * [#161](https://github.com/belgif/rest-guide/pull/161) for [#106](https://github.com/belgif/rest-guide/issues/106) Singleton document resource
     * [#158](https://github.com/belgif/rest-guide/pull/158) for [#107](https://github.com/belgif/rest-guide/issues/107) access to /health    
     * [openapi-problem #13](https://github.com/belgif/openapi-problem/pull/13/files) and [#155](https://github.com/belgif/rest-guide/pull/155) Update InputValidationProblem example (new version + REST guide alignment)
     * [#160](https://github.com/belgif/rest-guide/pull/160) Multi-value query parameters should be singular
-* New issues:
+* Overview of new issues:
   * [#153](https://github.com/belgif/rest-guide/issues/153) Extension of schemas and additional properties
-  * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
-  * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
+  * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined (issue discussed on WG)
+  * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components (issue discussed on WG)
   * [#164](https://github.com/belgif/rest-guide/issues/164) Naming convention for API-specific input validation issue type
-  * [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties
-* Issues ready to discuss:
+  * [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties (issue discussed on WG)
+* Issues discussed:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
   * present CBSS rest-problem library - evaluate for possible move to belgif
   * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
-  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-  * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
-* Plan next meeting: date and issues to discuss
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types (discussion started, will be continued)
+* Plan next meeting: 2024-03-27
 
 ## Meeting 2023-11-22
 * WG status:
