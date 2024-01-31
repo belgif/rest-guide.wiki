@@ -11,12 +11,10 @@ Older meeting reports:
   * styleguide / common openapi schema updates:
     * (to be completed)
     * beta type VatNumber [fedvoc #29](https://github.com/belgif/fedvoc/issues/29)
-  * Pull requests: (to be completed)
-    * PRs under constructions for:
-      * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
-      * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
-      * [#156](https://github.com/belgif/rest-guide/pull/156) for [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties
-      * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
+  * Pull requests:
+    * [#156](https://github.com/belgif/rest-guide/pull/156) for [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties and [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
+    * [#172](https://github.com/belgif/rest-guide/pull/172) for [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
+    * [#171](https://github.com/belgif/rest-guide/pull/171) for [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
 * New issues:
   * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
   * [#169](https://github.com/belgif/rest-guide/issues/169) rest-problem library
