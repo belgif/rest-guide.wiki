@@ -15,16 +15,18 @@ Older meeting reports:
     * PRs under constructions for:
       * [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
       * [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
-      * [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties
+      * [#156](https://github.com/belgif/rest-guide/pull/156) for [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties
       * [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
 * New issues:
+  * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
+  * [#169](https://github.com/belgif/rest-guide/issues/169) rest-problem library
   * (to be completed)
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-    * styleguide validator
+    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
-    * CBSS rest-problem library - possible move to belgif
+    * [#169](https://github.com/belgif/rest-guide/issues/169) CBSS rest-problem library - possible move to belgif
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
