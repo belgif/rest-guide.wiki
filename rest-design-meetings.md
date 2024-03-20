@@ -21,6 +21,7 @@ Older meeting reports:
   * [#169](https://github.com/belgif/rest-guide/issues/169) rest-problem library
   * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out OpenAPI 2.0
   * [#175](https://github.com/belgif/rest-guide/issues/175) Response type of /doc/openapi.yaml
+  * [#176](https://github.com/belgif/rest-guide/issues/176) Allow some use of title property on schemas
   * (to be completed)
 * Issues ready to discuss:
   * status update of:
