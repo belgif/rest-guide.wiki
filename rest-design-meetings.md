@@ -25,6 +25,7 @@ Older meeting reports:
   * [#175](https://github.com/belgif/rest-guide/issues/175) Response type of /doc/openapi.yaml
   * [#176](https://github.com/belgif/rest-guide/issues/176) Allow some use of title property on schemas
   * [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents schemas
+  * [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) Paginated collection schema
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
