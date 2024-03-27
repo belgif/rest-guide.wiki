@@ -14,7 +14,7 @@ Older meeting reports:
     * [openapi-location #8](https://github.com/belgif/openapi-location/pull/8) BelgianPostCode
     * [openapi-common #12](https://github.com/belgif/openapi-common/pull/12) conditional HTTP headers for new issue [openapi-common #9](https://github.com/belgif/openapi-common/issues/9)
   * Pull requests:
-    * [#156](https://github.com/belgif/rest-guide/pull/156) for [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties and [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
+    * [#156](https://github.com/belgif/rest-guide/pull/156) for [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties and [#143](https://github.com/belgif/rest-guide/issues/143) Required properties should be explicitly defined
     * [#172](https://github.com/belgif/rest-guide/pull/172) for [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
     * [#171](https://github.com/belgif/rest-guide/pull/171) for [#102](https://github.com/belgif/rest-guide/issues/102) naming guidelines for OpenAPI tags
     * [#174](https://github.com/belgif/rest-guide/pull/174) for [#165(comment)](https://github.com/belgif/rest-guide/discussions/165#discussioncomment-8558230) Clarify health status is client-oriented
