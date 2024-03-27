@@ -7,10 +7,12 @@ Older meeting reports:
 ## Meeting 2024-03-27
 * WG status:
   * evolution of open issues:
-    * x open issues: y new , z closed
+    * 47 open issues: 6 new , 4 closed (+2)
+    * openapi-common: 3 new issues
   * styleguide / common openapi schema updates:
+    * new version of guide was published on 2024-01-31
     * [openapi-location #8](https://github.com/belgif/openapi-location/pull/8) BelgianPostCode
-    * [openapi-common #12](https://github.com/belgif/openapi-common/pull/12) conditional HTTP headers for new issue [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) 
+    * [openapi-common #12](https://github.com/belgif/openapi-common/pull/12) conditional HTTP headers for new issue [openapi-common #9](https://github.com/belgif/openapi-common/issues/9)
   * Pull requests:
     * [#156](https://github.com/belgif/rest-guide/pull/156) for [#167](https://github.com/belgif/rest-guide/issues/167) How strictly to validate readOnly request properties and [#162](https://github.com/belgif/rest-guide/issues/162) Required properties should be explicitly defined
     * [#172](https://github.com/belgif/rest-guide/pull/172) for [#163](https://github.com/belgif/rest-guide/issues/163) UpperCamelCase for all components
