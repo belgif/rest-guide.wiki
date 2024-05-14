@@ -34,6 +34,8 @@ Some other REST style guides from the industry:
 
 [Burgerprofiel Vlaanderen](https://vlaamseoverheid.atlassian.net/wiki/spaces/IKPubliek/pages/2076934790/Algemene+REST+API-specificaties) (builds upon Vlaamse Overheid's guidelines)
 
+[NLGov REST API Design Rules](https://gitdocumentatie.logius.nl/publicatie/api/adr/) and [related specifications](https://github.com/geonovum/kp-apis#readme)
+
 **Other compilations**
 
 http://apistylebook.com/design/guidelines/ (or [sorted by topic](http://apistylebook.com/design/topics/))
