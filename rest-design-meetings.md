@@ -7,12 +7,14 @@ Older meeting reports:
 ## Meeting 2024-05-29
 * WG status:
   * evolution of open issues:
-    * 48 open issues: 6 new , 5 closed (+1)
+    * 47 open issues: 6 new , 6 closed (=)
     * openapi schemas:  https://github.com/orgs/belgif/projects/1
   * styleguide / common openapi schema updates:
     * new version of guide was published on 2024-04-05
     * [belgif-openapi-organization-identifier v1.1.0](https://github.com/belgif/openapi-organization-identifier/releases/tag/v1.1.0) adds the VatNumber schema
-    * [belgif-openapi-person v2.1.0](https://github.com/belgif/openapi-person/releases/tag/v2.1.0) adds HouseholdRelationTypeCode and CiviStatusTypeCode schemas
+    * [belgif-openapi-person v2.1.0](https://github.com/belgif/openapi-person/releases/tag/v2.1.0) adds HouseholdRelationTypeCode and CiviStatusTypeCode 
+schemas
+    * [openapi-location #8](https://github.com/belgif/openapi-location/pull/8) BelgianPostCode changed to string-based type with pattern
   * Pull requests:
     * [#179](https://github.com/belgif/rest-guide/pull/179) Add new rule: required properties should be explicitly declared for #162
 * New issues:
@@ -27,7 +29,7 @@ Older meeting reports:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
-    * [#169](https://github.com/belgif/rest-guide/issues/169) -CBSS- Belgif rest-problem library
+    * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
