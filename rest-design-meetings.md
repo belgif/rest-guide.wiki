@@ -34,7 +34,7 @@ schemas
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
-* Plan next meeting: date and issues to discuss
+* Plan next meeting: 2024-09-18
 
 ## Meeting 2024-03-27
 * WG status:
