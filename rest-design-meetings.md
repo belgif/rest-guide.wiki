@@ -30,6 +30,7 @@ schemas
     * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
     * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
+    * [#170](https://github.com/belgif/rest-guide/issues/170) Update GitHub actions
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
@@ -59,7 +60,7 @@ schemas
   * [#176](https://github.com/belgif/rest-guide/issues/176) Allow some use of title property on schemas
   * [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents schemas
   * [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) Paginated collection schema
-* Issues ready to discuss:
+* Issues discussed:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
@@ -67,8 +68,7 @@ schemas
     * [#169](https://github.com/belgif/rest-guide/issues/169) CBSS rest-problem library - possible move to belgif
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-  * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
-* Plan next meeting: 2024-05-29
+* Next meeting: 2024-05-29
 
 ## Meeting 2024-01-24
 * WG status:
