@@ -27,7 +27,7 @@ Older meeting reports:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
     * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
-    * [#169](https://github.com/belgif/rest-guide/issues/169) CBSS rest-problem library
+    * [#169](https://github.com/belgif/rest-guide/issues/169) -CBSS- Belgif rest-problem library
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
