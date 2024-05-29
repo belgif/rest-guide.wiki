@@ -4,6 +4,35 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2024-05-29
+* WG status:
+  * evolution of open issues:
+    * 48 open issues: 6 new , 5 closed (+1)
+    * openapi schemas:  https://github.com/orgs/belgif/projects/1
+  * styleguide / common openapi schema updates:
+    * new version of guide was published on 2024-04-05
+    * [belgif-openapi-organization-identifier v1.1.0](https://github.com/belgif/openapi-organization-identifier/releases/tag/v1.1.0) adds the VatNumber schema
+    * [belgif-openapi-person v2.1.0](https://github.com/belgif/openapi-person/releases/tag/v2.1.0) adds HouseholdRelationTypeCode and CiviStatusTypeCode schemas
+  * Pull requests:
+    * [#179](https://github.com/belgif/rest-guide/pull/179) Add new rule: required properties should be explicitly declared for #162
+* New issues:
+  * [#177](https://github.com/belgif/rest-guide/issues/177) Guidelines for packaging openapi definitions to exchange between institutions
+  * [#178](https://github.com/belgif/rest-guide/issues/178) Consumers should not parse problem title and detail
+  * [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
+  * [#182](https://github.com/belgif/rest-guide/issues/182) Make operationId mandatory
+  * [#184](https://github.com/belgif/rest-guide/issues/184) Enum values should be consistent with schema 
+  * [#185](https://github.com/belgif/rest-guide/issues/185) Standardized Belgif problem type(s) for 409 Conflict
+* Issues ready to discuss:
+  * status update of:
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
+    * [#19](https://github.com/belgif/rest-guide/issues/19) REST guide demo API
+    * [#169](https://github.com/belgif/rest-guide/issues/169) CBSS rest-problem library
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
+* Plan next meeting: date and issues to discuss
+
 ## Meeting 2024-03-27
 * WG status:
   * evolution of open issues:
@@ -37,7 +66,7 @@ Older meeting reports:
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [openapi-common #8](https://github.com/belgif/openapi-common/issues/8) Uuid type vs format
-* Plan next meeting: date and issues to discuss
+* Plan next meeting: 2024-05-29
 
 ## Meeting 2024-01-24
 * WG status:
