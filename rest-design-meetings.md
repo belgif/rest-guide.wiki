@@ -4,6 +4,33 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2024-09-18
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new , z closed 
+    * openapi schemas:  https://github.com/orgs/belgif/projects/1
+  * styleguide / common openapi schema updates:
+    * [belgif-openapi-location v1.2.0](https://github.com/belgif/openapi-location/releases/tag/v1.2.0) Adding BelgianPostCode schema
+  * Pull requests:
+    * [organization #1](https://github.com/belgif/openapi-organization/pull/1/files) NaceCode with variants (new reusable OpenAPI file)
+    * [healthcare #1](https://github.com/belgif/openapi-healthcare/pull/1/files) NihdiNumber schema (new reusable OpenAPI file)
+  * Discussions/communication:
+    * [#191](https://github.com/belgif/rest-guide/pull/191) Allow status 204 for GET
+* New issues:
+  * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response
+  * [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
+  * [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
+* REST guide for Brussels region
+* Issues ready to discuss:
+  * status update of:
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
+    * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
+    * [#170](https://github.com/belgif/rest-guide/issues/170) Update GitHub actions => closed
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: 2024-11-xx
+
 ## Meeting 2024-05-29
 * WG status:
   * evolution of open issues:
