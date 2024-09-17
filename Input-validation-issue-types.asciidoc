@@ -62,6 +62,7 @@ Should the REST guide remain agnostic of specific (Belgian government) definitio
 Or should they be documented somewhere alongside fedvoc artifacts or next to the business-specific openapi schemas; but less easy to find them there?
 
 For the issue type, should we add the related domain (and subdomain as defined in the corresponding reusable OpenAPI e.g.:
+
 * `urn:problem-type:belgif:input-validation:person:canceledSsin` or, including subdomain `urn:problem-type:belgif:input-validation:person-identifier:canceledSsin`
 * `urn:problem-type:belgif:input-validation:person:deceased`  (in this case, person-identifier can't be used bc deceased applies to the person)
 * `urn:problem-type:belgif:input-validation:organization:merged`
