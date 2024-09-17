@@ -14,7 +14,7 @@ Older meeting reports:
   * Pull requests:
     * [organization #1](https://github.com/belgif/openapi-organization/pull/1/files) NaceCode with variants (new reusable OpenAPI file)
     * [healthcare #1](https://github.com/belgif/openapi-healthcare/pull/1/files) NihdiNumber schema (new reusable OpenAPI file)
-    * [rest-guide #193](https://github.com/belgif/rest-guide/pull/193)
+    * [rest-guide #193](https://github.com/belgif/rest-guide/pull/193) Don't recommend cross-API linking for child concepts
   * Discussions/communication:
     * [#191](https://github.com/belgif/rest-guide/pull/191) Allow status 204 for GET
 * New issues:
