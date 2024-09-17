@@ -53,6 +53,7 @@ Other: payload is not valid to content-type (e.g. no valid JSON payload for cont
 Whether to check input on replaced or canceled SSIN, depends on business context of the API. It may make sense to allow replaced or canceled SSINs.
 
 Other similar scenarios: 
+
 * a stopped enterprise
 * an enterprise merged with another
 * a deceased person
