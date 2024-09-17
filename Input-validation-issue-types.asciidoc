@@ -77,12 +77,12 @@ Arguments for low level of detail:
 * more difficult to enforce rules on APIs to comply
 * validation rules are easier to change in a backwards-compatible way without impact on issue type
 
-Clients are supposed to perform a sufficient degree of input validation, to be able to provide a good message to the end-user that depends on his input, rather than on the API request (which is in another format, generated from user input). A free text message with a generic issue type would be sufficient in case the client application's input validation misses a violation.
-
 Arguments for high level of detail:
 
 * Reusable belgif library can provide structured validation (but only available for certain technologies)
 * Client would be able to perform logic based on specific issue type
+** But clients are supposed to perform a certain degree of input validation, to be able to provide a readable feedback message to the end-user's input, rather than based on the API Problem response. The API problem response's content explains the problem based on the JSON request format, rather than a web form's input (or client application's generated input). A free text message with a generic issue type would be sufficient for troubleshooting in case the client application's input validation misses a violation.
+*** this argument doesn't apply to `referencedResourceNotFound`, `replacedSsin` or `canceledSsin` as these validations can't easily be done client-side
 
 === Issue type depending on implementation details
 
