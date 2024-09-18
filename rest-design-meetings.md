@@ -18,14 +18,15 @@ Older meeting reports:
   * Discussions/communication:
     * [#191](https://github.com/belgif/rest-guide/pull/191) Allow status 204 for GET
 * New issues:
-  * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response
-  * [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
   * [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
+  * [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
+  * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response
+  * [#192](https://github.com/belgif/rest-guide/issues/192) Leading zeros aren't allowed for numerical types
 * REST guide for Brussels region
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator
+    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator => closed
     * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
     * [#170](https://github.com/belgif/rest-guide/issues/170) Update GitHub actions => closed
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
