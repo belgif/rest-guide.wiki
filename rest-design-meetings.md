@@ -14,9 +14,9 @@ Older meeting reports:
   * Pull requests:
     * WIP: PR for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
     * WIP: PR for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
-    * <to complete>
+    * [to complete]
 * New issues:
-  * <to complete>
+  * [to complete]
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
