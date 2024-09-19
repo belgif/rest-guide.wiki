@@ -4,11 +4,33 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2024-09-18
+## Meeting 2024-11-26
 * WG status:
   * evolution of open issues:
     * x open issues: y new , z closed 
     * openapi schemas:  https://github.com/orgs/belgif/projects/1
+  * styleguide / common openapi schema updates:
+    * [belgif-openapi-organization v1.0.0](https://github.com/belgif/openapi-organization/releases/tag/v1.0.0) Initial release, with NACE codes
+  * Pull requests:
+    * WIP: PR for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
+    * WIP: PR for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
+    * <to complete>
+* New issues:
+  * <to complete>
+* Issues ready to discuss:
+  * status update of:
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * REST guide for Brussels region
+    * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
+    * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response - discuss priority
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+
+* Plan next meeting: 2024-11-xx
+
+## Meeting 2024-09-18
+* WG status:
+  * evolution of open issues (stats postponed to next meeting)
   * styleguide / common openapi schema updates:
     * [belgif-openapi-location v1.2.0](https://github.com/belgif/openapi-location/releases/tag/v1.2.0) Adding BelgianPostCode schema
   * Pull requests:
@@ -18,20 +40,20 @@ Older meeting reports:
   * Discussions/communication:
     * [#191](https://github.com/belgif/rest-guide/pull/191) Allow status 204 for GET
 * New issues:
-  * [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
-  * [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
-  * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response
-  * [#192](https://github.com/belgif/rest-guide/issues/192) Leading zeros aren't allowed for numerical types
-* REST guide for Brussels region
+  * [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples => PR will be created
+  * [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable => PR will be created
+  * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response  => call for use cases of other organizations
+  * [#192](https://github.com/belgif/rest-guide/issues/192) Leading zeros aren't allowed for numerical types => added to backlog
+* REST guide for Brussels region => create issues (or PRs) for improvements that apply to everyone, continue next time
 * Issues ready to discuss:
   * status update of:
-    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator => closed
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions) => no update
+    * [#168](https://github.com/belgif/rest-guide/issues/168) styleguide validator => released! 
     * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
     * [#170](https://github.com/belgif/rest-guide/issues/170) Update GitHub actions => closed
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2024-11-xx
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys => postponed to next meeting
+* Plan next meeting: 2024-11-26
 
 ## Meeting 2024-05-29
 * WG status:
