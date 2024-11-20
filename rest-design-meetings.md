@@ -17,16 +17,20 @@ Older meeting reports:
     * [#198](https://github.com/belgif/rest-guide/pull/198) Promote belgif validator and rest-problem-java
     * [to complete]
 * New issues:
-  * [to complete]
+  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying across child resources of different parents
+  * [#200](https://github.com/belgif/rest-guide/issues/200) Add validator to all belgif openapi builds
+  * [#202](https://github.com/belgif/rest-guide/issues/202) Disambiguating 404 for child resources
+  * [#204](https://github.com/belgif/rest-guide/issues/204) WWW-Authenticate for access token problems
+  * [#205](https://github.com/belgif/rest-guide/issues/205) Don't return error 406 on unsupported Accept-Language
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * belgif-rest-guide-validator
     * REST guide for Brussels region
     * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
     * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response - discuss priority
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-
 * Plan next meeting: 2024-11-xx
 
 ## Meeting 2024-09-18
