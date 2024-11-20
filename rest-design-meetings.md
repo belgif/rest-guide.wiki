@@ -10,7 +10,8 @@ Older meeting reports:
     * x open issues: y new , z closed 
     * openapi schemas:  https://github.com/orgs/belgif/projects/1
   * styleguide / common openapi schema updates:
-    * [belgif-openapi-organization v1.0.0](https://github.com/belgif/openapi-organization/releases/tag/v1.0.0) Initial release, with NACE codes
+    * [belgif-openapi-organization v1.0.0](https://github.com/belgif/openapi-organization/releases/tag/v1.0.0) First release, with NACE codes
+    * [belgif-openapi-healthcare v1.0.0](https://github.com/belgif/openapi-healthcare/releases/tag/v1.0.0) First release, with NihdiNumber
   * Pull requests:
     * WIP: PR for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
     * WIP: PR for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
