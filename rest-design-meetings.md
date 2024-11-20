@@ -13,7 +13,7 @@ Older meeting reports:
     * [belgif-openapi-organization v1.0.0](https://github.com/belgif/openapi-organization/releases/tag/v1.0.0) First release, with NACE codes
     * [belgif-openapi-healthcare v1.0.0](https://github.com/belgif/openapi-healthcare/releases/tag/v1.0.0) First release, with NihdiNumber
   * Pull requests:
-    * WIP: PR for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
+    * [#207](https://github.com/belgif/rest-guide/pull/207/files) for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
     * WIP: PR for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
     * [#198](https://github.com/belgif/rest-guide/pull/198) Promote belgif validator and rest-problem-java
     * [to complete]
