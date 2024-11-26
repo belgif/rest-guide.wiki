@@ -14,7 +14,7 @@ Older meeting reports:
     * [belgif-openapi-healthcare v1.0.0](https://github.com/belgif/openapi-healthcare/releases/tag/v1.0.0) First release, with NihdiNumber
   * Pull requests:
     * [#207](https://github.com/belgif/rest-guide/pull/207/files) for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
-    * WIP: PR for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
+    * [#208](https://github.com/belgif/rest-guide/pull/208) and [openapi-common #14](https://github.com/belgif/openapi-common/pull/14): PRs for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
     * [#198](https://github.com/belgif/rest-guide/pull/198) Promote belgif validator and rest-problem-java
     * [to complete]
 * New issues:
