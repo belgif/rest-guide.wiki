@@ -16,7 +16,7 @@ Older meeting reports:
     * [#207](https://github.com/belgif/rest-guide/pull/207/files) for [#188](https://github.com/belgif/rest-guide/issues/188) Guideline on examples
     * [#208](https://github.com/belgif/rest-guide/pull/208) and [openapi-common #14](https://github.com/belgif/openapi-common/pull/14): PRs for [#189](https://github.com/belgif/rest-guide/issues/189) Guideline on nullable
     * [#198](https://github.com/belgif/rest-guide/pull/198) Promote belgif validator and rest-problem-java
-    * [to complete]
+    * [#209](https://github.com/belgif/rest-guide/pull/209) Clarify use of time offsets in date-time 
 * New issues:
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying across child resources of different parents
   * [#200](https://github.com/belgif/rest-guide/issues/200) Add validator to all belgif openapi builds
