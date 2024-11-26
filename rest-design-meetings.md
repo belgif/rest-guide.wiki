@@ -7,8 +7,7 @@ Older meeting reports:
 ## Meeting 2024-11-26
 * WG status:
   * evolution of open issues:
-    * x open issues: y new , z closed 
-    * openapi schemas:  https://github.com/orgs/belgif/projects/1
+    * 50 open issues: 9 new , 6 closed  (+3 vs 2024-05)
   * styleguide / common openapi schema updates:
     * [belgif-openapi-organization v1.0.0](https://github.com/belgif/openapi-organization/releases/tag/v1.0.0) First release, with NACE codes
     * [belgif-openapi-healthcare v1.0.0](https://github.com/belgif/openapi-healthcare/releases/tag/v1.0.0) First release, with NihdiNumber
