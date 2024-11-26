@@ -34,7 +34,7 @@ Older meeting reports:
     * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response - discuss priority
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2024-11-xx
+* Plan next meeting: 2025-01-22
 
 ## Meeting 2024-09-18
 * WG status:
