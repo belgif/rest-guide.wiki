@@ -4,6 +4,27 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2025-01-22
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new , z closed  
+  * styleguide / common openapi schema updates:
+    * (todo)
+  * Pull requests:
+    * PRs under construction for `referencedResourceNotFound` (part of #126), #202, #204, #205
+    * (to be completed)
+* New issues:
+    * (to be completed)
+* Issues ready to discuss:
+  * status update of:
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * belgif-rest-guide-validator
+    * REST guide for Brussels region
+    * [#169](https://github.com/belgif/rest-guide/issues/169) Belgif rest-problem library
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: 2025-01-22
+
 ## Meeting 2024-11-26
 * WG status:
   * evolution of open issues:
