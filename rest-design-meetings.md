@@ -9,6 +9,7 @@ Older meeting reports:
   * evolution of open issues:
     * x open issues: y new , z closed  
   * styleguide / common openapi schema updates:
+    * [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
     * (todo)
   * Pull requests:
     * PRs under construction for `referencedResourceNotFound` (part of #126), #202, #204, #205
