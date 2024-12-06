@@ -19,7 +19,7 @@ Older meeting reports:
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-    * belgif-rest-guide-validator
+    * belgif-rest-guide-validator - continue OAS2 support?
     * REST guide for Brussels region
     * [#169](https://github.com/belgif/rest-guide/issues/169) Belgif rest-problem library
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
