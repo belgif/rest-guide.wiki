@@ -12,7 +12,8 @@ Older meeting reports:
     * [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
     * (todo)
   * Pull requests:
-    * PRs under construction for `referencedResourceNotFound` (part of #126), #202, #204, #205
+    * [#214](https://github.com/belgif/rest-guide/pull/214) for `referencedResourceNotFound` (part of #126) and #202 (404 for child resources)
+    * PRs under construction #204, #205
     * (to be completed)
 * New issues:
     * (to be completed)
@@ -24,7 +25,7 @@ Older meeting reports:
     * [#169](https://github.com/belgif/rest-guide/issues/169) Belgif rest-problem library
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-01-22
+* Plan next meeting: 2025-03-xx
 
 ## Meeting 2024-11-26
 * WG status:
@@ -56,7 +57,7 @@ Older meeting reports:
     * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response - discuss priority
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-03-xx
+* Plan next meeting: 2025-01-22
 
 ## Meeting 2024-09-18
 * WG status:
