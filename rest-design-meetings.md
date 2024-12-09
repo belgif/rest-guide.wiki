@@ -13,8 +13,8 @@ Older meeting reports:
     * (todo)
   * Pull requests:
     * [#214](https://github.com/belgif/rest-guide/pull/214) for `referencedResourceNotFound` (part of #126) and #202 (404 for child resources)
-    * PRs under construction #204, #205
-    * (to be completed)
+    * [#215](https://github.com/belgif/rest-guide/pull/215) for #204: error info in WWW-Authenticate response header
+    * [#216](https://github.com/belgif/rest-guide/pull/216) for #205: fallback for language negotiation
 * New issues:
     * (to be completed)
 * Issues ready to discuss:
