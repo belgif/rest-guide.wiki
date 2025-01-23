@@ -7,7 +7,7 @@ Older meeting reports:
 ## Meeting 2025-01-24
 * WG status:
   * evolution of open issues:
-    * x open issues: y new , z closed  
+    * 46 open issues: 1 new, 5 closed  
   * styleguide / common openapi schema updates:
     * new release 2024-12 of REST guide - [https://www.belgif.be/specification/rest/api-guide/#changelog](changelog)
     * [belgif/rest-guide-validator](https://github.com/belgif/rest-guide-validator/releases) 2.2: Windows installer (w/o Maven), new rules, improvements
@@ -18,12 +18,13 @@ Older meeting reports:
     * [#215](https://github.com/belgif/rest-guide/pull/215) for #204: error info in WWW-Authenticate response header
     * [#216](https://github.com/belgif/rest-guide/pull/216) for #205: fallback for language negotiation
 * New issues:
-    * _no new issues_
+    * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185) + part of [#126](https://github.com/belgif/rest-guide/issues/126)): Modeling operation not possible due to resource state
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * belgif-rest-guide-validator - continue OAS2 support?
     * REST guide for Brussels region
+  * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185)): Modeling operation not possible due to resource state (409 Conflict)
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
 * Plan next meeting: 2025-03-xx
@@ -49,16 +50,16 @@ Older meeting reports:
   * [#202](https://github.com/belgif/rest-guide/issues/202) Disambiguating 404 for child resources
   * [#204](https://github.com/belgif/rest-guide/issues/204) WWW-Authenticate for access token problems
   * [#205](https://github.com/belgif/rest-guide/issues/205) Don't return error 406 on unsupported Accept-Language
-* Issues ready to discuss:
+* Issues discussed:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * belgif-rest-guide-validator
-    * REST guide for Brussels region
+    * REST guide for Brussels region => postponed
     * [#169](https://github.com/belgif/rest-guide/issues/169) ~CBSS~ Belgif rest-problem library
     * [#190](https://github.com/belgif/rest-guide/issues/190) Warnings in a successful response - discuss priority
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-01-22
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys => postponed
+* Plan next meeting: 2025-01-24 (rescheduled from 2025-01-22)
 
 ## Meeting 2024-09-18
 * WG status:
