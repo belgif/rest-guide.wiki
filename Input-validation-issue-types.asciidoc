@@ -25,7 +25,8 @@ The prefix `urn:problem-type:belgif:input-validation` is omitted in the proposed
 |`invalidStructure` | input with invalid structure e.g. checksum invalid for SSIN or enterprise number, YearMonth value with month higher than 12|
 |`invalidPeriod` | period with end date before begin date | bc two inputs (start+end) that may be split in query parameters
 |`outOfRange`| value out of range e.g. timestamp that should be in future or past|
-|`referencedResourceNotFound`| when request references another resource by its identifier, that doesn't exist e.g. unknown SSIN| not for identifiers that are in path params; 404 with `resourceNotFound` should be used in that case
+|`referencedResourceNotFound` 
+*added in #214* | when request references another resource by its identifier, that doesn't exist e.g. unknown SSIN| not for identifiers that are in path params; 404 with `resourceNotFound` should be used in that case
 |`replacedSsin`, `canceledSsin`| given SSIN was replaced/canceled |
 |`rejectedInput`,`requiredInput`| permissive schemas that are reused in multiple operations, but should be more restricted according to the specific operation|
 
