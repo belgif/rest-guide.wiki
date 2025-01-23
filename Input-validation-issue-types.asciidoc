@@ -97,6 +97,6 @@ Should abstraction be made between schema validation and other programmatic vali
 
 * (+) it's more flexible to change implementation of validation logic, while remaining backwards-compatible for clients
 * (-) during troubleshooting, knowing it's a schemaViolation could allow to track down the application component more quickly that rejected the request 
-  * but could be remediated by good logging infrastructure; same as for other problems where implementation details are not exposed
-  * note that for clients, the reason for rejection should be clear from the response either way
+  ** but could be remediated by good logging infrastructure; same as for other problems where implementation details are not exposed
+  ** note that for clients, the reason for rejection should be clear from the response either way
 * (-) schema validation implementations may only provided limited detail in a structured format (see previous section)
