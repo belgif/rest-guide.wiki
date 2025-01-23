@@ -4,25 +4,26 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2025-01-22
+## Meeting 2025-01-24
 * WG status:
   * evolution of open issues:
     * x open issues: y new , z closed  
   * styleguide / common openapi schema updates:
-    * [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
-    * (todo)
+    * new release 2024-12 of REST guide - [https://www.belgif.be/specification/rest/api-guide/#changelog](changelog)
+    * [belgif/rest-guide-validator](https://github.com/belgif/rest-guide-validator/releases) 2.2: Windows installer (w/o Maven), new rules, improvements
+    * no new openapi release - [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
+    * [rest-problem-java 0.12.0 and 0.13.0](https://github.com/belgif/rest-problem-java/releases): internationalization, referencedResourceNotFound, Quarkus JVM mode support, Spring compatibility fixes and other improvements
   * Pull requests:
     * [#214](https://github.com/belgif/rest-guide/pull/214) for `referencedResourceNotFound` (part of #126) and #202 (404 for child resources)
     * [#215](https://github.com/belgif/rest-guide/pull/215) for #204: error info in WWW-Authenticate response header
     * [#216](https://github.com/belgif/rest-guide/pull/216) for #205: fallback for language negotiation
 * New issues:
-    * (to be completed)
+    * _no new issues_
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * belgif-rest-guide-validator - continue OAS2 support?
     * REST guide for Brussels region
-    * [#169](https://github.com/belgif/rest-guide/issues/169) Belgif rest-problem library
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
 * Plan next meeting: 2025-03-xx
