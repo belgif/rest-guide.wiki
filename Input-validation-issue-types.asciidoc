@@ -74,13 +74,13 @@ For the issue type, should we add the related domain (and subdomain as defined i
 
 Arguments for low level of detail: 
 
-* verbose rules to read and interpret + work on standardization itself
+* verbose Belgif rules to read and interpret + more standardization effort
 * more difficult to enforce rules on APIs to comply
 * validation rules are easier to change in a backwards-compatible way without impact on issue type
 
 Arguments for high level of detail:
 
-* Reusable belgif library can provide structured validation (but only available for certain technologies)
+* Reusable belgif library can provide structured validation errors (but only available for certain technologies)
 * Client would be able to perform logic based on specific issue type
 ** But clients are supposed to perform a certain degree of input validation, to be able to provide a readable feedback message to the end-user's input, rather than based on the API Problem response. The API problem response's content explains the problem based on the JSON request format, rather than a web form's input (or client application's generated input). A free text message with a generic issue type would be sufficient for troubleshooting in case the client application's input validation misses a violation.
 *** this argument doesn't apply to `referencedResourceNotFound`, `replacedSsin` or `canceledSsin` as these validations can't easily be done client-side
@@ -91,3 +91,12 @@ Arguments for high level of detail:
 ** Cross-parameter validation can be expressed in single schemas (e.g. different input in a single JSON payload) but not across query parameters
 * `rejectedInput` and `requiredInput` heavily depend on OpenAPI design; whether to use dedicated schemas for different operations (PATCH vs POST/PUT vs GET)
 * if the pattern for `YearMonth` would be more precise, the issue type would change from `invalidStructure` to `schemaViolation`
+
+
+Should abstraction be made between schema validation and other programmatic validation of requests?
+
+* (+) it's more flexible to change implementation of validation logic, while remaining backwards-compatible for clients
+* (-) during troubleshooting, knowing it's a schemaViolation could allow to track down the application component more quickly that rejected the request 
+  * but could be remediated by good logging infrastructure; same as for other problems where implementation details are not exposed
+  * note that for clients, the reason for rejection should be clear from the response either way
+* (-) schema validation implementations may only provided limited detail in a structured format (see previous section)
