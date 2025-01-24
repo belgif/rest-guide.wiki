@@ -8,7 +8,7 @@ Older meeting reports:
 * WG status:
   * evolution of open issues:
     * 46 open issues: 1 new, 5 closed  
-  * styleguide / common openapi schema updates:
+  * styleguide, common openapi schemas and tooling updates:
     * new release 2024-12 of REST guide - [https://www.belgif.be/specification/rest/api-guide/#changelog](changelog)
     * [belgif/rest-guide-validator](https://github.com/belgif/rest-guide-validator/releases) 2.2: Windows installer (w/o Maven), new rules, improvements
     * no new openapi release - [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
@@ -22,7 +22,6 @@ Older meeting reports:
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-    * belgif-rest-guide-validator - continue OAS2 support?
     * REST guide for Brussels region
   * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185)): Representing operation can not be executed due to resource state (409 Conflict)
   * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
