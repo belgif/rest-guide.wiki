@@ -18,16 +18,17 @@ Older meeting reports:
     * [#215](https://github.com/belgif/rest-guide/pull/215) for #204: error info in WWW-Authenticate response header
     * [#216](https://github.com/belgif/rest-guide/pull/216) for #205: fallback for language negotiation
 * New issues:
-    * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185) + part of [#126](https://github.com/belgif/rest-guide/issues/126)): Modeling operation not possible due to resource state
+    * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185) + part of [#126](https://github.com/belgif/rest-guide/issues/126)): Representing operation can not be executed due to resource state
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
     * belgif-rest-guide-validator - continue OAS2 support?
     * REST guide for Brussels region
-  * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185)): Modeling operation not possible due to resource state (409 Conflict)
+  * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185)): Representing operation can not be executed due to resource state (409 Conflict)
+  * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-03-xx
+* Plan next meeting: 2025-03-28 14h?
 
 ## Meeting 2024-11-26
 * WG status:
