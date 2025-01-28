@@ -1,8 +1,27 @@
 Older meeting reports: 
 
+* [Meetings 2023 and 2024](Meetings-2023-2024)
 * [Meetings 2021 and 2022](Meetings-2021-2022)
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
+
+## Meeting 2025-03-28
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new, z closed  
+  * styleguide, common openapi schemas and tooling updates:
+    * (work in progress) - new release 2025-xx of REST guide - [https://www.belgif.be/specification/rest/api-guide/#changelog](changelog)
+  * Pull requests:
+    * TODO - for part of [#217](https://github.com/belgif/rest-guide/issues/217) Representing operation can not be executed due to resource state (409 Conflict)
+* New issues:
+  *  <to be completed>
+* Issues ready to discuss:
+  * status update of:
+    * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+    * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
+  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: 2025-05/06-xx ?
 
 ## Meeting 2025-01-24
 * WG status:
@@ -19,15 +38,12 @@ Older meeting reports:
     * [#216](https://github.com/belgif/rest-guide/pull/216) for #205: fallback for language negotiation
 * New issues:
     * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185) + part of [#126](https://github.com/belgif/rest-guide/issues/126)): Representing operation can not be executed due to resource state
-* Issues ready to discuss:
+* Issues:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-    * REST guide for Brussels region
   * [#217](https://github.com/belgif/rest-guide/issues/217) (replacing [#185](https://github.com/belgif/rest-guide/issues/185)): Representing operation can not be executed due to resource state (409 Conflict)
   * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
-  * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-03-28 14h?
+* next meeting: 2025-03-28 14h
 
 ## Meeting 2024-11-26
 * WG status:
