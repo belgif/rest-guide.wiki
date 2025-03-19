@@ -10,7 +10,7 @@ Older meeting reports:
   * evolution of open issues:
     * x open issues: y new, z closed  
   * styleguide, common openapi schemas and tooling updates:
-    * (work in progress) - new release 2025-xx of REST guide - [https://www.belgif.be/specification/rest/api-guide/#changelog](changelog)
+    * new release 2025-01-28 of REST guide - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
   * Pull requests:
     * [#218](https://github.com/belgif/rest-guide/pull/218/files) removal of OpenAPI 2.0 support
     * TODO - for part of [#217](https://github.com/belgif/rest-guide/issues/217) Representing operation can not be executed due to resource state (409 Conflict)
