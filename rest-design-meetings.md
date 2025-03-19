@@ -15,10 +15,12 @@ Older meeting reports:
     * [#218](https://github.com/belgif/rest-guide/pull/218/files) removal of OpenAPI 2.0 support
     * TODO - for part of [#217](https://github.com/belgif/rest-guide/issues/217) Representing operation can not be executed due to resource state (409 Conflict)
 * New issues:
-  *  <to be completed>
+  * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
+  * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
+      * [#225](https://github.com/belgif/rest-guide/discussions/225) Escaped slashed in path parameters
     * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
