@@ -35,6 +35,7 @@ Older meeting reports:
     * [belgif/rest-guide-validator](https://github.com/belgif/rest-guide-validator/releases) 2.2: Windows installer (w/o Maven), new rules, improvements
     * no new openapi release - [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
     * [rest-problem-java 0.12.0 and 0.13.0](https://github.com/belgif/rest-problem-java/releases): internationalization, referencedResourceNotFound, Quarkus JVM mode support, Spring compatibility fixes and other improvements
+    * [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) cloudevents (WIP)
   * Pull requests:
     * [#214](https://github.com/belgif/rest-guide/pull/214) for `referencedResourceNotFound` (part of #126) and #202 (404 for child resources)
     * [#215](https://github.com/belgif/rest-guide/pull/215) for #204: error info in WWW-Authenticate response header
