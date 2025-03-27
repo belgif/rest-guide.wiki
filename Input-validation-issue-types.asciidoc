@@ -91,12 +91,14 @@ Arguments for high level of detail:
 ** Cross-parameter validation can be expressed in single schemas (e.g. different input in a single JSON payload) but not across query parameters
 * `rejectedInput` and `requiredInput` heavily depend on OpenAPI design; whether to use dedicated schemas for different operations (PATCH vs POST/PUT vs GET)
 * if the pattern for `YearMonth` would be more precise, the issue type would change from `invalidStructure` to `schemaViolation`
-
+* clients and servers have to explictly handle both cases e.g. if Jakarta Bean Validation annotations are generated both from the OpenAPI and added for additional non-schema validations
 
 Should abstraction be made between schema validation and other programmatic validation of requests?
 
 * (+) it's more flexible to change implementation of validation logic, while remaining backwards-compatible for clients
-* (-) during troubleshooting, knowing it's a schemaViolation could allow to track down the application component more quickly that rejected the request 
-  ** but could be remediated by good logging infrastructure; same as for other problems where implementation details are not exposed
-  ** note that for clients, the reason for rejection should be clear from the response either way
-* (-) schema validation implementations may only provided limited detail in a structured format (see previous section)
+* (-) during troubleshooting of a server application, knowing it's a schemaViolation could allow to track down the application component more quickly that rejected the request 
+  ** but this could also be remediated by good logging infrastructure; same as for other problems where implementation details are not exposed
+* (+) additional logic may be needed to handle or generate two type of issues instead of one
+* (-) the distinction may be useful to document the distinction between issues that a client should avoid by validating before sending the request (schemaViolation) vs issues that a client may handle based on the Problem response
+** this isn't currently explicitly documented as an expectation in the REST guide 
+** depending on implementation, schemaViolation problems may only provide limited detail in a structured format (see previous section)
