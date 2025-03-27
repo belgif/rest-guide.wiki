@@ -20,7 +20,7 @@ Older meeting reports:
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
-      * [#225](https://github.com/belgif/rest-guide/discussions/225) Escaped slashed in path parameters
+      * [#225](https://github.com/belgif/rest-guide/discussions/225) Escaped slashes in path parameters
     * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
