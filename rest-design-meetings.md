@@ -13,7 +13,8 @@ Older meeting reports:
     * new release 2025-01-28 of REST guide - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
   * Pull requests:
     * [#218](https://github.com/belgif/rest-guide/pull/218/files) removal of OpenAPI 2.0 support
-    * TODO - for part of [#217](https://github.com/belgif/rest-guide/issues/217) Representing operation can not be executed due to resource state (409 Conflict)
+    * Note: [#217](https://github.com/belgif/rest-guide/issues/217) Representing operation can not be executed due to resource state (409) - didn't need change in guide
+Conflict)
 * New issues:
   * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
   * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
@@ -22,6 +23,7 @@ Older meeting reports:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
       * [#225](https://github.com/belgif/rest-guide/discussions/225) Escaped slashes in path parameters
     * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
+    * [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) cloudevents (WIP)
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
 * Plan next meeting: 2025-05/06-xx ?
@@ -35,7 +37,6 @@ Older meeting reports:
     * [belgif/rest-guide-validator](https://github.com/belgif/rest-guide-validator/releases) 2.2: Windows installer (w/o Maven), new rules, improvements
     * no new openapi release - [belgif-openapi issues](https://github.com/orgs/belgif/projects/3/views/1)
     * [rest-problem-java 0.12.0 and 0.13.0](https://github.com/belgif/rest-problem-java/releases): internationalization, referencedResourceNotFound, Quarkus JVM mode support, Spring compatibility fixes and other improvements
-    * [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) cloudevents (WIP)
   * Pull requests:
     * [#214](https://github.com/belgif/rest-guide/pull/214) for `referencedResourceNotFound` (part of #126) and #202 (404 for child resources)
     * [#215](https://github.com/belgif/rest-guide/pull/215) for #204: error info in WWW-Authenticate response header
