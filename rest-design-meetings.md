@@ -18,15 +18,17 @@ Conflict)
 * New issues:
   * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
   * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
+* WG organization (mail jpraet of 13/3)
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
       * [#225](https://github.com/belgif/rest-guide/discussions/225) Escaped slashes in path parameters
     * [#173](https://github.com/belgif/rest-guide/issues/173) Phase out support for OpenAPI 2.0
     * [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) cloudevents (WIP)
+    * rest-guide-validator: properties not nullable, mandatory unique operationId (no release yet)
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-05/06-xx ?
+* Plan next meeting: 2025-06-13 14h ?
 
 ## Meeting 2025-01-24
 * WG status:
