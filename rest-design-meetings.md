@@ -8,7 +8,7 @@ Older meeting reports:
 ## Meeting 2025-03-28
 * WG status:
   * evolution of open issues:
-    * x open issues: y new, z closed  
+    * 46 open issues: 2 new, 2 closed  
   * styleguide, common openapi schemas and tooling updates:
     * new release 2025-01-28 of REST guide - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
   * Pull requests:
