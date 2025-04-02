@@ -5,6 +5,29 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2025-06-13
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new, z closed  
+  * styleguide, common openapi schemas and tooling updates:
+    * <to be completed>
+  * Pull requests:
+    * [#229](https://github.com/belgif/rest-guide/pull/229) Update 409 Conflict description
+    * [#230](https://github.com/belgif/rest-guide/pull/230) Describe compatibility problems with escaped slash values #230
+    * PR under construction for [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
+    * PR under construction for [#126](https://github.com/belgif/rest-guide/issues/126) invalidInput issue type
+* New issues:
+  * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
+  * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
+* WG organization (mail jpraet of 13/3)
+* Issues ready to discuss:
+  * status update of:
+    * meeting on [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents
+    * rest-guide-validator: <to be completed>
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
+* Plan next meeting: 2025-09-xx 14h ?
+
 ## Meeting 2025-03-28
 * WG status:
   * evolution of open issues:
@@ -14,11 +37,10 @@ Older meeting reports:
   * Pull requests:
     * [#218](https://github.com/belgif/rest-guide/pull/218/files) removal of OpenAPI 2.0 support
     * Note: [#217](https://github.com/belgif/rest-guide/issues/217) Representing operation can not be executed due to resource state (409) - didn't need change in guide
-Conflict)
 * New issues:
   * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
   * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
-* WG organization (mail jpraet of 13/3)
+* WG organization (mail jpraet of 13/3) => new issues and will be created + put on agenda for a next meeting
 * Issues ready to discuss:
   * status update of:
     * [GitHub Discussions](https://github.com/belgif/rest-guide/discussions)
@@ -28,7 +50,8 @@ Conflict)
     * rest-guide-validator: properties not nullable, mandatory unique operationId (no release yet)
   * [#126](https://github.com/belgif/rest-guide/issues/126) Standardize validation issues for belgif types
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2025-06-13 14h ?
+* Plan next meeting: 2025-06-13 14h
+* meeting dedicated for CloudEvents will be organized (date TBD)
 
 ## Meeting 2025-01-24
 * WG status:
