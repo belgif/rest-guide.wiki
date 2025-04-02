@@ -24,6 +24,7 @@ Older meeting reports:
   * status update of:
     * meeting on [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents
     * rest-guide-validator: <to be completed>
+  * WG organization (issues to be created)
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
 * Plan next meeting: 2025-09-xx 14h ?
