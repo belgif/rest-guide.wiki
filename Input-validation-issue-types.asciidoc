@@ -22,18 +22,18 @@ The prefix `urn:problem-type:belgif:input-validation` is omitted in the proposed
 |===
 |type | description | rationale 
 
-|`invalidStructure` | input with invalid structure e.g. checksum invalid for SSIN or enterprise number, YearMonth value with month higher than 12|
-|`invalidPeriod` | period with end date before begin date | bc two inputs (start+end) that may be split in query parameters
-|`outOfRange`| value out of range e.g. timestamp that should be in future or past|
+|`invalidStructure` *replaced by invalidInput* | input with invalid structure e.g. checksum invalid for SSIN or enterprise number, YearMonth value with month higher than 12|
+|`invalidPeriod` *replaced by invalidInput* | period with end date before begin date | bc two inputs (start+end) that may be split in query parameters
+|`outOfRange` *replaced by invalidInput*| value out of range e.g. timestamp that should be in future or past|
 |`referencedResourceNotFound` 
 *added in #214* | when request references another resource by its identifier, that doesn't exist e.g. unknown SSIN| not for identifiers that are in path params; 404 with `resourceNotFound` should be used in that case
-|`replacedSsin`, `canceledSsin`| given SSIN was replaced/canceled |
-|`rejectedInput`,`requiredInput`| permissive schemas that are reused in multiple operations, but should be more restricted according to the specific operation|
+|`replacedSsin`, `canceledSsin` *related to specific business-concepts, not handled in REST guide* | given SSIN was replaced/canceled |
+|`rejectedInput`,`requiredInput` *replaced by invalidInput*| permissive schemas that are reused in multiple operations, but should be more restricted according to the specific operation|
 
 |===
 
 Cross-parameter validation: based on https://github.com/belgif/rest-guide/issues/113[issue #113]
-
+=> *replaced by invalidInput*
 |=== 
 |type | description 
 
@@ -70,6 +70,11 @@ For the issue type, should we add the related domain (and subdomain as defined i
 * `urn:problem-type:belgif:input-validation:organization:stopped`
 * `urn:problem-type:belgif:input-validation:time:invalidPeriod`
 
+Conclusion: https://github.com/belgif/rest-guide/issues/126#issuecomment-2501215801[WG decided]:
+
+* Only generic issue types should be in REST guide
+* Issue types specific to business domains, should be aligned with their openapi modules and managed outside the REST guide.
+
 === Level of detail in issue types
 
 Arguments for low level of detail: 
@@ -85,13 +90,20 @@ Arguments for high level of detail:
 ** But clients are supposed to perform a certain degree of input validation, to be able to provide a readable feedback message to the end-user's input, rather than based on the API Problem response. The API problem response's content explains the problem based on the JSON request format, rather than a web form's input (or client application's generated input). A free text message with a generic issue type would be sufficient for troubleshooting in case the client application's input validation misses a violation.
 *** this argument doesn't apply to `referencedResourceNotFound`, `replacedSsin` or `canceledSsin` as these validations can't easily be done client-side
 
+Conclusion: https://github.com/belgif/rest-guide/issues/126#issuecomment-2761641226[WG decided]
+
+* to introduce an `invalidInput` issue type that covers broadly programmatic input validation issues, for which a client is expected to provide no specific handling according to more specific issue cause
+** These include cases: checksum invalid, period end date before begin date, combination of parameters. But excluded canceled SSIN, stopped enterprise, referencedResourceNotFound, ...
+* a more specific issue 'detail' value helps programmers to troubleshoot, but is not meant to be parsed.
+* APIs can still provide their own issue types for cases which typically require specific handling by client applications
+
 === Issue type depending on implementation details
 
 * Newer OpenAPI versions allow more expressive validation constraints. Should the problem response (issue type) depend on what's possible in the OpenAPI schema to validate?
 ** Cross-parameter validation can be expressed in single schemas (e.g. different input in a single JSON payload) but not across query parameters
 * `rejectedInput` and `requiredInput` heavily depend on OpenAPI design; whether to use dedicated schemas for different operations (PATCH vs POST/PUT vs GET)
 * if the pattern for `YearMonth` would be more precise, the issue type would change from `invalidStructure` to `schemaViolation`
-* clients and servers have to explictly handle both cases e.g. if Jakarta Bean Validation annotations are generated both from the OpenAPI and added for additional non-schema validations
+* clients and servers have to explicitly handle both cases e.g. if Jakarta Bean Validation annotations are generated both from the OpenAPI and added for additional non-schema validations
 
 Should abstraction be made between schema validation and other programmatic validation of requests?
 
@@ -102,3 +114,5 @@ Should abstraction be made between schema validation and other programmatic vali
 * (-) the distinction may be useful to document the distinction between issues that a client should avoid by validating before sending the request (schemaViolation) vs issues that a client may handle based on the Problem response
 ** this isn't currently explicitly documented as an expectation in the REST guide 
 ** depending on implementation, schemaViolation problems may only provide limited detail in a structured format (see previous section)
+
+Conclusion: https://github.com/belgif/rest-guide/issues/126#issuecomment-2761641226[WG decided] to keep schemaViolation separate from other validations (invalidInput)
