@@ -10,7 +10,7 @@ Older meeting reports:
   * evolution of open issues:
     * x open issues: y new, z closed  
   * styleguide, common openapi schemas and tooling updates:
-    * <to be completed>
+    * (to be completed)
   * Pull requests:
     * [#229](https://github.com/belgif/rest-guide/pull/229) Update 409 Conflict description
     * [#230](https://github.com/belgif/rest-guide/pull/230) Describe compatibility problems with escaped slash values #230
@@ -22,9 +22,9 @@ Older meeting reports:
 * Issues ready to discuss:
   * status update of:
     * meeting on [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents
-    * rest-guide-validator: <to be completed>
+    * rest-guide-validator: (to be completed)
   * validation library (smalsutils-validation)
-  * WG organization (issues to be created)
+  * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
