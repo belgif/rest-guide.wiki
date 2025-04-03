@@ -15,7 +15,7 @@ Older meeting reports:
     * [#229](https://github.com/belgif/rest-guide/pull/229) Update 409 Conflict description
     * [#230](https://github.com/belgif/rest-guide/pull/230) Describe compatibility problems with escaped slash values #230
     * [#231](https://github.com/belgif/rest-guide/pull/231) for [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
-    * PR under construction for [#126](https://github.com/belgif/rest-guide/issues/126) invalidInput issue type
+    * [#232](https://github.com/belgif/rest-guide/pull/232) for [#126](https://github.com/belgif/rest-guide/issues/126) invalidInput issue type
 * New issues:
   * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
   * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
