@@ -19,14 +19,15 @@ Older meeting reports:
 * New issues:
   * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
   * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
-* WG organization (mail jpraet of 13/3)
 * Issues ready to discuss:
   * status update of:
     * meeting on [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents
     * rest-guide-validator: <to be completed>
+  * validation library (smalsutils-validation)
   * WG organization (issues to be created)
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
+  * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
 * Plan next meeting: 2025-09-xx 14h ?
 
 ## Meeting 2025-03-28
