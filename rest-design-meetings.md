@@ -10,6 +10,8 @@ Older meeting reports:
   * evolution of open issues:
     * x open issues: y new, z closed  
   * styleguide, common openapi schemas and tooling updates:
+    * rest-guide-validator 3.0.0
+    * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
     * (to be completed)
   * Pull requests:
     * [#229](https://github.com/belgif/rest-guide/pull/229) Update 409 Conflict description
