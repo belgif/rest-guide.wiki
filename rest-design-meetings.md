@@ -18,15 +18,13 @@ Older meeting reports:
     * [#230](https://github.com/belgif/rest-guide/pull/230) Describe compatibility problems with escaped slash values #230
     * [#231](https://github.com/belgif/rest-guide/pull/231) for [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
     * [#232](https://github.com/belgif/rest-guide/pull/232) for [#126](https://github.com/belgif/rest-guide/issues/126) invalidInput issue type
-  * cloudevents:
-    * 2 meetings: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
-    * [PR #238](https://github.com/belgif/rest-guide/pull/238)
 * New issues:
   * [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
 * Issues ready to discuss:
   * status update of:
-    * meeting on [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents
-    * rest-guide-validator: (to be completed)
+    * cloudevents:
+      * 2 meetings: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
+      * [PR #238](https://github.com/belgif/rest-guide/pull/238)
   * validation library (smalsutils-validation)
   * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
   * [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
