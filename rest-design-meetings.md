@@ -25,6 +25,7 @@ Older meeting reports:
     * cloudevents:
       * 2 meetings: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
       * [PR #238](https://github.com/belgif/rest-guide/pull/238)
+    * discussions: [#237](https://github.com/belgif/rest-guide/discussions/237) Resource with multiple unique ids
   * validation library (smalsutils-validation)
   * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
   * [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
