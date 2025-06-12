@@ -10,23 +10,27 @@ Older meeting reports:
   * evolution of open issues:
     * x open issues: y new, z closed  
   * styleguide, common openapi schemas and tooling updates:
-    * rest-guide-validator 3.0.0
+    * rest-guide-validator 3.0.0 and 3.0.1
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
-    * (to be completed)
+    * rest-problem-java 0.17 
   * Pull requests:
     * [#229](https://github.com/belgif/rest-guide/pull/229) Update 409 Conflict description
     * [#230](https://github.com/belgif/rest-guide/pull/230) Describe compatibility problems with escaped slash values #230
     * [#231](https://github.com/belgif/rest-guide/pull/231) for [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
     * [#232](https://github.com/belgif/rest-guide/pull/232) for [#126](https://github.com/belgif/rest-guide/issues/126) invalidInput issue type
+  * cloudevents:
+    * 2 meetings: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
+    * [PR #238](https://github.com/belgif/rest-guide/pull/238)
 * New issues:
-  * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
-  * [#226](https://github.com/belgif/rest-guide/issues/226) request timeout propagation
+  * [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
 * Issues ready to discuss:
   * status update of:
     * meeting on [openapi-common #10](https://github.com/belgif/openapi-common/issues/10) CloudEvents
     * rest-guide-validator: (to be completed)
   * validation library (smalsutils-validation)
   * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
+  * [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
+    * [cloudevents PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) depending on it - Extensible CloudEvents schema
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
