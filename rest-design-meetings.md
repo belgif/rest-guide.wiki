@@ -33,7 +33,7 @@ Older meeting reports:
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
-* Plan next meeting: 2025-09-xx 14h ?
+* Plan next meeting: 2025-09-19 14h
 
 ## Meeting 2025-03-28
 * WG status:
