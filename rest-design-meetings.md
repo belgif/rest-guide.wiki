@@ -5,15 +5,36 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2025-06-13
+## Meeting 2025-09-19
 * WG status:
   * evolution of open issues:
     * x open issues: y new, z closed  
   * styleguide, common openapi schemas and tooling updates:
+    * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
+  * Pull requests:
+    * upcoming PR for [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
+    * upcoming PR for [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
+* New issues: (to be completed)
+* Issues ready to discuss:
+  * status update of:
+    * cloudevents:
+      * 1 meeting: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
+      * [cloudevents PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) Extensible CloudEvents schema
+      * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
+    * validation library (smalsutils-validation)
+    * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
+  * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
+* Plan next meeting: 2025-09-19 14h
+
+## Meeting 2025-06-13
+* WG status:
+  * styleguide, common openapi schemas and tooling updates:
     * rest-guide-validator 3.0.0 and 3.0.1
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
     * rest-problem-java 0.17 
-  * Pull requests:
+  * Pull requests reviewed:
     * [#229](https://github.com/belgif/rest-guide/pull/229) Update 409 Conflict description
     * [#230](https://github.com/belgif/rest-guide/pull/230) Describe compatibility problems with escaped slash values #230
     * [#231](https://github.com/belgif/rest-guide/pull/231) for [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
