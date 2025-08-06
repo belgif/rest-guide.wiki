@@ -20,7 +20,7 @@ Older meeting reports:
   * [#248](https://github.com/belgif/rest-guide/issues/248) Reconsider the use of 30x redirection
   * [#249](https://github.com/belgif/rest-guide/issues/249) Revamp Long-running Tasks guidelines and examples
   * [rest-guide-validator #118](https://github.com/belgif/rest-guide-validator/issues/118) Global x-ignore-rules
-  * [#114](https://github.com/belgif/rest-guide-validator/issues/114) HTTP Header naming and tracing headers
+  * [rest-guide-validator #114](https://github.com/belgif/rest-guide-validator/issues/114) HTTP Header naming and tracing headers
 * Issues ready to discuss:
   * status update of:
     * cloudevents:
