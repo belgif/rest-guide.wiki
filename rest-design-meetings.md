@@ -15,6 +15,12 @@ Older meeting reports:
     * upcoming PR for [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
     * upcoming PR for [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
 * New issues: (to be completed)
+  * [#240](https://github.com/belgif/rest-guide/issues/240) Avoiding personal information in URLs
+  * [#247](https://github.com/belgif/rest-guide/issues/247) Using PATCH without JSON merge patch
+  * [#248](https://github.com/belgif/rest-guide/issues/248) Reconsider the use of 30x redirection
+  * [#249](https://github.com/belgif/rest-guide/issues/249) Revamp Long-running Tasks guidelines and examples
+  * [rest-guide-validator #118](https://github.com/belgif/rest-guide-validator/issues/118) Global x-ignore-rules
+  * [#114](https://github.com/belgif/rest-guide-validator/issues/114) HTTP Header naming and tracing headers
 * Issues ready to discuss:
   * status update of:
     * cloudevents:
