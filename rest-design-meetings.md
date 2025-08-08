@@ -27,6 +27,7 @@ Older meeting reports:
       * 1 meeting: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
       * [cloudevents PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) Extensible CloudEvents schema
       * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
+    * [#19](https://github.com/belgif/rest-guide/issues/19) example API
     * validation library (smalsutils-validation)
     * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
