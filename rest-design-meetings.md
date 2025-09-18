@@ -12,28 +12,33 @@ Older meeting reports:
   * styleguide, common openapi schemas and tooling updates:
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
   * Pull requests:
-    * upcoming PR for [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
-    * upcoming PR for [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
+    * [PR #228](https://github.com/belgif/rest-guide/pull/228) List of organizations that endorse Belgif REST guidelines
+    * [PR #241](https://github.com/belgif/rest-guide/pull/241) Apply OAS terminology
+    * [PR #243](https://github.com/belgif/rest-guide/pull/243) for [#181](https://github.com/belgif/rest-guide/issues/181) Recommended use of discriminator, oneOf, inheritance
+    * [PR #245](https://github.com/belgif/rest-guide/pull/245) URLs providing documentation of input validation issue types
+    * [PR #246](https://github.com/belgif/rest-guide/pull/246/files?short_path=04fa448#diff-04fa44845484fe1e6a953badd61c948ff6994a36263bae2689f38ef2a46f168a) for [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
+    * [PR #253](https://github.com/belgif/rest-guide/pull/253) for [#252](https://github.com/belgif/rest-guide/issues/252) W3C Trace Context and baggage
 * New issues: (to be completed)
   * [#240](https://github.com/belgif/rest-guide/issues/240) Avoiding personal information in URLs
   * [#247](https://github.com/belgif/rest-guide/issues/247) Using PATCH without JSON merge patch
   * [#248](https://github.com/belgif/rest-guide/issues/248) Reconsider the use of 30x redirection
   * [#249](https://github.com/belgif/rest-guide/issues/249) Revamp Long-running Tasks guidelines and examples
+  * [#252](https://github.com/belgif/rest-guide/issues/252) W3C Trace Context and baggage
   * [rest-guide-validator #118](https://github.com/belgif/rest-guide-validator/issues/118) Global x-ignore-rules
   * [rest-guide-validator #114](https://github.com/belgif/rest-guide-validator/issues/114) HTTP Header naming and tracing headers
 * Issues ready to discuss:
   * status update of:
     * cloudevents:
-      * 1 meeting: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
-      * [cloudevents PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) Extensible CloudEvents schema
+      * 1 meeting: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+      * [cloudevents PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) Extensible CloudEvents schema - merged
+      * [PR #16](https://github.com/belgif/openapi-cloudevents/pull/16) Add schemas with belgif extension attributes
       * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
     * [#19](https://github.com/belgif/rest-guide/issues/19) example API
     * validation library (smalsutils-validation)
-    * [#228](https://github.com/belgif/rest-guide/pull/228) REST guide promotion
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
-* Plan next meeting: 2025-09-19 14h
+* Plan next meeting: 2025-11-21 14h ?
 
 ## Meeting 2025-06-13
 * WG status:
@@ -51,7 +56,7 @@ Older meeting reports:
 * Issues ready to discuss:
   * status update of:
     * cloudevents:
-      * 2 meetings: https://github.com/belgif/rest-guide/wiki/rest-design-meetings
+      * 2 meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
       * [PR #238](https://github.com/belgif/rest-guide/pull/238)
     * discussions: [#237](https://github.com/belgif/rest-guide/discussions/237) Resource with multiple unique ids
   * validation library (smalsutils-validation)
