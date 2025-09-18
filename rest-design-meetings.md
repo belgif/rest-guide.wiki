@@ -8,8 +8,9 @@ Older meeting reports:
 ## Meeting 2025-09-19
 * WG status:
   * evolution of open issues:
-    * x open issues: y new, z closed  
-  * styleguide, common openapi schemas and tooling updates:
+    * 49 open issues: 6 new, 1 closed  
+  * REST guide, common openapi schemas and tooling updates:
+    * update of REST guide published on 2025-06-16 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
   * Pull requests:
     * [PR #228](https://github.com/belgif/rest-guide/pull/228) List of organizations that endorse Belgif REST guidelines
@@ -18,7 +19,10 @@ Older meeting reports:
     * [PR #245](https://github.com/belgif/rest-guide/pull/245) URLs providing documentation of input validation issue types
     * [PR #246](https://github.com/belgif/rest-guide/pull/246/files?short_path=04fa448#diff-04fa44845484fe1e6a953badd61c948ff6994a36263bae2689f38ef2a46f168a) for [#236](https://github.com/belgif/rest-guide/issues/236) Improve guidelines for use of language
     * [PR #253](https://github.com/belgif/rest-guide/pull/253) for [#252](https://github.com/belgif/rest-guide/issues/252) W3C Trace Context and baggage
-* New issues: (to be completed)
+* Closed issues:
+  * [#224](https://github.com/belgif/rest-guide/issues/224) Always prefix identifiers in path for consistency
+  * [#242](https://github.com/belgif/rest-guide/issues/242) REST resource with partial response (new issue)
+* New issues:
   * [#240](https://github.com/belgif/rest-guide/issues/240) Avoiding personal information in URLs
   * [#247](https://github.com/belgif/rest-guide/issues/247) Using PATCH without JSON merge patch
   * [#248](https://github.com/belgif/rest-guide/issues/248) Reconsider the use of 30x redirection
