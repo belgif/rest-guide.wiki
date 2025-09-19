@@ -8,7 +8,7 @@ Older meeting reports:
 ## Meeting 2025-09-19
 * WG status:
   * evolution of open issues:
-    * 49 open issues: 6 new, 1 closed  
+    * 50 open issues: 7 new, 1 closed  
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide published on 2025-06-16 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
