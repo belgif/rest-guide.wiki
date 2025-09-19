@@ -5,6 +5,33 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2025-11-22
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new, z closed  
+  * REST guide, common openapi schemas and tooling updates:
+    * update of REST guide (todo: upcoming) - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
+  * Pull requests:
+    * [PR #253](https://github.com/belgif/rest-guide/pull/253) for [#252](https://github.com/belgif/rest-guide/issues/252) W3C Trace Context and baggage
+    * -- to complete --
+* Closed issues:
+  * -- to complete --
+* New issues:
+  * -- to complete --
+* Issues ready to discuss:
+  * status update of:
+    * cloudevents:
+      * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+      * [PR #16](https://github.com/belgif/openapi-cloudevents/pull/16) Add schemas with belgif extension attributes
+      * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
+    * [#19](https://github.com/belgif/rest-guide/issues/19) example API
+  * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
+  * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
+* Plan next meeting: 2026-01-xx 14h 
+
 ## Meeting 2025-09-19
 * WG status:
   * evolution of open issues:
@@ -31,7 +58,7 @@ Older meeting reports:
   * [#254](https://github.com/belgif/rest-guide/issues/254) OpenAPI-valid REST API requests and responses
   * [rest-guide-validator #118](https://github.com/belgif/rest-guide-validator/issues/118) Global x-ignore-rules
   * [rest-guide-validator #114](https://github.com/belgif/rest-guide-validator/issues/114) HTTP Header naming and tracing headers
-* Issues ready to discuss:
+* Issues discussed:
   * status update of:
     * cloudevents:
       * 1 meeting: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
@@ -40,10 +67,7 @@ Older meeting reports:
       * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
     * [#19](https://github.com/belgif/rest-guide/issues/19) example API
     * validation library (smalsutils-validation)
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
-  * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
-* Plan next meeting: 2025-11-21 14h ?
+* Plan next meeting: 2025-11-21 14h
 
 ## Meeting 2025-06-13
 * WG status:
