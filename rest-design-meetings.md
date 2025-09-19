@@ -28,6 +28,7 @@ Older meeting reports:
   * [#248](https://github.com/belgif/rest-guide/issues/248) Reconsider the use of 30x redirection
   * [#249](https://github.com/belgif/rest-guide/issues/249) Revamp Long-running Tasks guidelines and examples
   * [#252](https://github.com/belgif/rest-guide/issues/252) W3C Trace Context and baggage
+  * [#254](https://github.com/belgif/rest-guide/issues/254) OpenAPI-valid REST API requests and responses
   * [rest-guide-validator #118](https://github.com/belgif/rest-guide-validator/issues/118) Global x-ignore-rules
   * [rest-guide-validator #114](https://github.com/belgif/rest-guide-validator/issues/114) HTTP Header naming and tracing headers
 * Issues ready to discuss:
