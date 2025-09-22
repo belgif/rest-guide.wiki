@@ -5,7 +5,7 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2025-11-22
+## Meeting 2025-11-21
 * WG status:
   * evolution of open issues:
     * x open issues: y new, z closed  
