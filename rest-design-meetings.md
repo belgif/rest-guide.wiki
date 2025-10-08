@@ -28,6 +28,7 @@ Older meeting reports:
     * [#19](https://github.com/belgif/rest-guide/issues/19) example API
   * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
+  * [#89](https://github.com/belgif/rest-guide/issues/89) OpenAPI 3.2
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
 * Plan next meeting: 2026-01-xx 14h 
