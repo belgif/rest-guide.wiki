@@ -8,22 +8,22 @@ Older meeting reports:
 ## Meeting 2025-11-21
 * WG status:
   * evolution of open issues:
-    * x open issues: y new, z closed  
+    * 48 open issues: 2 new, 4 closed. 
+      * Closed issues: #181 (discriminator, oneOf, allOf, inheritance), #173 (phase out OpenAPI 2.0), #236 (i18n improvements), #125 (doc for issue types)
   * REST guide, common openapi schemas and tooling updates:
-    * update of REST guide (todo: upcoming) - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * update of REST guide published 2025-09-24 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
   * Pull requests:
+    * [PR #238](https://github.com/belgif/rest-guide/pull/238) CloudEvents guidelines
     * [PR #253](https://github.com/belgif/rest-guide/pull/253) for [#252](https://github.com/belgif/rest-guide/issues/252) W3C Trace Context and baggage
-    * -- to complete --
-* Closed issues:
-  * -- to complete --
 * New issues:
-  * -- to complete --
+  * [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
+  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
 * Issues ready to discuss:
   * status update of:
     * cloudevents:
       * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
-      * [PR #16](https://github.com/belgif/openapi-cloudevents/pull/16) Add schemas with belgif extension attributes
+      * merged [PR #16](https://github.com/belgif/openapi-cloudevents/pull/16) Add schemas with belgif extension attributes
       * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
     * [#19](https://github.com/belgif/rest-guide/issues/19) example API
   * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
@@ -31,7 +31,7 @@ Older meeting reports:
   * [#89](https://github.com/belgif/rest-guide/issues/89) OpenAPI 3.2
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
-* Plan next meeting: 2026-01-xx 14h 
+* Plan next meeting: 2026-01-31 14h  ?
 
 ## Meeting 2025-09-19
 * WG status:
