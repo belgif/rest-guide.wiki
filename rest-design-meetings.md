@@ -27,6 +27,8 @@ Older meeting reports:
       * merged [PR #16](https://github.com/belgif/openapi-cloudevents/pull/16) Add schemas with belgif extension attributes
       * REST guide [PR #238](https://github.com/belgif/rest-guide/pull/238)
     * [#19](https://github.com/belgif/rest-guide/issues/19) example API
+    * rest-problem-java: WIP spring boot 4 and Jackson 3 support
+    * rest-guide-validator: WIP for allOf and oneOf rules; fixes for specific errors when resolving external files
   * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
   * [#89](https://github.com/belgif/rest-guide/issues/89) OpenAPI 3.2
