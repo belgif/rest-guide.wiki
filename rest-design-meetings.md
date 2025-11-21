@@ -34,14 +34,14 @@ Older meeting reports:
     * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
   * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
   * [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
-  * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
   * [#89](https://github.com/belgif/rest-guide/issues/89) OpenAPI 3.2
-  * [#11](https://github.com/belgif/openapi-common/issues/11) OffsetPaginatedCollection example schema 
-  * [#9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
   * Postponed - next on backlog: 
     * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
-* Plan next meeting: 2026-01-31 14h  ?
+    * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
+    * [#11](https://github.com/belgif/openapi-common/issues/11) OffsetPaginatedCollection example schema 
+    * [#9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+    * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: 2026-01-30 14h
 
 ## Meeting 2025-09-19
 * WG status:
