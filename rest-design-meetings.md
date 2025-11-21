@@ -10,6 +10,7 @@ Older meeting reports:
   * evolution of open issues:
     * 48 open issues: 2 new, 4 closed. 
       * Closed issues: #181 (discriminator, oneOf, allOf, inheritance), #173 (phase out OpenAPI 2.0), #236 (i18n improvements), #125 (doc for issue types)
+      * also closed [openapi-common #27](https://github.com/belgif/openapi-common/issues/27) Cannot make href property required
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide published 2025-09-24 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
@@ -29,8 +30,11 @@ Older meeting reports:
   * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
   * [#89](https://github.com/belgif/rest-guide/issues/89) OpenAPI 3.2
+  * [#11](https://github.com/belgif/openapi-common/issues/11) OffsetPaginatedCollection example schema 
+  * [#9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
+  * Postponed - next on backlog: 
+    * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
 * Plan next meeting: 2026-01-31 14h  ?
 
 ## Meeting 2025-09-19
