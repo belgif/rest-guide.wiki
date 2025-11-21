@@ -31,6 +31,7 @@ Older meeting reports:
       * WIP spring boot 4 and Jackson 3 support
       * support for links (href) to issue type documentation (not yet released)
     * rest-guide-validator: WIP for allOf and oneOf rules; fixes for specific errors when resolving external files
+    * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
   * [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
   * [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
   * [#233](https://github.com/belgif/rest-guide/issues/233) WG organization (mail jpraet of 13/3)
