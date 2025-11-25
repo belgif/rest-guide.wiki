@@ -5,6 +5,36 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2026-01-30
+
+* WG status:
+  * evolution of open issues:
+    * xx open issues: y new, z closed. 
+      * Closed issues: (to be completed)
+  * REST guide, common openapi schemas and tooling updates:
+    * update of REST guide published 2025-11-xx - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
+  * Pull requests:
+    * upcoming PR for [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
+    * upcoming PR for [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
+    * (to be completed)
+* New issues: (to be completed)
+* Issues ready to discuss:
+  * status update of: (to be updated)
+    * cloudevents: 
+      * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+    * rest-problem-java: 
+      * WIP spring boot 4 and Jackson 3 support
+      * support for links (href) to issue type documentation (not yet released)
+    * rest-guide-validator: WIP for allOf and oneOf rules; fixes for specific errors when resolving external files
+    * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
+  * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
+  * [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) OffsetPaginatedCollection example schema 
+  * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting: 2026-03-xx 14h ??
+
 ## Meeting 2025-11-21
 * WG status:
   * evolution of open issues:
@@ -20,7 +50,7 @@ Older meeting reports:
 * New issues:
   * [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
-* Issues ready to discuss:
+* Issues discussed:
   * status update of:
     * cloudevents:
       * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
