@@ -12,10 +12,10 @@ Older meeting reports:
     * xx open issues: y new, z closed. 
       * Closed issues: (to be completed)
   * REST guide, common openapi schemas and tooling updates:
-    * update of REST guide published 2025-11-xx - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * update of REST guide published 2025-11-26 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
   * Pull requests:
-    * upcoming PR for [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
+    * [PR #260](https://github.com/belgif/rest-guide/pull/260) for [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
     * upcoming PR for [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
     * (to be completed)
 * New issues: (to be completed)
