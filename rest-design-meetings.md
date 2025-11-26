@@ -16,8 +16,7 @@ Older meeting reports:
     * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
   * Pull requests:
     * [PR #260](https://github.com/belgif/rest-guide/pull/260) for [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
-    * upcoming PR for [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI
-    * (to be completed)
+    * [PR #261](https://github.com/belgif/rest-guide/pull/261) for [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI and for [#176](https://github.com/belgif/rest-guide/issues/176) Allow some use of `title` in schemas
 * New issues: (to be completed)
 * Issues ready to discuss:
   * status update of: (to be updated)
