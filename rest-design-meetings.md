@@ -5,7 +5,7 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2026-01-30
+## Meeting 2026-02-13
 
 * WG status:
   * evolution of open issues:
@@ -32,7 +32,7 @@ Older meeting reports:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2026-03-xx 14h ??
+* Plan next meeting: 2026-04-xx 14h ??
 
 ## Meeting 2025-11-21
 * WG status:
@@ -70,7 +70,7 @@ Older meeting reports:
     * [#11](https://github.com/belgif/openapi-common/issues/11) OffsetPaginatedCollection example schema 
     * [#9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
     * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2026-01-30 14h
+* Plan next meeting: 2026-01-30 14h (_update_: rescheduled to later date)
 
 ## Meeting 2025-09-19
 * WG status:
