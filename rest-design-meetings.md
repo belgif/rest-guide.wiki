@@ -18,6 +18,10 @@ Older meeting reports:
     * [PR #260](https://github.com/belgif/rest-guide/pull/260) for [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
     * [PR #261](https://github.com/belgif/rest-guide/pull/261) for [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI and for [#176](https://github.com/belgif/rest-guide/issues/176) Allow some use of `title` in schemas
 * New issues: (to be completed)
+  * [#263 Search controller](https://github.com/belgif/rest-guide/issues/263)
+  * [#266 Problem response when payload is invalid for content-type](https://github.com/belgif/rest-guide/issues/266)
+  * [#267 Relax rule on using UUIDs as BelGov-Trace-Id](https://github.com/belgif/rest-guide/issues/267)
+  * [#269 Problem response without body + schema validation](https://github.com/belgif/rest-guide/issues/269)
 * Issues ready to discuss:
   * status update of: (to be updated)
     * cloudevents: 
