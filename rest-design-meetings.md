@@ -10,32 +10,34 @@ Older meeting reports:
 * WG status:
   * evolution of open issues:
     * 51 open issues: 4 new, 1 closed
-      * Closed issues: #252 w3c-tracing
+      * Closed issues: [#252](https://github.com/belgif/rest-guide/issues/252) w3c-tracing
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide published 2025-11-26 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
-    * [openapi-healthcare #11](https://github.com/belgif/openapi-healthcare/pull/11) NihdiCompetenceCode
+    * [openapi-healthcare 1.1.0](https://github.com/belgif/openapi-healthcare/releases) adding NihdiCompetenceCode
   * Pull requests:
     * [PR #260](https://github.com/belgif/rest-guide/pull/260) for [#255](https://github.com/belgif/rest-guide/issues/255) Test allOf and oneOf guidelines with validator tooling
     * [PR #261](https://github.com/belgif/rest-guide/pull/261) for [#152](https://github.com/belgif/rest-guide/issues/152#issuecomment-3307421380) description and summary in OpenAPI and for [#176](https://github.com/belgif/rest-guide/issues/176) Allow some use of `title` in schemas
+    * [openapi-organization PR #11](https://github.com/belgif/openapi-organization/pull/11) refactoring of NACE codes, support NACEBEL 2025 and NACE EU Rev 2.1
 * New issues:
   * [#263 Search controller](https://github.com/belgif/rest-guide/issues/263)
   * [#266 Problem response when payload is invalid for content-type](https://github.com/belgif/rest-guide/issues/266)
   * [#267 Relax rule on using UUIDs as BelGov-Trace-Id](https://github.com/belgif/rest-guide/issues/267)
   * [#269 Problem response without body + schema validation](https://github.com/belgif/rest-guide/issues/269)
 * Issues ready to discuss:
-  * status update of: (to be updated)
+  * status update of:
     * cloudevents: 
       * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+      * discussion on schema for batch/bulk and `service` context attribute
     * rest-problem-java: [multiple releases](https://belgif.github.io/rest-problem-java/latest/#_release_notes) (0.18 ... 0.20.1 ) 
       * spring boot 4 and Jackson 3 support (spring boot 2 dropped)
       * support for links (href) to issue type documentation
       * various fixes and framework integration improvements
     * rest-guide-validator: 3.2.0 and 3.2.1 released
       * allOf rule validation
-      * PR for oneOf rule
       * validate `default` value against schema
       * validate composite schemas aren't conflicting
       * various fixes
+      * WIP oneOf rule validation awaiting [PR #260](https://github.com/belgif/rest-guide/pull/260) rest-guide update
     * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
   * [#199](https://github.com/belgif/rest-guide/issues/199) Querying child resources
   * [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) OffsetPaginatedCollection example schema 
