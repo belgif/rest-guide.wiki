@@ -3,6 +3,7 @@
 * [Organization](Organization-of-rest-design-workgroup)
 * [OpenAPI data types](OpenAPI-data-types)
 * [Meeting Reports](rest-design-meetings)
+* [Decision Records](decision-records)
 
 ## Reference material
 
