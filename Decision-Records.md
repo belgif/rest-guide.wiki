@@ -7,6 +7,7 @@ For some more difficult issues, following pages contain an analysis and decision
 * [[OpenAPI data types]] - how to structure OpenAPI schemas
 * [[resource identifiers]]
 * [[integer vs. string for numerical codes and identifiers]]
-* [[resource linking]]
+* [[Linking-to-other-resources]]
+* [[Including data from related resources]]
 
 Note that some of these decisions may have been updated by newer changes (in GitHub issues).
