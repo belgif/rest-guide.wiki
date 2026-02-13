@@ -5,6 +5,32 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
+## Meeting 2026-04-22
+
+Draft agenda
+
+* WG status:
+  * evolution of open issues: (to be completed)
+    * x open issues: y new, z closed
+  * REST guide, common openapi schemas and tooling updates:
+    * update of REST guide <upcoming> - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * (upcoming openapi-organization 2.0.0 release)
+    * (rest-problem-java)
+    * (rest-guide-validator)
+  * Pull requests:
+    * (upcoming PRs for [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) and [#199](https://github.com/belgif/rest-guide/issues/199))
+    * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
+  * cloudevents: 
+    * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+    * (update on ongoing discussions)
+* New issues:
+  * (to be completed)
+* Issues ready to discuss:
+  * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting => 2026-06-?? 
+
 ## Meeting 2026-02-13
 
 * WG status:
