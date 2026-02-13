@@ -38,7 +38,7 @@ Do they extract it from the "next" value using regexp? For offset-based paginati
 
 TO DISCUSS
 
-Href (in both collections as other resourcereferences): "MAY" instead of "SHOULD"?
-Keep links for pagination, but in case of cursor-based, also include cursor value separately?
-Links are required when using the "embed" pattern.
+* Href (in both collections as other resource references like refData): "MAY" instead of "SHOULD"?
+* Keep links for pagination, but in case of cursor-based, also include cursor value separately?
+* Links are required when using the "embed" pattern.
 
