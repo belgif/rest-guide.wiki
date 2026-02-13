@@ -44,7 +44,7 @@ Older meeting reports:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting: 2026-04-22 14h ??
+* Plan next meeting => 2026-04-22 13h
 
 ## Meeting 2025-11-21
 * WG status:
