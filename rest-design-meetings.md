@@ -13,8 +13,8 @@ Draft agenda
   * evolution of open issues: (to be completed)
     * x open issues: y new, z closed
   * REST guide, common openapi schemas and tooling updates:
-    * update of REST guide <upcoming> - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
-    * (upcoming openapi-organization 2.0.0 release)
+    * update of REST guide v2026.02 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * [openapi-organization 2.0.0](https://github.com/belgif/openapi-organization/releases/tag/v2.0.0) with changes on NACE codes
     * (rest-problem-java)
     * (rest-guide-validator)
   * Pull requests:
