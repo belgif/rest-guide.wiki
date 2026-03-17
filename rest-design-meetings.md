@@ -19,6 +19,7 @@ Draft agenda
     * (rest-guide-validator)
   * Pull requests:
     * (upcoming PRs for [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) and [#199](https://github.com/belgif/rest-guide/issues/199))
+    * [PR #271](https://github.com/belgif/rest-guide/pull/271) discriminator guidelines
     * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
   * cloudevents: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
