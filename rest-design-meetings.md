@@ -15,17 +15,21 @@ Draft agenda
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide v2026.02 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-organization 2.0.0](https://github.com/belgif/openapi-organization/releases/tag/v2.0.0) with changes on NACE codes
-    * (rest-problem-java)
-    * (rest-guide-validator)
+    * [rest-problem-java 0.21.0](https://github.com/belgif/rest-problem-java/releases)
+    * [rest-guide-validator 3.3.0](https://github.com/belgif/rest-guide-validator/releases)
   * Pull requests:
-    * (upcoming PRs for [openapi-common #11](https://github.com/belgif/openapi-common/issues/11) and [#199](https://github.com/belgif/rest-guide/issues/199))
+    * (upcoming PRs for [openapi-common #11 OffsetPaginatedCollection example schema](https://github.com/belgif/openapi-common/issues/11) and [#199 Querying across child resources of different parents](https://github.com/belgif/rest-guide/issues/199)
     * [PR openapi-common #17](https://github.com/belgif/openapi-common/pull/37/changes) PhoneNumber
     * [PR #271](https://github.com/belgif/rest-guide/pull/271) discriminator guidelines
     * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
   * cloudevents: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
     * (update on ongoing discussions)
+  * FedVoc WG status
 * New issues:
+  * [#274](https://github.com/belgif/rest-guide/issues/274) Amend rule on schema `title` to allow exception
+  * [#276](https://github.com/belgif/rest-guide/issues/276) ordering guarantee of query parameters
+  * [#277](https://github.com/belgif/rest-guide/issues/277) Search period in query parameters
   * (to be completed)
 * Issues ready to discuss:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
