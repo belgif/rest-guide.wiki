@@ -18,7 +18,7 @@ Draft agenda
     * [rest-problem-java 0.21.0](https://github.com/belgif/rest-problem-java/releases)
     * [rest-guide-validator 3.3.0](https://github.com/belgif/rest-guide-validator/releases)
   * Pull requests:
-    * (upcoming PRs for [openapi-common #11 OffsetPaginatedCollection example schema](https://github.com/belgif/openapi-common/issues/11)
+    * [PR openapi-common #38](https://github.com/belgif/openapi-common/pull/38) for [openapi-common #11 OffsetPaginatedCollection example schema](https://github.com/belgif/openapi-common/issues/11)
     * [PR #278](https://github.com/belgif/rest-guide/pull/278) for [#199 Querying across child resources of different parents](https://github.com/belgif/rest-guide/issues/199)
     * [PR openapi-common #17](https://github.com/belgif/openapi-common/pull/37/changes) PhoneNumber
     * [PR #271](https://github.com/belgif/rest-guide/pull/271) discriminator guidelines
