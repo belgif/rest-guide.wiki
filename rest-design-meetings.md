@@ -10,11 +10,12 @@ Older meeting reports:
 Draft agenda
 
 * WG status:
-  * evolution of open issues: (to be completed)
-    * x open issues: y new, z closed
+  * evolution of open issues:
+    * 49 open issues: 3 new, 2 closed
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide v2026.02 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [openapi-organization 2.0.0](https://github.com/belgif/openapi-organization/releases/tag/v2.0.0) with changes on NACE codes
+    * [openapi-cloudevents 1.0.0](https://github.com/belgif/openapi-cloudevents/releases)
     * [rest-problem-java 0.21.0](https://github.com/belgif/rest-problem-java/releases)
     * [rest-guide-validator 3.3.0](https://github.com/belgif/rest-guide-validator/releases)
   * Pull requests:
@@ -25,19 +26,19 @@ Draft agenda
     * WIP [PR #228](https://github.com/belgif/rest-guide/pull/228) Add list of organizations endorsing the REST guide
   * cloudevents: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
-    * (update on ongoing discussions)
+    * `service` attribute is kept as recommended (= belgif extension upon cloudevents); required in schema 
+    * unpublished REST guide changes: [PR #273 - immutability of an async msg](https://github.com/belgif/rest-guide/pull/273/changes), [PR #256 - idempotency and (no) ordering guarantee](https://github.com/belgif/rest-guide/pull/256/changes)
   * FedVoc WG status
 * New issues:
   * [#274](https://github.com/belgif/rest-guide/issues/274) Amend rule on schema `title` to allow exception
   * [#276](https://github.com/belgif/rest-guide/issues/276) ordering guarantee of query parameters
   * [#277](https://github.com/belgif/rest-guide/issues/277) Search period in query parameters
-  * (to be completed)
 * Issues ready to discuss:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+  * [#240](https://github.com/belgif/rest-guide/issues/240) Avoiding sensitive data in URLs
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-  * [#240](https://github.com/belgif/rest-guide/issues/240) Avoiding sensitive data in URLs
-* Plan next meeting => 2026-06-?? 
+* Plan next meeting => 2026-06-10?? 
 
 ## Meeting 2026-02-13
 
