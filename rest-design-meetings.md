@@ -5,9 +5,35 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2026-04-22
+## Meeting 2026-06-10
 
 Draft agenda
+
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new, z closed
+  * REST guide, common openapi schemas and tooling updates:
+    * update of REST guide v2026.04 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * [rest-problem-java 0.22.0](https://github.com/belgif/rest-problem-java/releases)
+    * [rest-guide-validator 3.3.1](https://github.com/belgif/rest-guide-validator/releases)
+    * (to complete)
+  * Pull requests:
+    * [PR #282](https://github.com/belgif/rest-guide/pull/282) avoid sensitive data in URLs and HTTP headers
+    * [PR #281](https://github.com/belgif/rest-guide/pull/281) Reference the schema examples for Pagination 
+  * cloudevents: 
+    * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+    * (to complete)
+* New issues:
+  * (to complete)
+* Issues ready to discuss:
+  * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+  * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
+  * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
+  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting => 2026-09-xx ?
+
+## Meeting 2026-04-22
 
 * WG status:
   * evolution of open issues:
@@ -33,12 +59,10 @@ Draft agenda
   * [#274](https://github.com/belgif/rest-guide/issues/274) Amend rule on schema `title` to allow exception
   * [#276](https://github.com/belgif/rest-guide/issues/276) ordering guarantee of query parameters
   * [#277](https://github.com/belgif/rest-guide/issues/277) Search period in query parameters
-* Issues ready to discuss:
+* Issues discussed:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#240](https://github.com/belgif/rest-guide/issues/240) Avoiding sensitive data in URLs
-  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting => 2026-06-10?? 
+* Plan next meeting => 2026-06-10 14h
 
 ## Meeting 2026-02-13
 
