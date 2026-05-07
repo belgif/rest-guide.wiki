@@ -20,6 +20,7 @@ Draft agenda
   * Pull requests:
     * [PR #282](https://github.com/belgif/rest-guide/pull/282) avoid sensitive data in URLs and HTTP headers
     * [PR #281](https://github.com/belgif/rest-guide/pull/281) Reference the schema examples for Pagination 
+    * [PR #283](https://github.com/belgif/rest-guide/pull/283) Align MUST,SHOULD, etcetera with RFC and validator
   * cloudevents: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
     * (to complete)
