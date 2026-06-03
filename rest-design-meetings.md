@@ -25,7 +25,7 @@ Draft agenda
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
     * (to complete)
 * New issues:
-  * (to complete)
+  * [#290](https://github.com/belgif/rest-guide/issues/290) JsonPointer in Problem responses
 * Issues ready to discuss:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#290](https://github.com/belgif/rest-guide/issues/290) JsonPointer in Problem responses
