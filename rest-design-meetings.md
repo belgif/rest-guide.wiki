@@ -28,6 +28,7 @@ Draft agenda
   * (to complete)
 * Issues ready to discuss:
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+  * [#290](https://github.com/belgif/rest-guide/issues/290) JsonPointer in Problem responses
   * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
