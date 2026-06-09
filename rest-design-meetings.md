@@ -11,12 +11,12 @@ Draft agenda
 
 * WG status:
   * evolution of open issues:
-    * x open issues: y new, z closed
+    * 47 open issues: 1 new, 3 closed
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide v2026.04 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [rest-problem-java 0.22.0](https://github.com/belgif/rest-problem-java/releases)
-    * [rest-guide-validator 3.3.1](https://github.com/belgif/rest-guide-validator/releases)
-    * (to complete)
+    * [rest-guide-validator 3.3 and 3.4 releases](https://github.com/belgif/rest-guide-validator/releases)
+    * [openapi-cloudevents 1.1.0](https://github.com/belgif/openapi-cloudevents/releases)
   * Pull requests:
     * [PR #282](https://github.com/belgif/rest-guide/pull/282) avoid sensitive data in URLs and HTTP headers
     * [PR #281](https://github.com/belgif/rest-guide/pull/281) Reference the schema examples for Pagination 
@@ -27,6 +27,7 @@ Draft agenda
 * New issues:
   * [#290](https://github.com/belgif/rest-guide/issues/290) JsonPointer in Problem responses
 * Issues ready to discuss:
+  * [draft PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#290](https://github.com/belgif/rest-guide/issues/290) JsonPointer in Problem responses
   * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
