@@ -17,6 +17,7 @@ Draft agenda
     * [rest-problem-java 0.22.0](https://github.com/belgif/rest-problem-java/releases)
     * [rest-guide-validator 3.3 and 3.4 releases](https://github.com/belgif/rest-guide-validator/releases)
     * [openapi-cloudevents 1.1.0](https://github.com/belgif/openapi-cloudevents/releases)
+    * [openapi-common 1.6.0](https://github.com/belgif/openapi-common/releases)
   * Pull requests:
     * [PR #282](https://github.com/belgif/rest-guide/pull/282) avoid sensitive data in URLs and HTTP headers
     * [PR #281](https://github.com/belgif/rest-guide/pull/281) Reference the schema examples for Pagination 
