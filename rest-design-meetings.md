@@ -15,7 +15,7 @@ Draft agenda
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide v2026.04 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
     * [rest-problem-java 0.22.0](https://github.com/belgif/rest-problem-java/releases)
-    * [rest-guide-validator 3.3 and 3.4 releases](https://github.com/belgif/rest-guide-validator/releases)
+    * [rest-guide-validator 3.4 release](https://github.com/belgif/rest-guide-validator/releases)
     * [openapi-cloudevents 1.1.0](https://github.com/belgif/openapi-cloudevents/releases)
     * [openapi-common 1.6.0](https://github.com/belgif/openapi-common/releases)
   * Pull requests:
@@ -24,7 +24,11 @@ Draft agenda
     * [PR #283](https://github.com/belgif/rest-guide/pull/283) Align MUST,SHOULD, etcetera with RFC and validator
   * cloudevents: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
-    * (to complete)
+    * [PR #287](https://github.com/belgif/rest-guide/pull/287) Async Problem replies
+    * [PR #286](https://github.com/belgif/rest-guide/pull/286) Size of an async message 
+    * [PR #285](https://github.com/belgif/rest-guide/pull/285) `specversion` attribute and handling unknown attributes
+    * [PR #284](https://github.com/belgif/rest-guide/pull/284) New naming convention for `type`
+
 * New issues:
   * [#290](https://github.com/belgif/rest-guide/issues/290) JsonPointer in Problem responses
 * Issues ready to discuss:
