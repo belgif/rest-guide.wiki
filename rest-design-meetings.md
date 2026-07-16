@@ -13,7 +13,7 @@ Draft agenda
   * evolution of open issues:
     * xopen issues: y new, z closed
   * REST guide, common openapi schemas and tooling updates:
-    * update of REST guide (TODO: upcoming) - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog)
+    * update of REST guide (TODO: upcoming) - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog) 
     * (to complete: tooling/belgif-openapi updates)
   * Pull requests:
     * [PR #293](https://github.com/belgif/rest-guide/pull/293) and [openapi-problem #35](https://github.com/belgif/openapi-problem/pull/35) JSON Pointer in Problems
@@ -26,6 +26,7 @@ Draft agenda
    * (to complete)
 * Issues ready to discuss:
   * [draft PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
+    * [site.zip](https://github.com/user-attachments/files/30085194/site.zip)
   * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
