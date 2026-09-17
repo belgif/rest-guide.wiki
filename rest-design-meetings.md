@@ -11,7 +11,7 @@ Draft agenda
 
 * WG status:
   * evolution of open issues:
-    * xopen issues: y new, z closed
+    * x open issues: y new, z closed
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide (TODO: upcoming) - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog) 
     * (to complete: tooling/belgif-openapi updates)
@@ -26,8 +26,9 @@ Draft agenda
    * [#292](https://github.com/belgif/rest-guide/issues/292) Improve REST guide chapter organization
    * (to complete)
 * Issues ready to discuss:
-  * [draft PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
+  * [PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
     * [rest-styleguide-0.1.0-SNAPSHOT.zip](https://github.com/user-attachments/files/32327712/rest-styleguide-0.1.0-SNAPSHOT.zip)
+  * [#240 sensitive data in URLs](https://github.com/belgif/rest-guide/issues/240)
   * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
