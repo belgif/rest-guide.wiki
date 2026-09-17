@@ -17,7 +17,8 @@ Draft agenda
     * (to complete: tooling/belgif-openapi updates)
   * Pull requests:
     * [PR #293](https://github.com/belgif/rest-guide/pull/293) and [openapi-problem #35](https://github.com/belgif/openapi-problem/pull/35) JSON Pointer in Problems
-     * (to complete)
+    * [PR #302 Generalize API versioning rules to cover AsyncAPI- #302](https://github.com/belgif/rest-guide/pull/302)
+    * (to complete)
   * cloudevents: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
     * (to complete)
