@@ -26,7 +26,7 @@ Draft agenda
    * (to complete)
 * Issues ready to discuss:
   * [draft PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
-    * [site.zip](https://github.com/user-attachments/files/30085194/site.zip)
+    * [rest-styleguide-0.1.0-SNAPSHOT.zip](https://github.com/user-attachments/files/32327712/rest-styleguide-0.1.0-SNAPSHOT.zip)
   * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
