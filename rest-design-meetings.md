@@ -19,6 +19,7 @@ Draft agenda
   * Pull requests:
     * [PR #293](https://github.com/belgif/rest-guide/pull/293) and [openapi-problem #35](https://github.com/belgif/openapi-problem/pull/35) JSON Pointer in Problems
     * [PR #302 Generalize API versioning rules to cover AsyncAPI](https://github.com/belgif/rest-guide/pull/302)
+    * [PR #305 no restrictions on additionalProperties](https://github.com/belgif/rest-guide/pull/305)
   * cloudevents WG: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
      * unreleased changes from the cloudevents working group: 
