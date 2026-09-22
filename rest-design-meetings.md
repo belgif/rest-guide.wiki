@@ -11,25 +11,29 @@ Draft agenda
 
 * WG status:
   * evolution of open issues:
-    * x open issues: y new, z closed
+    * 50 open issues: 3 new, 0 closed
   * REST guide, common openapi schemas and tooling updates:
-    * update of REST guide (TODO: upcoming) - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog) 
-    * (to complete: tooling/belgif-openapi updates)
+    * update of REST guide 2026-06-12 - [changelog](https://www.belgif.be/specification/rest/api-guide/#changelog) 
+    * [belgif-rest-guide-validator 3.5.0 and 3.5.1](https://github.com/belgif/rest-guide-validator/releases)
+    * [belgif-rest-problem-java 0.23.0](https://github.com/belgif/rest-problem-java/releases)
   * Pull requests:
     * [PR #293](https://github.com/belgif/rest-guide/pull/293) and [openapi-problem #35](https://github.com/belgif/openapi-problem/pull/35) JSON Pointer in Problems
-    * [PR #302 Generalize API versioning rules to cover AsyncAPI- #302](https://github.com/belgif/rest-guide/pull/302)
-    * (to complete)
-  * cloudevents: 
+    * [PR #302 Generalize API versioning rules to cover AsyncAPI](https://github.com/belgif/rest-guide/pull/302)
+  * cloudevents WG: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
-    * (to complete)
+     * unreleased changes from the cloudevents working group: 
+        * new `type` naming convention, size of async msgs, async problem replies, CloudEvent `specversion`, handling unknown context attributes
+        * versioning guidelines (see PR)
+     * upcoming discussions on REST async protocol standardization (pull+webhook)
 * New issues:
    * [#292](https://github.com/belgif/rest-guide/issues/292) Improve REST guide chapter organization
-   * (to complete)
+   * [#298](https://github.com/belgif/rest-guide/issues/298) `$ref` should target definitions under `/components`
+   * [#300](https://github.com/belgif/rest-guide/issues/300) rework guide for sensitive data operations
 * Issues ready to discuss:
   * [PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
     * [rest-styleguide-0.1.0-SNAPSHOT.zip](https://github.com/user-attachments/files/32327712/rest-styleguide-0.1.0-SNAPSHOT.zip)
-  * [#240 sensitive data in URLs](https://github.com/belgif/rest-guide/issues/240)
-  * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search
+  * [#240 sensitive data in URLs](https://github.com/belgif/rest-guide/issues/240) and [#300](https://github.com/belgif/rest-guide/issues/300) rework guide for sensitive data operations
+  * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search incl. draft PR #304
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
