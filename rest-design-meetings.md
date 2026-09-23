@@ -33,9 +33,10 @@ Draft agenda
 * Issues ready to discuss:
   * [PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
     * [rest-styleguide-0.1.0-SNAPSHOT.zip](https://github.com/user-attachments/files/32327712/rest-styleguide-0.1.0-SNAPSHOT.zip)
-  * [#240 sensitive data in URLs](https://github.com/belgif/rest-guide/issues/240) and [#300](https://github.com/belgif/rest-guide/issues/300) rework guide for sensitive data operations
-  * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search incl. draft PR #304
+  * [#240 sensitive data in URLs](https://github.com/belgif/rest-guide/issues/240) and [#300](https://github.com/belgif/rest-guide/issues/300) rework guide for sensitive data operations incl PR [#306](https://github.com/belgif/rest-guide/pull/306)
+  * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search incl. draft PR [#304](https://github.com/belgif/rest-guide/pull/304)
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
+  * [#305](https://github.com/belgif/rest-guide/pull/305) Recommend against restrictions on additionalProperties
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
