@@ -5,9 +5,32 @@ Older meeting reports:
 * [Meetings 2019 and 2020](Meetings-2019-2020)
 * [Meetings 2017 and 2018](Meetings-2017-2018)
 
-## Meeting 2026-09-23
+## Meeting 2026-11-25
 
 Draft agenda
+
+* WG status:
+  * evolution of open issues:
+    * x open issues: y new, z closed (to be completed)
+  * REST guide, common openapi schemas and tooling updates:
+    * update of REST guide 2026-9-12 with new look - [changelog](https://www.belgif.be/specification/rest/api-guide/changelog.html) 
+    * (to complete)
+  * Pull requests:
+    * PR [#306](https://github.com/belgif/rest-guide/pull/306) rework guide for sensitive data operations
+    * upcoming PR with deprecations in openapi-person-identifier
+  * cloudevents WG: 
+    * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
+     * (to complete)
+* New issues:
+  * [#314](https://github.com/belgif/rest-guide/issues/314) bulk (batch) operations
+* Issues ready to discuss:
+  * (to complete)
+  * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
+  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
+  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
+* Plan next meeting => 2027-01-xx ?
+
+## Meeting 2026-09-23
 
 * WG status:
   * evolution of open issues:
@@ -30,17 +53,15 @@ Draft agenda
    * [#292](https://github.com/belgif/rest-guide/issues/292) Improve REST guide chapter organization
    * [#298](https://github.com/belgif/rest-guide/issues/298) `$ref` should target definitions under `/components`
    * [#300](https://github.com/belgif/rest-guide/issues/300) rework guide for sensitive data operations
-* Issues ready to discuss:
+* Issues discussed:
+  * [#298](https://github.com/belgif/rest-guide/issues/298) `$ref` should target definitions under `/components`
   * [PR #291](https://github.com/belgif/rest-guide/pull/291) Multi-page REST guide with menu structure
-    * [rest-styleguide-0.1.0-SNAPSHOT.zip](https://github.com/user-attachments/files/32327712/rest-styleguide-0.1.0-SNAPSHOT.zip)
+    * + [#292](https://github.com/belgif/rest-guide/issues/292) Improve REST guide chapter organization
   * [#240 sensitive data in URLs](https://github.com/belgif/rest-guide/issues/240) and [#300](https://github.com/belgif/rest-guide/issues/300) rework guide for sensitive data operations incl PR [#306](https://github.com/belgif/rest-guide/pull/306)
   * [#42](https://github.com/belgif/rest-guide/issues/42) Terminology: document vs. entity and filter vs. search incl. draft PR [#304](https://github.com/belgif/rest-guide/pull/304)
   * [#263](https://github.com/belgif/rest-guide/issues/263) Search controller resource for complex queries on a collection
   * [#305](https://github.com/belgif/rest-guide/pull/305) Recommend against restrictions on additionalProperties
-  * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
-  * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
-  * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting => 2026-11-xx ?
+* Plan next meeting => 2026-11-25
 
 ## Meeting 2026-06-10
 
