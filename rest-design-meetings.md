@@ -14,6 +14,7 @@ Draft agenda
     * x open issues: y new, z closed (to be completed)
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide 2026-9-12 with new look - [changelog](https://www.belgif.be/specification/rest/api-guide/changelog.html) 
+      * also includes updates of examples: absolute URIs that aren't clickable (except problem types), remove "self" link from most examples, persons -> organizations
     * (to complete)
   * Pull requests:
     * PR [#306](https://github.com/belgif/rest-guide/pull/306) rework guide for sensitive data operations
@@ -23,6 +24,8 @@ Draft agenda
      * (to complete)
 * New issues:
   * [#314](https://github.com/belgif/rest-guide/issues/314) bulk (batch) operations
+  * [#315](https://github.com/belgif/rest-guide/issues/315) Add index page
+  * [#316](https://github.com/belgif/rest-guide/issues/316) Hide API authoring guidelines for direct links to problem descriptions
 * Issues ready to discuss:
   * (to complete)
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
