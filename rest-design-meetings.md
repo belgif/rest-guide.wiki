@@ -18,7 +18,7 @@ Draft agenda
     * (to complete)
   * Pull requests:
     * PR [#306](https://github.com/belgif/rest-guide/pull/306) rework guide for sensitive data operations
-    * upcoming PR with deprecations in openapi-person-identifier
+    * [PR openapi-person-identifier #24](https://github.com/belgif/openapi-person-identifier/pull/24) deprecate SSIN url params
   * cloudevents WG: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
      * (to complete)
