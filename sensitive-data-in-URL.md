@@ -8,6 +8,9 @@ Related industry guidelines:
 Exposure risks: Referer Header, Browser History, Browser Cache, Shoulder Surfing, Web Logs (i.e. web server access logs) or otherwise recorded in other sources.
 
 Context:
+* sensitive data used as:
+  * search criteria e.g. person name or address; otherwise represented in URL query parameters
+  * identifier for an entity (e.g. person identifier); otherwise represented as URL path parameters
 * use case A: reusable REST APIs between external organizations
 * use case B: non-reusable BFF REST APIs used by end user's browsers
 * considerations: 
