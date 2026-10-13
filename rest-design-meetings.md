@@ -15,6 +15,7 @@ Draft agenda
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide 2026-9-12 with new look - [changelog](https://www.belgif.be/specification/rest/api-guide/changelog.html) 
       * also includes updates of examples: absolute URIs that aren't clickable (except problem types), remove "self" link from most examples, persons -> organizations
+    * [openapi-overlay-maven-plugin 1.0.0](https://github.com/belgif/openapi-overlay-maven-plugin/releases/tag/v1.0.0)
     * (to complete)
   * Pull requests:
     * PR [#306](https://github.com/belgif/rest-guide/pull/306) rework guide for sensitive data operations
