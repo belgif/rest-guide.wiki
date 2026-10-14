@@ -39,5 +39,5 @@ Alternatives:
   * development more costly because of the need to encode/decode pseudonym
     * especially when sensitive data isn't an identifier (e.g. part of name or address search parameters)
   * advantage: distinguish consultation calls from others (for auditing and abuse detection)
-  * depending on validity period of pseudonym, resource URI is unique (caching or linking possible)
+  * depending on validity period and usage scope of the pseudonym, the resource is represented by unique URI (caching or linking possible)
   * confusing when API uses both non-pseudonymized in URL and pseudonymized data in message body
