@@ -24,8 +24,8 @@ Exposure risks for these use casess:
 * Referer Header, Browser History, Shoulder Surfing => not applicable for REST JSON APIs. The REST API URLs are not the browser navigation URLs.
 * Browser Cache => applicable for BFF APIs
 * Web Logs (i.e. web server access logs) or otherwise recorded in other sources => applicable for server, often also Reverse Proxy clients or client application logs
-** client -> client RP -> APIGW/RP/WAF -> application  : if sensitive data in URLs => good access controls necessary on any logs by intermediaries
-** if server provides sensitive data in URLs, client has to implement additional measures to filter logs in its own logs
+  * e.g. client application -> client RP -> APIGW/RP/WAF -> application  : if sensitive data in URLs => good access controls and filtering necessary on any logs by intermediaries
+  * if server provides sensitive data in URLs, client is forced to implement additional measures to filter logs in its own logs
 
 Alternatives:
 * POST with request body
