@@ -60,5 +60,7 @@ a) GET with sensitive data in HTTP headers
          * headers should only be logged when whitelisted 
      * tradeoff with normal HTTP header usage: usually only used for (orthogonal) non-functional requirements. 
      * workaround for caching: add header 'Vary: <RequestHeaderName>' in each response
+
 b) GET with request body => often body is blocked and not well supported by frameworks
+
 c) QUERY method => good solution but too new, still unsupported
