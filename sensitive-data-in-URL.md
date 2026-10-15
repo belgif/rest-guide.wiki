@@ -47,8 +47,9 @@ C) GET with pseudonymized (or encrypted) identifier identifier in URL
   * can have a small performance impact for each (de)pseudonymization call, depending on its frequency
   * only calls for the (de)pseudonymization have the sensitive data. It is easier to secure them than when scattered across operations (e.g. verify their message bodies are logged)
 
-In use cases where possible: omit sensitive data altogether from exchange (data minimization)
-E.g. if only user's own data may be accessed in BFF e.g. `GET /accounts/me` with account identifier from access token
+D) Omit sensitive data altogether from exchange (data minimization) in use cases where this is possible
+
+E.g. if only user's own data may be accessed in BFF e.g. `GET /accounts/me` with user identifier retrieved from access token, instead of passing the user's identifier explicitly in the request.
 
 _discarded options_:
 
