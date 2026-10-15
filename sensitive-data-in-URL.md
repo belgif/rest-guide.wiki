@@ -34,6 +34,7 @@ A) POST with request body
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
 
 B) accept exposure risk and allow privacy-sensitive data in URL
+  * additional measures necessary to mitigate exposure risk on logs (both client(s) and server)
 
 C) GET with pseudonymized (or encrypted) identifier identifier in URL
   * pseudonym used in message bodies as well, except explicit (de)pseudonymization calls contain
