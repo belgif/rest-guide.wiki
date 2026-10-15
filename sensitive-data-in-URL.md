@@ -28,10 +28,13 @@ Exposure risks for these use casess:
   * if server provides sensitive data in URLs, client is forced to implement additional measures to filter logs in its own logs
 
 Alternatives:
+
 A) POST with request body
   * unexpected RESTful HTTP method usage - POST used when no side-effects and idempotent => impact on capabilities to audit (TBC)
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
+
 B) accept exposure risk and allow privacy-sensitive data in URL
+
 C) GET with pseudonymized (or encrypted) identifier identifier in URL
   * pseudonym used in message bodies as well, except explicit (de)pseudonymization calls contain
   * makes the API also reusable for clients that don't have access to the original identifier
