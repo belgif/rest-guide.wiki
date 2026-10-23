@@ -1,4 +1,8 @@
+# Alternatives for sensitive data in URLs
+
 related issue: [#240](https://github.com/belgif/rest-guide/issues/240)
+
+## Problem description
 
 Sensitive data should not be part of URL in REST APIs
 
@@ -9,7 +13,7 @@ Related industry guidelines:
 * https://cwe.mitre.org/data/definitions/598.html
 * ASVS 5.0 14.2.1 - https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x23-V14-Data-Protection.md#v142-general-data-protection 
 
-Context:
+Use context:
 * sensitive data used as:
   * search criteria e.g. person name or address; otherwise represented in URL query parameters
   * identifier for an entity (e.g. person identifier); otherwise represented as URL path parameters
@@ -27,31 +31,38 @@ Exposure risks for these use casess:
   * e.g. client application -> client RP -> APIGW/RP/WAF -> application  : if sensitive data in URLs => good access controls and filtering necessary on any logs by intermediaries
   * if server provides sensitive data in URLs, client is forced to implement additional measures to filter logs in its own logs
 
-Alternatives:
+## Alternatives
 
 A) POST with request body
   * unexpected RESTful HTTP method usage - POST used when no side-effects and idempotent => impact on capabilities to audit (TBC)
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
 
 B) accept exposure risk and allow privacy-sensitive data in URL
-  * additional measures necessary to mitigate exposure risk on logs (both client(s) and server)
+  * this choice requires sufficient motivation (against ASVS guidelines)
+  * additional measures necessary to mitigate exposure risk on logs (both client(s) and server) e.g. filtering of web logs, log and limit access to the web logs
+    * these measures may be costly and hard to keep manage during infrastructure evolution, especially when all infrastructure isn't centrally managed (e.g. external clients or shared infra)
 
 C) GET with pseudonymized (or encrypted) identifier identifier in URL
-  * pseudonym used in message bodies as well, except explicit (de)pseudonymization calls contain
+
+A pseudonym used in message bodies as well, except the (de)pseudonymization calls themselves.
+
   * makes the API also reusable for clients that don't have access to the original identifier
      * note: described use cases don't require to hide the sensitive data from clients
   * (to discuss) harder to apply when the sensitive data isn't an identifier (e.g. part of name or address search parameters)
   * normal GET HTTP method semantics, allowing to distinguish consultation calls from others (for auditing and abuse detection)
   * during the validity period and within usage scope of the pseudonym, the resource is represented by unique URI (caching or linking possible)
-  * development more costly because of the need to encode/decode pseudonym
-  * can have a small performance impact for each (de)pseudonymization call, depending on its frequency
-  * only calls for the (de)pseudonymization have the sensitive data. It is easier to secure them than when scattered across operations (e.g. verify their message bodies are logged)
+  * development more costly to implement (de)pseudonymization, both at clients and server
+  * can have a performance impact for the additional (de)pseudonymization calls, depending on their frequency
+  * It is easier to secure only the (de)pseudonymization interactions than when sensitive data is scattered across operations (e.g. verify their message bodies are not logged)
 
 D) Omit sensitive data altogether from exchange (data minimization) in use cases where this is possible
 
 E.g. if only user's own data may be accessed in BFF e.g. `GET /accounts/me` with user identifier retrieved from access token, instead of passing the user's identifier explicitly in the request.
 
-_discarded options_:
+* not always a possibility, depends on API's functional requirements
+* preferred solution when possible (?)
+
+## Discarded options
 
 a) GET with sensitive data in HTTP headers 
   * tradeoff with usual GET semantics: GET on URL repeatable with same response, URL = cache key but no unique URI per resource
