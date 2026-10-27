@@ -34,7 +34,7 @@ Exposure risks for these use casess:
 ## Alternatives
 
 A) POST with request body
-  * unexpected RESTful HTTP method usage - POST used when no side-effects and idempotent => impact on capabilities to audit (TBC)
+  * unexpected RESTful HTTP method usage - POST used when no side-effects and idempotent; loss of semantics (need to check operation path to distinguish type of interaction)
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
 
 B) accept exposure risk and allow privacy-sensitive data in URL
@@ -42,16 +42,18 @@ B) accept exposure risk and allow privacy-sensitive data in URL
   * additional measures necessary to mitigate exposure risk on logs (both client(s) and server) e.g. filtering of web logs, log and limit access to the web logs
     * these measures may be costly and hard to keep manage during infrastructure evolution, especially when all infrastructure isn't centrally managed (e.g. external clients or shared infra)
 
-C) GET with pseudonymized (or encrypted) identifier identifier in URL
+C) GET with pseudonymized (or encrypted) identifier in URL
 
 A pseudonym used in message bodies as well, except the (de)pseudonymization calls themselves.
 
   * makes the API also reusable for clients that don't have access to the original identifier
      * note: described use cases don't require to hide the sensitive data from clients
-  * (to discuss) harder to apply when the sensitive data isn't an identifier (e.g. part of name or address search parameters)
+  * not applicable when the sensitive data isn't an identifier/code (e.g. part of a name or partial address search parameters)
   * normal GET HTTP method semantics, allowing to distinguish consultation calls from others (for auditing and abuse detection)
   * during the validity period and within usage scope of the pseudonym, the resource is represented by unique URI (caching or linking possible)
   * development more costly to implement (de)pseudonymization, both at clients and server
+    * less costly for BFF, where pseudonymized identifier can be valid scoped to a user session
+    * for business-to-business: stateless so validity scope of pseudonyms harder to define and manage
   * can have a performance impact for the additional (de)pseudonymization calls, depending on their frequency
   * It is easier to secure only the (de)pseudonymization interactions than when sensitive data is scattered across operations (e.g. verify their message bodies are not logged)
 
@@ -60,7 +62,7 @@ D) Omit sensitive data altogether from exchange (data minimization) in use cases
 E.g. if only user's own data may be accessed in BFF e.g. `GET /accounts/me` with user identifier retrieved from access token, instead of passing the user's identifier explicitly in the request.
 
 * not always a possibility, depends on API's functional requirements
-* preferred solution when possible (?)
+* preferred solution when possible
 
 ## Discarded options
 
