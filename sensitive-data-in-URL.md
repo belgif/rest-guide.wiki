@@ -63,6 +63,8 @@ D) accept exposure risk and allow privacy-sensitive data in URL
 
 ## Discarded options
 
+Following options are not considered a viable alternative to sensitive data in a URL:
+
 a) GET with sensitive data in HTTP headers 
   * tradeoff with usual GET semantics: GET on URL repeatable with same response, URL = cache key but no unique URI per resource
   * advantage: distinguish consultation calls from others based on HTTP method (for auditing and abuse detection)
@@ -73,4 +75,4 @@ a) GET with sensitive data in HTTP headers
 
 b) GET with request body => often body is blocked and not well supported by frameworks
 
-c) QUERY method => good solution but too new, still unsupported
+c) QUERY method => good solution but too new, not yet well supported by frameworks and middleware
