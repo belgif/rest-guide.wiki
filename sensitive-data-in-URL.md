@@ -33,36 +33,33 @@ Exposure risks for these use casess:
 
 ## Alternatives
 
-A) POST with request body
+A) Omit sensitive data altogether from exchange (data minimization) in use cases where this is possible
+
+E.g. if user may only access his own data in a Backend-For-Frontend API e.g. `GET /accounts/me` with the user identifier retrieved from access token, instead of passing the user's identifier explicitly in the request.
+
+* this is not always a possibility, it depends on the API's functional requirements
+* preferred solution when possible
+
+B) POST with request body
   * unexpected RESTful HTTP method usage - POST used when no side-effects and idempotent; loss of semantics (need to check operation path to distinguish type of interaction)
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
 
-B) accept exposure risk and allow privacy-sensitive data in URL
-  * this choice requires sufficient motivation (against ASVS guidelines)
-  * additional measures necessary to mitigate exposure risk on logs (both client(s) and server) e.g. filtering of web logs, log and limit access to the web logs
-    * these measures may be costly and hard to keep manage during infrastructure evolution, especially when all infrastructure isn't centrally managed (e.g. external clients or shared infra)
+C) GET with pseudonymized identifier in URL. A pseudonym is used in message bodies as well, except for the (de)pseudonymization calls exchanging the sensitive identifier with the pseudonym.
 
-C) GET with pseudonymized (or encrypted) identifier in URL
-
-A pseudonym used in message bodies as well, except the (de)pseudonymization calls themselves.
-
-  * makes the API also reusable for clients that don't have access to the original identifier
-     * note: described use cases don't require to hide the sensitive data from clients
-  * not applicable when the sensitive data isn't an identifier/code (e.g. part of a name or partial address search parameters)
-  * normal GET HTTP method semantics, allowing to distinguish consultation calls from others (for auditing and abuse detection)
-  * during the validity period and within usage scope of the pseudonym, the resource is represented by unique URI (caching or linking possible)
+  * makes the API also reusable for use cases when clients shouldn't have access to the sensitive identifier
+  * solution is not applicable when the sensitive data isn't an identifier or code (e.g. search parameters on part of a person's name or address)
+  * complies with normal GET HTTP method semantics, allowing to more easily distinguish consultation calls from other types of interaction (e.g. for auditing and abuse detection)
+  * within the validity scope of the pseudonym, the resource is represented by a unique URI (caching or linking possible)
   * development more costly to implement (de)pseudonymization, both at clients and server
-    * less costly for BFF, where pseudonymized identifier can be valid scoped to a user session
-    * for business-to-business: stateless so validity scope of pseudonyms harder to define and manage
+    * less costly for Backend-For-Frontend API (BFF), where pseudonymized identifier's validity scope can be linked to a user session
+    * for system-to-system, usually stateless so validity scope of pseudonyms harder to define and manage
   * can have a performance impact for the additional (de)pseudonymization calls, depending on their frequency
   * It is easier to secure only the (de)pseudonymization interactions than when sensitive data is scattered across operations (e.g. verify their message bodies are not logged)
 
-D) Omit sensitive data altogether from exchange (data minimization) in use cases where this is possible
-
-E.g. if only user's own data may be accessed in BFF e.g. `GET /accounts/me` with user identifier retrieved from access token, instead of passing the user's identifier explicitly in the request.
-
-* not always a possibility, depends on API's functional requirements
-* preferred solution when possible
+D) accept exposure risk and allow privacy-sensitive data in URL
+  * this choice requires sufficient motivation (against ASVS guidelines)
+  * additional measures necessary to mitigate exposure risk on logs (both client(s) and server) e.g. filtering of web logs, log and limit access to the web logs
+    * these measures may be costly and hard to keep manage during infrastructure evolution, especially when all infrastructure isn't centrally managed (e.g. external clients or shared infra)
 
 ## Discarded options
 
