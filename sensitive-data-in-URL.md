@@ -41,7 +41,7 @@ E.g. if user may only access his own data in a Backend-For-Frontend API e.g. `GE
 * preferred solution when possible
 
 B) POST with request body
-  * unexpected RESTful HTTP method usage - POST used when no side-effects and idempotent; loss of semantics (need to check operation path to distinguish type of interaction)
+  * unexpected RESTful HTTP method - POST used when no side-effects and idempotent; loss of semantics (need to check operation path to distinguish type of interaction)
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
 
 C) GET with pseudonymized identifier in URL. A pseudonym is used in message bodies as well, except for the (de)pseudonymization calls exchanging the sensitive identifier with the pseudonym.
@@ -59,19 +59,19 @@ C) GET with pseudonymized identifier in URL. A pseudonym is used in message bodi
 D) accept exposure risk and allow privacy-sensitive data in URL
   * this choice requires sufficient motivation (against ASVS guidelines)
   * additional measures necessary to mitigate exposure risk on logs (both client(s) and server) e.g. filtering of web logs, log and limit access to the web logs
-    * these measures may be costly and hard to keep manage during infrastructure evolution, especially when all infrastructure isn't centrally managed (e.g. external clients or shared infra)
+    * these measures may be costly and hard to keep updated during infrastructure evolution, especially when all infrastructure isn't centrally managed (e.g. external clients or shared infra)
 
 ## Discarded options
 
 Following options are not considered a viable alternative to sensitive data in a URL:
 
 a) GET with sensitive data in HTTP headers 
-  * tradeoff with usual GET semantics: GET on URL repeatable with same response, URL = cache key but no unique URI per resource
+  * against usual URL semantics: URL is not unique per resource (no linking) and URL alone is insufficient as a cache key
+      * workaround for caching: add header 'Vary: <RequestHeaderNameWithSensitiveData>' in each response
   * advantage: distinguish consultation calls from others based on HTTP method (for auditing and abuse detection)
-     * headers can still be part of access logs, but less frequently than URL (only Authorization header is guaranteed filtered)
-         * headers should only be logged when whitelisted 
-     * tradeoff with normal HTTP header usage: usually only used for (orthogonal) non-functional requirements. 
-     * workaround for caching: add header 'Vary: <RequestHeaderName>' in each response
+  * headers may still be logged in access logs, but less frequently than URL (only Authorization header is guaranteed filtered)
+     * headers should only be logged when whitelisted 
+  * against normal HTTP header usage: usually only used for (orthogonal) non-functional requirements. 
 
 b) GET with request body => often body is blocked and not well supported by frameworks
 
