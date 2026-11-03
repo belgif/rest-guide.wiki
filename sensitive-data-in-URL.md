@@ -76,3 +76,4 @@ a) GET with sensitive data in HTTP headers
 b) GET with request body => often body is blocked and not well supported by frameworks
 
 c) QUERY method => good solution but too new, not yet well supported by frameworks and middleware
+  * Also, this solution is very similar to POST, and while it doesn't have the same drawbacks of caching & side-effects, it doesn't offer a solution for identifiers in resource URIs?
