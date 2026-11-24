@@ -11,24 +11,28 @@ Draft agenda
 
 * WG status:
   * evolution of open issues:
-    * x open issues: y new, z closed (to be completed)
+    * 51 open issues: 5 [new](https://github.com/belgif/rest-guide/issues?q=is%3Aissue+state%3Aopen), 4 [closed](https://github.com/belgif/rest-guide/issues?q=is%3Aissue+state%3Aclosed+sort%3Aupdated-desc)
   * REST guide, common openapi schemas and tooling updates:
     * update of REST guide 2026-9-12 with new look - [changelog](https://www.belgif.be/specification/rest/api-guide/changelog.html) 
       * also includes updates of examples: absolute URIs that aren't clickable (except problem types), remove "self" link from most examples, persons -> organizations
     * [openapi-overlay-maven-plugin 1.0.0](https://github.com/belgif/openapi-overlay-maven-plugin/releases/tag/v1.0.0)
     * (to complete)
   * Pull requests:
-    * PR [#330](https://github.com/belgif/rest-guide/pull/330) Dedicated page on how to represent sensitive data
+    * PR [#330](https://github.com/belgif/rest-guide/pull/330) Dedicated page on representing sensitive data
     * [PR openapi-person-identifier #24](https://github.com/belgif/openapi-person-identifier/pull/24) deprecate SSIN url params
   * cloudevents WG: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
-     * (to complete)
+    * many updates in last REST guide update
+    * upcoming change on `dataschema` attribute
+    * call for participation on next meetings on REST protocol aspects (webhook vs pull-style, ACK, fault handling, ...)
 * New issues:
   * [#314](https://github.com/belgif/rest-guide/issues/314) bulk (batch) operations
   * [#315](https://github.com/belgif/rest-guide/issues/315) Add index page
   * [#316](https://github.com/belgif/rest-guide/issues/316) Hide API authoring guidelines for direct links to problem descriptions
+  * [#323](https://github.com/belgif/rest-guide/issues/323) Designing user-specific resources
+  * [#332](https://github.com/belgif/rest-guide/issues/332) Additional alternatives to sensitive data in URLs
 * Issues ready to discuss:
-  * (to complete)
+  * [#332](https://github.com/belgif/rest-guide/issues/332) Additional alternatives to sensitive data in URLs
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
