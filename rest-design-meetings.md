@@ -16,7 +16,7 @@ Draft agenda
     * update of REST guide 2026-9-12 with new look - [changelog](https://www.belgif.be/specification/rest/api-guide/changelog.html) 
       * also includes updates of examples: absolute URIs that aren't clickable (except problem types), remove "self" link from most examples, persons -> organizations
     * [openapi-overlay-maven-plugin 1.0.0](https://github.com/belgif/openapi-overlay-maven-plugin/releases/tag/v1.0.0)
-    * (to complete)
+    * [belgif-rest-problem-java 0.24.0](https://github.com/belgif/rest-problem-java/releases)
   * Pull requests:
     * PR [#330](https://github.com/belgif/rest-guide/pull/330) Dedicated page on representing sensitive data
     * [PR openapi-person-identifier #24](https://github.com/belgif/openapi-person-identifier/pull/24) deprecate SSIN url params
@@ -24,6 +24,7 @@ Draft agenda
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
     * many updates in last REST guide update
     * upcoming change on `dataschema` attribute
+    * openapi-cloudevents will become openapi-async
     * call for participation on next meetings on REST protocol aspects (webhook vs pull-style, ACK, fault handling, ...)
 * New issues:
   * [#314](https://github.com/belgif/rest-guide/issues/314) bulk (batch) operations
@@ -36,7 +37,7 @@ Draft agenda
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting => 2027-01-xx ?
+* Plan next meeting => 2027-02-xx ?
 
 ## Meeting 2026-09-23
 
