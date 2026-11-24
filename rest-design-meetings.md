@@ -18,7 +18,7 @@ Draft agenda
     * [openapi-overlay-maven-plugin 1.0.0](https://github.com/belgif/openapi-overlay-maven-plugin/releases/tag/v1.0.0)
     * (to complete)
   * Pull requests:
-    * PR [#306](https://github.com/belgif/rest-guide/pull/306) rework guide for sensitive data operations
+    * PR [#330](https://github.com/belgif/rest-guide/pull/330) Dedicated page on how to represent sensitive data
     * [PR openapi-person-identifier #24](https://github.com/belgif/openapi-person-identifier/pull/24) deprecate SSIN url params
   * cloudevents WG: 
     * meetings: https://github.com/belgif/openapi-cloudevents/wiki/Meetings
