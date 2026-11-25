@@ -51,7 +51,7 @@ C) GET with pseudonymized identifier in URL. A pseudonym is used in message bodi
   * makes the API also reusable for use cases when clients shouldn't have access to the sensitive identifier
   * solution is not applicable when the sensitive data isn't an identifier or code (e.g. search parameters on part of a person's name or address)
   * complies with normal GET HTTP method semantics, allowing to more easily distinguish consultation calls from other types of interaction (e.g. for auditing and abuse detection)
-  * within the validity scope of the pseudonym, the resource is represented by a unique URI (caching or linking possible)
+  * only within the validity scope and lifecycle of the pseudonym, the resource is represented by a unique URI (caching or linking possible)
   * development more costly to implement (de)pseudonymization, both at clients and server
     * less costly for Backend-For-Frontend API (BFF), where pseudonymized identifier's validity scope can be linked to a user session
     * for system-to-system, usually stateless so validity scope of pseudonyms harder to define and manage
@@ -78,4 +78,5 @@ a) GET with sensitive data in HTTP headers
 b) GET with request body => often body is blocked and not well supported by frameworks
 
 c) QUERY method => good solution but too new, not yet well supported by frameworks and middleware
-  * Also, this solution is very similar to POST, and while it doesn't have the same drawbacks of caching & side-effects, it doesn't offer a solution for identifiers in resource URIs?
+  * Also, this solution is very similar to POST, and while it doesn't have the same drawbacks of caching & side-effects
+  * it doesn't offer a solution for identifiers in resource URIs, only for search query parameters
