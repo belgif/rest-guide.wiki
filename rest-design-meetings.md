@@ -37,7 +37,7 @@ Draft agenda
   * [openapi-common #9](https://github.com/belgif/openapi-common/issues/9) Standardized HTTP request and response headers
   * [#258](https://github.com/belgif/rest-guide/issues/258) Clarifications on resource linking
   * [#105](https://github.com/belgif/rest-guide/issues/105) Composite keys
-* Plan next meeting => 2027-02-xx ?
+* Plan next meeting => 2027-02-19 14h
 
 ## Meeting 2026-09-23
 
