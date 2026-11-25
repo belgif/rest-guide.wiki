@@ -41,7 +41,9 @@ E.g. if user may only access his own data in a Backend-For-Frontend API e.g. `GE
 * preferred solution when possible
 
 B) POST with request body
-  * unexpected RESTful HTTP method - POST used when no side-effects and idempotent; loss of semantics (need to check operation path to distinguish type of interaction)
+  * readability of operations
+    * no longer a unique URI per document resource, need to check additional operation description (suffix or input parameters)
+    * unexpected RESTful HTTP method - POST used when no side-effects and idempotent; loss of semantics (need to check operation path to distinguish type of interaction)
   * no linking to resource URI or automatic caching (but caching for sensitive data should usually be an explicit decision)
 
 C) GET with pseudonymized identifier in URL. A pseudonym is used in message bodies as well, except for the (de)pseudonymization calls exchanging the sensitive identifier with the pseudonym.
